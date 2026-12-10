@@ -1,0 +1,1899 @@
+{
+  "modelSourceSha256": "e8fbc2291b34e26c86378f364cdc8a200c2c4c48c0c8c7ef73470352a80b814f",
+  "calibration": "game timings and per-cast input delays",
+  "openingFit": {
+    "0": {
+      "openingSeconds": 20,
+      "trainingSeeds": [
+        229758416,
+        687859569,
+        922849643,
+        1025407742
+      ],
+      "webDps": 434.5,
+      "tested": [
+        {
+          "uptime": 0.0,
+          "modelDps": 69.1125,
+          "absError": 365.3875
+        },
+        {
+          "uptime": 0.01,
+          "modelDps": 69.1125,
+          "absError": 365.3875
+        },
+        {
+          "uptime": 0.02,
+          "modelDps": 90.16250000000001,
+          "absError": 344.3375
+        },
+        {
+          "uptime": 0.03,
+          "modelDps": 69.1125,
+          "absError": 365.3875
+        },
+        {
+          "uptime": 0.04,
+          "modelDps": 69.1125,
+          "absError": 365.3875
+        },
+        {
+          "uptime": 0.05,
+          "modelDps": 69.1125,
+          "absError": 365.3875
+        },
+        {
+          "uptime": 0.06,
+          "modelDps": 69.1125,
+          "absError": 365.3875
+        },
+        {
+          "uptime": 0.07,
+          "modelDps": 82.3125,
+          "absError": 352.1875
+        },
+        {
+          "uptime": 0.08,
+          "modelDps": 92.41250000000001,
+          "absError": 342.0875
+        },
+        {
+          "uptime": 0.09,
+          "modelDps": 107.5625,
+          "absError": 326.9375
+        },
+        {
+          "uptime": 0.1,
+          "modelDps": 120.7625,
+          "absError": 313.7375
+        },
+        {
+          "uptime": 0.11,
+          "modelDps": 130.8625,
+          "absError": 303.6375
+        },
+        {
+          "uptime": 0.12,
+          "modelDps": 146.0125,
+          "absError": 288.4875
+        },
+        {
+          "uptime": 0.13,
+          "modelDps": 164.0625,
+          "absError": 270.4375
+        },
+        {
+          "uptime": 0.14,
+          "modelDps": 164.0625,
+          "absError": 270.4375
+        },
+        {
+          "uptime": 0.15,
+          "modelDps": 164.0625,
+          "absError": 270.4375
+        },
+        {
+          "uptime": 0.16,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.17,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.18,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.19,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.2,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.21,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.22,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.23,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.24,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.25,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.26,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.27,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.28,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.29,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.3,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.31,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.32,
+          "modelDps": 177.2625,
+          "absError": 257.2375
+        },
+        {
+          "uptime": 0.33,
+          "modelDps": 144.6625,
+          "absError": 289.8375
+        },
+        {
+          "uptime": 0.34,
+          "modelDps": 144.6625,
+          "absError": 289.8375
+        },
+        {
+          "uptime": 0.35,
+          "modelDps": 149.71249999999998,
+          "absError": 284.7875
+        },
+        {
+          "uptime": 0.36,
+          "modelDps": 149.71249999999998,
+          "absError": 284.7875
+        },
+        {
+          "uptime": 0.37,
+          "modelDps": 149.71249999999998,
+          "absError": 284.7875
+        },
+        {
+          "uptime": 0.38,
+          "modelDps": 167.96249999999998,
+          "absError": 266.5375
+        },
+        {
+          "uptime": 0.39,
+          "modelDps": 167.96249999999998,
+          "absError": 266.5375
+        },
+        {
+          "uptime": 0.4,
+          "modelDps": 189.0125,
+          "absError": 245.4875
+        },
+        {
+          "uptime": 0.41,
+          "modelDps": 212.3125,
+          "absError": 222.1875
+        },
+        {
+          "uptime": 0.42,
+          "modelDps": 212.3125,
+          "absError": 222.1875
+        },
+        {
+          "uptime": 0.43,
+          "modelDps": 267.7875,
+          "absError": 166.71249999999998
+        },
+        {
+          "uptime": 0.44,
+          "modelDps": 279.35,
+          "absError": 155.14999999999998
+        },
+        {
+          "uptime": 0.45,
+          "modelDps": 289.45,
+          "absError": 145.05
+        },
+        {
+          "uptime": 0.46,
+          "modelDps": 304.6,
+          "absError": 129.89999999999998
+        },
+        {
+          "uptime": 0.47,
+          "modelDps": 322.175,
+          "absError": 112.32499999999999
+        },
+        {
+          "uptime": 0.48,
+          "modelDps": 391.13750000000005,
+          "absError": 43.362499999999955
+        },
+        {
+          "uptime": 0.49,
+          "modelDps": 413.8625,
+          "absError": 20.63749999999999
+        },
+        {
+          "uptime": 0.5,
+          "modelDps": 432.2875,
+          "absError": 2.2124999999999773
+        },
+        {
+          "uptime": 0.51,
+          "modelDps": 432.2875,
+          "absError": 2.2124999999999773
+        },
+        {
+          "uptime": 0.52,
+          "modelDps": 432.2875,
+          "absError": 2.2124999999999773
+        },
+        {
+          "uptime": 0.53,
+          "modelDps": 432.2875,
+          "absError": 2.2124999999999773
+        },
+        {
+          "uptime": 0.54,
+          "modelDps": 423.6125,
+          "absError": 10.887499999999989
+        },
+        {
+          "uptime": 0.55,
+          "modelDps": 434.125,
+          "absError": 0.375
+        },
+        {
+          "uptime": 0.56,
+          "modelDps": 496.475,
+          "absError": 61.97500000000002
+        },
+        {
+          "uptime": 0.57,
+          "modelDps": 535.4625,
+          "absError": 100.96249999999998
+        },
+        {
+          "uptime": 0.58,
+          "modelDps": 646.1,
+          "absError": 211.60000000000002
+        },
+        {
+          "uptime": 0.59,
+          "modelDps": 639.8125,
+          "absError": 205.3125
+        },
+        {
+          "uptime": 0.6,
+          "modelDps": 639.8125,
+          "absError": 205.3125
+        },
+        {
+          "uptime": 0.61,
+          "modelDps": 640.4625,
+          "absError": 205.96249999999998
+        },
+        {
+          "uptime": 0.62,
+          "modelDps": 719.6125,
+          "absError": 285.11249999999995
+        },
+        {
+          "uptime": 0.63,
+          "modelDps": 759.775,
+          "absError": 325.275
+        },
+        {
+          "uptime": 0.64,
+          "modelDps": 679.1,
+          "absError": 244.60000000000002
+        },
+        {
+          "uptime": 0.65,
+          "modelDps": 695.925,
+          "absError": 261.42499999999995
+        },
+        {
+          "uptime": 0.66,
+          "modelDps": 682.9625,
+          "absError": 248.46249999999998
+        },
+        {
+          "uptime": 0.67,
+          "modelDps": 715.1125,
+          "absError": 280.61249999999995
+        },
+        {
+          "uptime": 0.68,
+          "modelDps": 691.0,
+          "absError": 256.5
+        },
+        {
+          "uptime": 0.69,
+          "modelDps": 704.2,
+          "absError": 269.70000000000005
+        },
+        {
+          "uptime": 0.7,
+          "modelDps": 704.55,
+          "absError": 270.04999999999995
+        },
+        {
+          "uptime": 0.71,
+          "modelDps": 704.55,
+          "absError": 270.04999999999995
+        },
+        {
+          "uptime": 0.72,
+          "modelDps": 726.075,
+          "absError": 291.57500000000005
+        },
+        {
+          "uptime": 0.73,
+          "modelDps": 731.4749999999999,
+          "absError": 296.9749999999999
+        },
+        {
+          "uptime": 0.74,
+          "modelDps": 714.45,
+          "absError": 279.95000000000005
+        },
+        {
+          "uptime": 0.75,
+          "modelDps": 750.1875,
+          "absError": 315.6875
+        },
+        {
+          "uptime": 0.76,
+          "modelDps": 763.625,
+          "absError": 329.125
+        },
+        {
+          "uptime": 0.77,
+          "modelDps": 748.475,
+          "absError": 313.975
+        },
+        {
+          "uptime": 0.78,
+          "modelDps": 722.7875,
+          "absError": 288.2875
+        },
+        {
+          "uptime": 0.79,
+          "modelDps": 742.2750000000001,
+          "absError": 307.7750000000001
+        },
+        {
+          "uptime": 0.8,
+          "modelDps": 728.6,
+          "absError": 294.1
+        },
+        {
+          "uptime": 0.81,
+          "modelDps": 751.575,
+          "absError": 317.07500000000005
+        },
+        {
+          "uptime": 0.82,
+          "modelDps": 759.3625,
+          "absError": 324.86249999999995
+        },
+        {
+          "uptime": 0.83,
+          "modelDps": 768.1125,
+          "absError": 333.61249999999995
+        },
+        {
+          "uptime": 0.84,
+          "modelDps": 812.675,
+          "absError": 378.17499999999995
+        },
+        {
+          "uptime": 0.85,
+          "modelDps": 821.5375,
+          "absError": 387.0375
+        },
+        {
+          "uptime": 0.86,
+          "modelDps": 836.55,
+          "absError": 402.04999999999995
+        },
+        {
+          "uptime": 0.87,
+          "modelDps": 853.35,
+          "absError": 418.85
+        },
+        {
+          "uptime": 0.88,
+          "modelDps": 850.3625,
+          "absError": 415.86249999999995
+        },
+        {
+          "uptime": 0.89,
+          "modelDps": 886.5,
+          "absError": 452.0
+        },
+        {
+          "uptime": 0.9,
+          "modelDps": 852.875,
+          "absError": 418.375
+        },
+        {
+          "uptime": 0.91,
+          "modelDps": 852.875,
+          "absError": 418.375
+        },
+        {
+          "uptime": 0.92,
+          "modelDps": 909.5250000000001,
+          "absError": 475.0250000000001
+        },
+        {
+          "uptime": 0.93,
+          "modelDps": 908.6125,
+          "absError": 474.11249999999995
+        },
+        {
+          "uptime": 0.94,
+          "modelDps": 905.725,
+          "absError": 471.225
+        },
+        {
+          "uptime": 0.95,
+          "modelDps": 975.5625,
+          "absError": 541.0625
+        },
+        {
+          "uptime": 0.96,
+          "modelDps": 1003.0625,
+          "absError": 568.5625
+        },
+        {
+          "uptime": 0.97,
+          "modelDps": 1037.4125,
+          "absError": 602.9124999999999
+        },
+        {
+          "uptime": 0.98,
+          "modelDps": 1018.5875,
+          "absError": 584.0875
+        },
+        {
+          "uptime": 0.99,
+          "modelDps": 1023.4375,
+          "absError": 588.9375
+        },
+        {
+          "uptime": 1.0,
+          "modelDps": 1054.475,
+          "absError": 619.9749999999999
+        }
+      ],
+      "closest": {
+        "uptime": 0.55,
+        "modelDps": 434.125,
+        "absError": 0.375
+      }
+    },
+    "15": {
+      "openingSeconds": 20,
+      "trainingSeeds": [
+        229758416,
+        687859569,
+        922849643,
+        1025407742
+      ],
+      "webDps": 292.8,
+      "tested": [
+        {
+          "uptime": 0.0,
+          "modelDps": 69.1125,
+          "absError": 223.6875
+        },
+        {
+          "uptime": 0.01,
+          "modelDps": 69.1125,
+          "absError": 223.6875
+        },
+        {
+          "uptime": 0.02,
+          "modelDps": 93.3,
+          "absError": 199.5
+        },
+        {
+          "uptime": 0.03,
+          "modelDps": 89.6125,
+          "absError": 203.1875
+        },
+        {
+          "uptime": 0.04,
+          "modelDps": 89.6125,
+          "absError": 203.1875
+        },
+        {
+          "uptime": 0.05,
+          "modelDps": 89.6125,
+          "absError": 203.1875
+        },
+        {
+          "uptime": 0.06,
+          "modelDps": 89.6125,
+          "absError": 203.1875
+        },
+        {
+          "uptime": 0.07,
+          "modelDps": 102.45,
+          "absError": 190.35000000000002
+        },
+        {
+          "uptime": 0.08,
+          "modelDps": 112.55,
+          "absError": 180.25
+        },
+        {
+          "uptime": 0.09,
+          "modelDps": 151.275,
+          "absError": 141.525
+        },
+        {
+          "uptime": 0.1,
+          "modelDps": 164.475,
+          "absError": 128.32500000000002
+        },
+        {
+          "uptime": 0.11,
+          "modelDps": 181.0125,
+          "absError": 111.78750000000002
+        },
+        {
+          "uptime": 0.12,
+          "modelDps": 205.125,
+          "absError": 87.67500000000001
+        },
+        {
+          "uptime": 0.13,
+          "modelDps": 246.1625,
+          "absError": 46.63750000000002
+        },
+        {
+          "uptime": 0.14,
+          "modelDps": 246.1625,
+          "absError": 46.63750000000002
+        },
+        {
+          "uptime": 0.15,
+          "modelDps": 249.2375,
+          "absError": 43.5625
+        },
+        {
+          "uptime": 0.16,
+          "modelDps": 257.8375,
+          "absError": 34.962500000000034
+        },
+        {
+          "uptime": 0.17,
+          "modelDps": 257.8375,
+          "absError": 34.962500000000034
+        },
+        {
+          "uptime": 0.18,
+          "modelDps": 270.525,
+          "absError": 22.275000000000034
+        },
+        {
+          "uptime": 0.19,
+          "modelDps": 271.03749999999997,
+          "absError": 21.762500000000045
+        },
+        {
+          "uptime": 0.2,
+          "modelDps": 273.4875,
+          "absError": 19.3125
+        },
+        {
+          "uptime": 0.21,
+          "modelDps": 273.4875,
+          "absError": 19.3125
+        },
+        {
+          "uptime": 0.22,
+          "modelDps": 310.85,
+          "absError": 18.05000000000001
+        },
+        {
+          "uptime": 0.23,
+          "modelDps": 310.85,
+          "absError": 18.05000000000001
+        },
+        {
+          "uptime": 0.24,
+          "modelDps": 309.3125,
+          "absError": 16.51249999999999
+        },
+        {
+          "uptime": 0.25,
+          "modelDps": 321.375,
+          "absError": 28.57499999999999
+        },
+        {
+          "uptime": 0.26,
+          "modelDps": 325.3625,
+          "absError": 32.5625
+        },
+        {
+          "uptime": 0.27,
+          "modelDps": 325.3625,
+          "absError": 32.5625
+        },
+        {
+          "uptime": 0.28,
+          "modelDps": 333.75,
+          "absError": 40.94999999999999
+        },
+        {
+          "uptime": 0.29,
+          "modelDps": 342.75,
+          "absError": 49.94999999999999
+        },
+        {
+          "uptime": 0.3,
+          "modelDps": 342.75,
+          "absError": 49.94999999999999
+        },
+        {
+          "uptime": 0.31,
+          "modelDps": 368.6625,
+          "absError": 75.86250000000001
+        },
+        {
+          "uptime": 0.32,
+          "modelDps": 368.6625,
+          "absError": 75.86250000000001
+        },
+        {
+          "uptime": 0.33,
+          "modelDps": 346.15,
+          "absError": 53.349999999999966
+        },
+        {
+          "uptime": 0.34,
+          "modelDps": 356.725,
+          "absError": 63.92500000000001
+        },
+        {
+          "uptime": 0.35,
+          "modelDps": 358.95,
+          "absError": 66.14999999999998
+        },
+        {
+          "uptime": 0.36,
+          "modelDps": 350.5,
+          "absError": 57.69999999999999
+        },
+        {
+          "uptime": 0.37,
+          "modelDps": 361.675,
+          "absError": 68.875
+        },
+        {
+          "uptime": 0.38,
+          "modelDps": 383.9125,
+          "absError": 91.11250000000001
+        },
+        {
+          "uptime": 0.39,
+          "modelDps": 417.875,
+          "absError": 125.07499999999999
+        },
+        {
+          "uptime": 0.4,
+          "modelDps": 421.1375,
+          "absError": 128.33749999999998
+        },
+        {
+          "uptime": 0.41,
+          "modelDps": 452.61249999999995,
+          "absError": 159.81249999999994
+        },
+        {
+          "uptime": 0.42,
+          "modelDps": 458.2,
+          "absError": 165.39999999999998
+        },
+        {
+          "uptime": 0.43,
+          "modelDps": 459.8375,
+          "absError": 167.03749999999997
+        },
+        {
+          "uptime": 0.44,
+          "modelDps": 483.8875,
+          "absError": 191.08749999999998
+        },
+        {
+          "uptime": 0.45,
+          "modelDps": 504.475,
+          "absError": 211.675
+        },
+        {
+          "uptime": 0.46,
+          "modelDps": 519.625,
+          "absError": 226.825
+        },
+        {
+          "uptime": 0.47,
+          "modelDps": 546.2625,
+          "absError": 253.46250000000003
+        },
+        {
+          "uptime": 0.48,
+          "modelDps": 561.6,
+          "absError": 268.8
+        },
+        {
+          "uptime": 0.49,
+          "modelDps": 573.4125,
+          "absError": 280.6125
+        },
+        {
+          "uptime": 0.5,
+          "modelDps": 632.1,
+          "absError": 339.3
+        },
+        {
+          "uptime": 0.51,
+          "modelDps": 634.3625,
+          "absError": 341.56249999999994
+        },
+        {
+          "uptime": 0.52,
+          "modelDps": 633.0875,
+          "absError": 340.28749999999997
+        },
+        {
+          "uptime": 0.53,
+          "modelDps": 639.5374999999999,
+          "absError": 346.7374999999999
+        },
+        {
+          "uptime": 0.54,
+          "modelDps": 655.2,
+          "absError": 362.40000000000003
+        },
+        {
+          "uptime": 0.55,
+          "modelDps": 656.5,
+          "absError": 363.7
+        },
+        {
+          "uptime": 0.56,
+          "modelDps": 733.375,
+          "absError": 440.575
+        },
+        {
+          "uptime": 0.57,
+          "modelDps": 764.575,
+          "absError": 471.77500000000003
+        },
+        {
+          "uptime": 0.58,
+          "modelDps": 774.925,
+          "absError": 482.12499999999994
+        },
+        {
+          "uptime": 0.59,
+          "modelDps": 780.15,
+          "absError": 487.34999999999997
+        },
+        {
+          "uptime": 0.6,
+          "modelDps": 803.2,
+          "absError": 510.40000000000003
+        },
+        {
+          "uptime": 0.61,
+          "modelDps": 823.85,
+          "absError": 531.05
+        },
+        {
+          "uptime": 0.62,
+          "modelDps": 832.05,
+          "absError": 539.25
+        },
+        {
+          "uptime": 0.63,
+          "modelDps": 847.6375,
+          "absError": 554.8375000000001
+        },
+        {
+          "uptime": 0.64,
+          "modelDps": 832.1875,
+          "absError": 539.3875
+        },
+        {
+          "uptime": 0.65,
+          "modelDps": 831.175,
+          "absError": 538.375
+        },
+        {
+          "uptime": 0.66,
+          "modelDps": 839.175,
+          "absError": 546.375
+        },
+        {
+          "uptime": 0.67,
+          "modelDps": 884.5875,
+          "absError": 591.7874999999999
+        },
+        {
+          "uptime": 0.68,
+          "modelDps": 895.5625,
+          "absError": 602.7625
+        },
+        {
+          "uptime": 0.69,
+          "modelDps": 883.7375,
+          "absError": 590.9375
+        },
+        {
+          "uptime": 0.7,
+          "modelDps": 883.7375,
+          "absError": 590.9375
+        },
+        {
+          "uptime": 0.71,
+          "modelDps": 896.1875,
+          "absError": 603.3875
+        },
+        {
+          "uptime": 0.72,
+          "modelDps": 905.0625,
+          "absError": 612.2625
+        },
+        {
+          "uptime": 0.73,
+          "modelDps": 924.525,
+          "absError": 631.7249999999999
+        },
+        {
+          "uptime": 0.74,
+          "modelDps": 927.1625,
+          "absError": 634.3625
+        },
+        {
+          "uptime": 0.75,
+          "modelDps": 1004.125,
+          "absError": 711.325
+        },
+        {
+          "uptime": 0.76,
+          "modelDps": 1008.8875,
+          "absError": 716.0875000000001
+        },
+        {
+          "uptime": 0.77,
+          "modelDps": 925.8375,
+          "absError": 633.0374999999999
+        },
+        {
+          "uptime": 0.78,
+          "modelDps": 935.7875,
+          "absError": 642.9875
+        },
+        {
+          "uptime": 0.79,
+          "modelDps": 915.8375,
+          "absError": 623.0374999999999
+        },
+        {
+          "uptime": 0.8,
+          "modelDps": 935.2,
+          "absError": 642.4000000000001
+        },
+        {
+          "uptime": 0.81,
+          "modelDps": 917.5125,
+          "absError": 624.7125000000001
+        },
+        {
+          "uptime": 0.82,
+          "modelDps": 964.1500000000001,
+          "absError": 671.3500000000001
+        },
+        {
+          "uptime": 0.83,
+          "modelDps": 964.1500000000001,
+          "absError": 671.3500000000001
+        },
+        {
+          "uptime": 0.84,
+          "modelDps": 971.925,
+          "absError": 679.125
+        },
+        {
+          "uptime": 0.85,
+          "modelDps": 1003.875,
+          "absError": 711.075
+        },
+        {
+          "uptime": 0.86,
+          "modelDps": 988.5625,
+          "absError": 695.7625
+        },
+        {
+          "uptime": 0.87,
+          "modelDps": 1010.7375,
+          "absError": 717.9375
+        },
+        {
+          "uptime": 0.88,
+          "modelDps": 1034.8625,
+          "absError": 742.0625
+        },
+        {
+          "uptime": 0.89,
+          "modelDps": 1016.8875,
+          "absError": 724.0875000000001
+        },
+        {
+          "uptime": 0.9,
+          "modelDps": 1038.925,
+          "absError": 746.125
+        },
+        {
+          "uptime": 0.91,
+          "modelDps": 1040.3125,
+          "absError": 747.5125
+        },
+        {
+          "uptime": 0.92,
+          "modelDps": 1026.4875,
+          "absError": 733.6875
+        },
+        {
+          "uptime": 0.93,
+          "modelDps": 1064.775,
+          "absError": 771.9750000000001
+        },
+        {
+          "uptime": 0.94,
+          "modelDps": 1084.475,
+          "absError": 791.675
+        },
+        {
+          "uptime": 0.95,
+          "modelDps": 1066.075,
+          "absError": 773.2750000000001
+        },
+        {
+          "uptime": 0.96,
+          "modelDps": 1101.6125,
+          "absError": 808.8125
+        },
+        {
+          "uptime": 0.97,
+          "modelDps": 1140.875,
+          "absError": 848.075
+        },
+        {
+          "uptime": 0.98,
+          "modelDps": 1163.75,
+          "absError": 870.95
+        },
+        {
+          "uptime": 0.99,
+          "modelDps": 1143.5,
+          "absError": 850.7
+        },
+        {
+          "uptime": 1.0,
+          "modelDps": 1173.7125,
+          "absError": 880.9125000000001
+        }
+      ],
+      "closest": {
+        "uptime": 0.24,
+        "modelDps": 309.3125,
+        "absError": 16.51249999999999
+      }
+    },
+    "30": {
+      "openingSeconds": 20,
+      "trainingSeeds": [
+        229758416,
+        687859569,
+        922849643,
+        1025407742
+      ],
+      "webDps": 64.625,
+      "tested": [
+        {
+          "uptime": 0.0,
+          "modelDps": 69.1125,
+          "absError": 4.487499999999997
+        },
+        {
+          "uptime": 0.01,
+          "modelDps": 69.1125,
+          "absError": 4.487499999999997
+        },
+        {
+          "uptime": 0.02,
+          "modelDps": 108.4875,
+          "absError": 43.8625
+        },
+        {
+          "uptime": 0.03,
+          "modelDps": 108.4875,
+          "absError": 43.8625
+        },
+        {
+          "uptime": 0.04,
+          "modelDps": 108.4875,
+          "absError": 43.8625
+        },
+        {
+          "uptime": 0.05,
+          "modelDps": 108.4875,
+          "absError": 43.8625
+        },
+        {
+          "uptime": 0.06,
+          "modelDps": 108.4875,
+          "absError": 43.8625
+        },
+        {
+          "uptime": 0.07,
+          "modelDps": 124.1375,
+          "absError": 59.5125
+        },
+        {
+          "uptime": 0.08,
+          "modelDps": 132.3375,
+          "absError": 67.7125
+        },
+        {
+          "uptime": 0.09,
+          "modelDps": 162.9875,
+          "absError": 98.36250000000001
+        },
+        {
+          "uptime": 0.1,
+          "modelDps": 170.9125,
+          "absError": 106.2875
+        },
+        {
+          "uptime": 0.11,
+          "modelDps": 186.225,
+          "absError": 121.6
+        },
+        {
+          "uptime": 0.12,
+          "modelDps": 208.9375,
+          "absError": 144.3125
+        },
+        {
+          "uptime": 0.13,
+          "modelDps": 240.075,
+          "absError": 175.45
+        },
+        {
+          "uptime": 0.14,
+          "modelDps": 249.7,
+          "absError": 185.075
+        },
+        {
+          "uptime": 0.15,
+          "modelDps": 254.3125,
+          "absError": 189.6875
+        },
+        {
+          "uptime": 0.16,
+          "modelDps": 275.3375,
+          "absError": 210.71249999999998
+        },
+        {
+          "uptime": 0.17,
+          "modelDps": 275.3375,
+          "absError": 210.71249999999998
+        },
+        {
+          "uptime": 0.18,
+          "modelDps": 293.15,
+          "absError": 228.52499999999998
+        },
+        {
+          "uptime": 0.19,
+          "modelDps": 304.2375,
+          "absError": 239.6125
+        },
+        {
+          "uptime": 0.2,
+          "modelDps": 306.6875,
+          "absError": 242.0625
+        },
+        {
+          "uptime": 0.21,
+          "modelDps": 306.6875,
+          "absError": 242.0625
+        },
+        {
+          "uptime": 0.22,
+          "modelDps": 310.6625,
+          "absError": 246.03750000000002
+        },
+        {
+          "uptime": 0.23,
+          "modelDps": 310.6625,
+          "absError": 246.03750000000002
+        },
+        {
+          "uptime": 0.24,
+          "modelDps": 329.55,
+          "absError": 264.925
+        },
+        {
+          "uptime": 0.25,
+          "modelDps": 348.05,
+          "absError": 283.425
+        },
+        {
+          "uptime": 0.26,
+          "modelDps": 353.4375,
+          "absError": 288.8125
+        },
+        {
+          "uptime": 0.27,
+          "modelDps": 353.4375,
+          "absError": 288.8125
+        },
+        {
+          "uptime": 0.28,
+          "modelDps": 361.825,
+          "absError": 297.2
+        },
+        {
+          "uptime": 0.29,
+          "modelDps": 370.825,
+          "absError": 306.2
+        },
+        {
+          "uptime": 0.3,
+          "modelDps": 370.825,
+          "absError": 306.2
+        },
+        {
+          "uptime": 0.31,
+          "modelDps": 405.4,
+          "absError": 340.775
+        },
+        {
+          "uptime": 0.32,
+          "modelDps": 405.4,
+          "absError": 340.775
+        },
+        {
+          "uptime": 0.33,
+          "modelDps": 379.6625,
+          "absError": 315.0375
+        },
+        {
+          "uptime": 0.34,
+          "modelDps": 402.1875,
+          "absError": 337.5625
+        },
+        {
+          "uptime": 0.35,
+          "modelDps": 405.25,
+          "absError": 340.625
+        },
+        {
+          "uptime": 0.36,
+          "modelDps": 409.8875,
+          "absError": 345.2625
+        },
+        {
+          "uptime": 0.37,
+          "modelDps": 408.325,
+          "absError": 343.7
+        },
+        {
+          "uptime": 0.38,
+          "modelDps": 426.575,
+          "absError": 361.95
+        },
+        {
+          "uptime": 0.39,
+          "modelDps": 479.9,
+          "absError": 415.275
+        },
+        {
+          "uptime": 0.4,
+          "modelDps": 482.7125,
+          "absError": 418.0875
+        },
+        {
+          "uptime": 0.41,
+          "modelDps": 513.9125,
+          "absError": 449.2875
+        },
+        {
+          "uptime": 0.42,
+          "modelDps": 533.0875,
+          "absError": 468.4625
+        },
+        {
+          "uptime": 0.43,
+          "modelDps": 530.2625,
+          "absError": 465.63750000000005
+        },
+        {
+          "uptime": 0.44,
+          "modelDps": 553.4,
+          "absError": 488.775
+        },
+        {
+          "uptime": 0.45,
+          "modelDps": 566.6125,
+          "absError": 501.98749999999995
+        },
+        {
+          "uptime": 0.46,
+          "modelDps": 581.7625,
+          "absError": 517.1375
+        },
+        {
+          "uptime": 0.47,
+          "modelDps": 605.5375,
+          "absError": 540.9125
+        },
+        {
+          "uptime": 0.48,
+          "modelDps": 623.875,
+          "absError": 559.25
+        },
+        {
+          "uptime": 0.49,
+          "modelDps": 639.825,
+          "absError": 575.2
+        },
+        {
+          "uptime": 0.5,
+          "modelDps": 683.9375,
+          "absError": 619.3125
+        },
+        {
+          "uptime": 0.51,
+          "modelDps": 689.975,
+          "absError": 625.35
+        },
+        {
+          "uptime": 0.52,
+          "modelDps": 688.7,
+          "absError": 624.075
+        },
+        {
+          "uptime": 0.53,
+          "modelDps": 707.35,
+          "absError": 642.725
+        },
+        {
+          "uptime": 0.54,
+          "modelDps": 716.925,
+          "absError": 652.3
+        },
+        {
+          "uptime": 0.55,
+          "modelDps": 716.925,
+          "absError": 652.3
+        },
+        {
+          "uptime": 0.56,
+          "modelDps": 779.775,
+          "absError": 715.15
+        },
+        {
+          "uptime": 0.57,
+          "modelDps": 807.275,
+          "absError": 742.65
+        },
+        {
+          "uptime": 0.58,
+          "modelDps": 784.2125,
+          "absError": 719.5875
+        },
+        {
+          "uptime": 0.59,
+          "modelDps": 831.1125,
+          "absError": 766.4875
+        },
+        {
+          "uptime": 0.6,
+          "modelDps": 854.1625,
+          "absError": 789.5375
+        },
+        {
+          "uptime": 0.61,
+          "modelDps": 868.5375,
+          "absError": 803.9125
+        },
+        {
+          "uptime": 0.62,
+          "modelDps": 880.75,
+          "absError": 816.125
+        },
+        {
+          "uptime": 0.63,
+          "modelDps": 898.3125,
+          "absError": 833.6875
+        },
+        {
+          "uptime": 0.64,
+          "modelDps": 836.8,
+          "absError": 772.175
+        },
+        {
+          "uptime": 0.65,
+          "modelDps": 859.85,
+          "absError": 795.225
+        },
+        {
+          "uptime": 0.66,
+          "modelDps": 859.3,
+          "absError": 794.675
+        },
+        {
+          "uptime": 0.67,
+          "modelDps": 904.9625,
+          "absError": 840.3375
+        },
+        {
+          "uptime": 0.68,
+          "modelDps": 922.7875,
+          "absError": 858.1625
+        },
+        {
+          "uptime": 0.69,
+          "modelDps": 938.0625,
+          "absError": 873.4375
+        },
+        {
+          "uptime": 0.7,
+          "modelDps": 938.0625,
+          "absError": 873.4375
+        },
+        {
+          "uptime": 0.71,
+          "modelDps": 940.825,
+          "absError": 876.2
+        },
+        {
+          "uptime": 0.72,
+          "modelDps": 946.4375,
+          "absError": 881.8125
+        },
+        {
+          "uptime": 0.73,
+          "modelDps": 946.9375,
+          "absError": 882.3125
+        },
+        {
+          "uptime": 0.74,
+          "modelDps": 949.3,
+          "absError": 884.675
+        },
+        {
+          "uptime": 0.75,
+          "modelDps": 997.2125,
+          "absError": 932.5875
+        },
+        {
+          "uptime": 0.76,
+          "modelDps": 1004.4875,
+          "absError": 939.8625
+        },
+        {
+          "uptime": 0.77,
+          "modelDps": 979.075,
+          "absError": 914.45
+        },
+        {
+          "uptime": 0.78,
+          "modelDps": 943.625,
+          "absError": 879.0
+        },
+        {
+          "uptime": 0.79,
+          "modelDps": 986.025,
+          "absError": 921.4
+        },
+        {
+          "uptime": 0.8,
+          "modelDps": 978.6,
+          "absError": 913.975
+        },
+        {
+          "uptime": 0.81,
+          "modelDps": 961.5125,
+          "absError": 896.8875
+        },
+        {
+          "uptime": 0.82,
+          "modelDps": 1002.7,
+          "absError": 938.075
+        },
+        {
+          "uptime": 0.83,
+          "modelDps": 1002.7,
+          "absError": 938.075
+        },
+        {
+          "uptime": 0.84,
+          "modelDps": 1012.175,
+          "absError": 947.55
+        },
+        {
+          "uptime": 0.85,
+          "modelDps": 1029.5875,
+          "absError": 964.9625000000001
+        },
+        {
+          "uptime": 0.86,
+          "modelDps": 1027.5,
+          "absError": 962.875
+        },
+        {
+          "uptime": 0.87,
+          "modelDps": 1046.2375,
+          "absError": 981.6125
+        },
+        {
+          "uptime": 0.88,
+          "modelDps": 1045.1875,
+          "absError": 980.5625
+        },
+        {
+          "uptime": 0.89,
+          "modelDps": 1024.15,
+          "absError": 959.5250000000001
+        },
+        {
+          "uptime": 0.9,
+          "modelDps": 1021.95,
+          "absError": 957.325
+        },
+        {
+          "uptime": 0.91,
+          "modelDps": 1030.9625,
+          "absError": 966.3375000000001
+        },
+        {
+          "uptime": 0.92,
+          "modelDps": 1035.175,
+          "absError": 970.55
+        },
+        {
+          "uptime": 0.93,
+          "modelDps": 1083.55,
+          "absError": 1018.925
+        },
+        {
+          "uptime": 0.94,
+          "modelDps": 1064.4875,
+          "absError": 999.8625
+        },
+        {
+          "uptime": 0.95,
+          "modelDps": 1092.4,
+          "absError": 1027.775
+        },
+        {
+          "uptime": 0.96,
+          "modelDps": 1117.95,
+          "absError": 1053.325
+        },
+        {
+          "uptime": 0.97,
+          "modelDps": 1174.25,
+          "absError": 1109.625
+        },
+        {
+          "uptime": 0.98,
+          "modelDps": 1164.575,
+          "absError": 1099.95
+        },
+        {
+          "uptime": 0.99,
+          "modelDps": 1166.5625,
+          "absError": 1101.9375
+        },
+        {
+          "uptime": 1.0,
+          "modelDps": 1211.75,
+          "absError": 1147.125
+        }
+      ],
+      "closest": {
+        "uptime": 0.0,
+        "modelDps": 69.1125,
+        "absError": 4.487499999999997
+      }
+    }
+  },
+  "actualWarnings": {
+    "TS01": [
+      {
+        "damage": 12,
+        "first": 1,
+        "stop": 72,
+        "tick": 60
+      }
+    ],
+    "TS02": [
+      {
+        "damage": 16,
+        "first": 1,
+        "stop": 78,
+        "tick": 66
+      }
+    ],
+    "TS03": [
+      {
+        "damage": 18,
+        "first": 1,
+        "stop": 84,
+        "tick": 64
+      }
+    ],
+    "TS04": [
+      {
+        "damage": 18,
+        "first": 1,
+        "stop": 101,
+        "tick": 87
+      }
+    ],
+    "TS05": [
+      {
+        "damage": 17,
+        "first": 1,
+        "stop": 100,
+        "tick": 90
+      },
+      {
+        "damage": 17,
+        "first": 60,
+        "stop": 162,
+        "tick": 150
+      }
+    ],
+    "TS06": [
+      {
+        "damage": 16,
+        "first": 1,
+        "stop": 95,
+        "tick": 83
+      },
+      {
+        "damage": 16,
+        "first": 44,
+        "stop": 139,
+        "tick": 127
+      }
+    ],
+    "TS07": [
+      {
+        "damage": 16,
+        "first": 1,
+        "stop": 80,
+        "tick": 66
+      },
+      {
+        "damage": 16,
+        "first": 80,
+        "stop": 158,
+        "tick": 146
+      },
+      {
+        "damage": 16,
+        "first": 160,
+        "stop": 240,
+        "tick": 226
+      }
+    ],
+    "TS08": [
+      {
+        "damage": 20,
+        "first": 1,
+        "stop": 82,
+        "tick": 68
+      },
+      {
+        "damage": 20,
+        "first": 68,
+        "stop": 150,
+        "tick": 136
+      }
+    ],
+    "TS09": [
+      {
+        "damage": 21,
+        "first": 1,
+        "stop": 76,
+        "tick": 60
+      },
+      {
+        "damage": 21,
+        "first": 1,
+        "stop": 76,
+        "tick": 60
+      },
+      {
+        "damage": 21,
+        "first": 74,
+        "stop": 150,
+        "tick": 134
+      }
+    ]
+  },
+  "phases": [
+    [
+      "TS01",
+      "TS02",
+      "TS03"
+    ],
+    [
+      "TS04",
+      "TS05",
+      "TS06",
+      "TS02"
+    ],
+    [
+      "TS07",
+      "TS08",
+      "TS09",
+      "TS02"
+    ]
+  ],
+  "thresholds": [
+    0.7,
+    0.34
+  ],
+  "conditions": {
+    "regular-60000": {
+      "solRefreshedSingleRotation": {
+        "n": 1000,
+        "wins": 1000,
+        "rate": 1.0,
+        "medianWinSeconds": 70.16666666666667,
+        "winsAbove480": 0
+      },
+      "actualPhasesAndZones": {
+        "n": 1000,
+        "wins": 998,
+        "rate": 0.998,
+        "medianWinSeconds": 75.85,
+        "winsAbove480": 0
+      },
+      "openingUptime": {
+        "0": {
+          "n": 1000,
+          "wins": 652,
+          "rate": 0.652,
+          "medianWinSeconds": 147.86666666666667,
+          "winsAbove480": 0
+        },
+        "15": {
+          "n": 1000,
+          "wins": 0,
+          "rate": 0.0,
+          "medianWinSeconds": null,
+          "winsAbove480": 0
+        },
+        "30": {
+          "n": 1000,
+          "wins": 0,
+          "rate": 0.0,
+          "medianWinSeconds": null,
+          "winsAbove480": 0
+        }
+      },
+      "reactionAndInput": {
+        "0": {
+          "n": 1000,
+          "wins": 999,
+          "rate": 0.999,
+          "medianWinSeconds": 76.46666666666667,
+          "winsAbove480": 0
+        },
+        "15": {
+          "n": 1000,
+          "wins": 783,
+          "rate": 0.783,
+          "medianWinSeconds": 68.25,
+          "winsAbove480": 0
+        },
+        "30": {
+          "n": 1000,
+          "wins": 331,
+          "rate": 0.331,
+          "medianWinSeconds": 65.18333333333334,
+          "winsAbove480": 0
+        }
+      }
+    },
+    "regular-80000": {
+      "solRefreshedSingleRotation": {
+        "n": 1000,
+        "wins": 1000,
+        "rate": 1.0,
+        "medianWinSeconds": 91.86666666666666,
+        "winsAbove480": 0
+      },
+      "actualPhasesAndZones": {
+        "n": 1000,
+        "wins": 974,
+        "rate": 0.974,
+        "medianWinSeconds": 101.66666666666667,
+        "winsAbove480": 0
+      },
+      "openingUptime": {
+        "0": {
+          "n": 1000,
+          "wins": 143,
+          "rate": 0.143,
+          "medianWinSeconds": 204.66666666666666,
+          "winsAbove480": 0
+        },
+        "15": {
+          "n": 1000,
+          "wins": 0,
+          "rate": 0.0,
+          "medianWinSeconds": null,
+          "winsAbove480": 0
+        },
+        "30": {
+          "n": 1000,
+          "wins": 0,
+          "rate": 0.0,
+          "medianWinSeconds": null,
+          "winsAbove480": 0
+        }
+      },
+      "reactionAndInput": {
+        "0": {
+          "n": 1000,
+          "wins": 983,
+          "rate": 0.983,
+          "medianWinSeconds": 103.11666666666666,
+          "winsAbove480": 0
+        },
+        "15": {
+          "n": 1000,
+          "wins": 297,
+          "rate": 0.297,
+          "medianWinSeconds": 93.83333333333333,
+          "winsAbove480": 0
+        },
+        "30": {
+          "n": 1000,
+          "wins": 22,
+          "rate": 0.022,
+          "medianWinSeconds": 87.90833333333333,
+          "winsAbove480": 0
+        }
+      }
+    },
+    "expert-60000": {
+      "solRefreshedSingleRotation": {
+        "n": 1000,
+        "wins": 1000,
+        "rate": 1.0,
+        "medianWinSeconds": 65.4,
+        "winsAbove480": 0
+      },
+      "actualPhasesAndZones": {
+        "n": 1000,
+        "wins": 1000,
+        "rate": 1.0,
+        "medianWinSeconds": 73.95,
+        "winsAbove480": 0
+      },
+      "openingUptime": {
+        "0": {
+          "n": 1000,
+          "wins": 995,
+          "rate": 0.995,
+          "medianWinSeconds": 164.23333333333332,
+          "winsAbove480": 9
+        },
+        "15": {
+          "n": 1000,
+          "wins": 0,
+          "rate": 0.0,
+          "medianWinSeconds": null,
+          "winsAbove480": 0
+        },
+        "30": {
+          "n": 1000,
+          "wins": 0,
+          "rate": 0.0,
+          "medianWinSeconds": null,
+          "winsAbove480": 0
+        }
+      },
+      "reactionAndInput": {
+        "0": {
+          "n": 1000,
+          "wins": 1000,
+          "rate": 1.0,
+          "medianWinSeconds": 73.95,
+          "winsAbove480": 0
+        },
+        "15": {
+          "n": 1000,
+          "wins": 1000,
+          "rate": 1.0,
+          "medianWinSeconds": 65.2,
+          "winsAbove480": 0
+        },
+        "30": {
+          "n": 1000,
+          "wins": 994,
+          "rate": 0.994,
+          "medianWinSeconds": 61.11666666666667,
+          "winsAbove480": 0
+        }
+      }
+    }
+  }
+}

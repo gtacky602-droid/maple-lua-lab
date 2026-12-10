@@ -1,0 +1,679 @@
+{
+  "modelSourceSha256": "e8fbc2291b34e26c86378f364cdc8a200c2c4c48c0c8c7ef73470352a80b814f",
+  "openingModelSha256": "262f3293f3737f3a18f7eed76f4cb2f7cadf4ec993d1bd99f411102b34ac47e6",
+  "training": {
+    "0": {
+      "fixedReactionTrainingSeeds": [
+        229758416,
+        687859569,
+        922849643,
+        1025407742
+      ],
+      "trials": 8,
+      "contacts": {
+        "0/TS01/0": {
+          "opportunities": 44,
+          "hits": 0,
+          "damage": {}
+        },
+        "0/TS02/0": {
+          "opportunities": 39,
+          "hits": 0,
+          "damage": {}
+        },
+        "0/TS03/0": {
+          "opportunities": 36,
+          "hits": 0,
+          "damage": {}
+        },
+        "1/TS04/0": {
+          "opportunities": 45,
+          "hits": 1,
+          "damage": {
+            "52": 1
+          }
+        },
+        "1/TS05/0": {
+          "opportunities": 45,
+          "hits": 4,
+          "damage": {
+            "49": 4
+          }
+        },
+        "1/TS05/1": {
+          "opportunities": 45,
+          "hits": 0,
+          "damage": {}
+        },
+        "1/TS06/0": {
+          "opportunities": 41,
+          "hits": 9,
+          "damage": {
+            "47": 9
+          }
+        },
+        "1/TS06/1": {
+          "opportunities": 41,
+          "hits": 3,
+          "damage": {
+            "47": 3
+          }
+        },
+        "1/TS02/0": {
+          "opportunities": 38,
+          "hits": 0,
+          "damage": {}
+        },
+        "2/TS07/0": {
+          "opportunities": 29,
+          "hits": 0,
+          "damage": {}
+        },
+        "2/TS07/1": {
+          "opportunities": 28,
+          "hits": 0,
+          "damage": {}
+        },
+        "2/TS07/2": {
+          "opportunities": 28,
+          "hits": 0,
+          "damage": {}
+        },
+        "2/TS08/0": {
+          "opportunities": 28,
+          "hits": 0,
+          "damage": {}
+        },
+        "2/TS08/1": {
+          "opportunities": 28,
+          "hits": 0,
+          "damage": {}
+        },
+        "2/TS09/0": {
+          "opportunities": 28,
+          "hits": 0,
+          "damage": {}
+        },
+        "2/TS09/1": {
+          "opportunities": 28,
+          "hits": 1,
+          "damage": {
+            "61": 1
+          }
+        },
+        "2/TS02/0": {
+          "opportunities": 27,
+          "hits": 0,
+          "damage": {}
+        }
+      },
+      "phases": {
+        "0": {
+          "fights": 8,
+          "seconds": 313.85,
+          "damage": 159640,
+          "dps": 508.6506292815039
+        },
+        "1": {
+          "fights": 8,
+          "seconds": 555.35,
+          "damage": 165904,
+          "dps": 298.7377329611957
+        },
+        "2": {
+          "fights": 8,
+          "seconds": 427.95,
+          "damage": 154456,
+          "dps": 360.9206683023718
+        }
+      }
+    },
+    "15": {
+      "fixedReactionTrainingSeeds": [
+        229758416,
+        687859569,
+        922849643,
+        1025407742
+      ],
+      "trials": 8,
+      "contacts": {
+        "0/TS01/0": {
+          "opportunities": 48,
+          "hits": 0,
+          "damage": {}
+        },
+        "0/TS02/0": {
+          "opportunities": 44,
+          "hits": 4,
+          "damage": {
+            "47": 4
+          }
+        },
+        "0/TS03/0": {
+          "opportunities": 44,
+          "hits": 0,
+          "damage": {}
+        },
+        "1/TS04/0": {
+          "opportunities": 68,
+          "hits": 32,
+          "damage": {
+            "52": 32
+          }
+        },
+        "1/TS05/0": {
+          "opportunities": 68,
+          "hits": 32,
+          "damage": {
+            "49": 32
+          }
+        },
+        "1/TS05/1": {
+          "opportunities": 64,
+          "hits": 4,
+          "damage": {
+            "49": 4
+          }
+        },
+        "1/TS06/0": {
+          "opportunities": 60,
+          "hits": 12,
+          "damage": {
+            "47": 12
+          }
+        },
+        "1/TS06/1": {
+          "opportunities": 60,
+          "hits": 4,
+          "damage": {
+            "47": 4
+          }
+        },
+        "1/TS02/0": {
+          "opportunities": 60,
+          "hits": 0,
+          "damage": {}
+        },
+        "2/TS07/0": {
+          "opportunities": 34,
+          "hits": 0,
+          "damage": {}
+        },
+        "2/TS07/1": {
+          "opportunities": 34,
+          "hits": 0,
+          "damage": {}
+        },
+        "2/TS07/2": {
+          "opportunities": 34,
+          "hits": 0,
+          "damage": {}
+        },
+        "2/TS08/0": {
+          "opportunities": 34,
+          "hits": 0,
+          "damage": {}
+        },
+        "2/TS08/1": {
+          "opportunities": 34,
+          "hits": 14,
+          "damage": {
+            "58": 14
+          }
+        },
+        "2/TS09/0": {
+          "opportunities": 32,
+          "hits": 0,
+          "damage": {}
+        },
+        "2/TS09/1": {
+          "opportunities": 32,
+          "hits": 16,
+          "damage": {
+            "61": 16
+          }
+        },
+        "2/TS02/0": {
+          "opportunities": 30,
+          "hits": 0,
+          "damage": {}
+        }
+      },
+      "phases": {
+        "0": {
+          "fights": 8,
+          "seconds": 357.6,
+          "damage": 159972,
+          "dps": 447.3489932885906
+        },
+        "1": {
+          "fights": 8,
+          "seconds": 819.4,
+          "damage": 112902,
+          "dps": 137.78618501342447
+        },
+        "2": {
+          "fights": 4,
+          "seconds": 496.85,
+          "damage": 77624,
+          "dps": 156.23226325852872
+        }
+      }
+    },
+    "30": {
+      "fixedReactionTrainingSeeds": [
+        229758416,
+        687859569,
+        922849643,
+        1025407742
+      ],
+      "trials": 8,
+      "contacts": {
+        "0/TS01/0": {
+          "opportunities": 100,
+          "hits": 0,
+          "damage": {}
+        },
+        "0/TS02/0": {
+          "opportunities": 96,
+          "hits": 4,
+          "damage": {
+            "47": 4
+          }
+        },
+        "0/TS03/0": {
+          "opportunities": 93,
+          "hits": 0,
+          "damage": {}
+        },
+        "1/TS04/0": {
+          "opportunities": 68,
+          "hits": 58,
+          "damage": {
+            "52": 58
+          }
+        },
+        "1/TS05/0": {
+          "opportunities": 67,
+          "hits": 48,
+          "damage": {
+            "49": 48
+          }
+        },
+        "1/TS05/1": {
+          "opportunities": 67,
+          "hits": 11,
+          "damage": {
+            "49": 11
+          }
+        },
+        "1/TS06/0": {
+          "opportunities": 64,
+          "hits": 15,
+          "damage": {
+            "47": 15
+          }
+        },
+        "1/TS06/1": {
+          "opportunities": 60,
+          "hits": 0,
+          "damage": {}
+        },
+        "1/TS02/0": {
+          "opportunities": 60,
+          "hits": 0,
+          "damage": {}
+        }
+      },
+      "phases": {
+        "0": {
+          "fights": 8,
+          "seconds": 741.95,
+          "damage": 151605,
+          "dps": 204.33317609003302
+        },
+        "1": {
+          "fights": 8,
+          "seconds": 820.0,
+          "damage": 124179,
+          "dps": 151.43780487804875
+        }
+      }
+    }
+  },
+  "phaseFits": {
+    "0": {
+      "0": {
+        "targetDps": 508.6506292815039,
+        "nearest": {
+          "uptime": 0.58,
+          "dps": 523.6833333333333
+        },
+        "seconds": 30,
+        "rangeDps": [
+          46.075,
+          984.7916666666666
+        ]
+      },
+      "1": {
+        "targetDps": 298.7377329611957,
+        "nearest": {
+          "uptime": 0.48,
+          "dps": 287.84166666666664
+        },
+        "seconds": 30,
+        "rangeDps": [
+          46.075,
+          966.375
+        ]
+      },
+      "2": {
+        "targetDps": 360.9206683023718,
+        "nearest": {
+          "uptime": 0.58,
+          "dps": 362.325
+        },
+        "seconds": 30,
+        "rangeDps": [
+          46.075,
+          916.1416666666667
+        ]
+      }
+    },
+    "15": {
+      "0": {
+        "targetDps": 447.3489932885906,
+        "nearest": {
+          "uptime": 0.42,
+          "dps": 451.625
+        },
+        "seconds": 30,
+        "rangeDps": [
+          46.075,
+          1156.9833333333333
+        ]
+      },
+      "1": {
+        "targetDps": 137.78618501342447,
+        "nearest": {
+          "uptime": 0.13,
+          "dps": 141.65833333333333
+        },
+        "seconds": 30,
+        "rangeDps": [
+          46.075,
+          972.575
+        ]
+      },
+      "2": {
+        "targetDps": 156.23226325852872,
+        "nearest": {
+          "uptime": 0.1,
+          "dps": 163.325
+        },
+        "seconds": 30,
+        "rangeDps": [
+          46.075,
+          1094.4666666666667
+        ]
+      }
+    },
+    "30": {
+      "0": {
+        "targetDps": 204.33317609003302,
+        "nearest": {
+          "uptime": 0.12,
+          "dps": 195.65833333333333
+        },
+        "seconds": 30,
+        "rangeDps": [
+          46.075,
+          1187.3916666666667
+        ]
+      },
+      "1": {
+        "targetDps": 151.43780487804875,
+        "nearest": {
+          "uptime": 0.12,
+          "dps": 149.675
+        },
+        "seconds": 30,
+        "rangeDps": [
+          46.075,
+          982.95
+        ]
+      }
+    }
+  },
+  "conditions": {
+    "regular-60000": {
+      "0": {
+        "contactOnly": {
+          "n": 1000,
+          "wins": 1000,
+          "rate": 1.0,
+          "medianWinSeconds": 77.23333333333333,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {}
+        },
+        "phaseUptime": {
+          "n": 1000,
+          "wins": 1000,
+          "rate": 1.0,
+          "medianWinSeconds": 78.025,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {}
+        }
+      },
+      "15": {
+        "contactOnly": {
+          "n": 1000,
+          "wins": 726,
+          "rate": 0.726,
+          "medianWinSeconds": 157.58333333333334,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {
+            "TS09": 152,
+            "TS08": 118,
+            "TS04": 2,
+            "TS06": 1,
+            "TS05": 1
+          }
+        },
+        "phaseUptime": {
+          "n": 1000,
+          "wins": 63,
+          "rate": 0.063,
+          "medianWinSeconds": 263.9,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {
+            "TS08": 380,
+            "TS09": 510,
+            "TS05": 27,
+            "TS04": 17,
+            "TS06": 3
+          }
+        }
+      },
+      "30": {
+        "contactOnly": {
+          "n": 1000,
+          "wins": 0,
+          "rate": 0.0,
+          "medianWinSeconds": null,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {
+            "timeout": 1000
+          }
+        },
+        "phaseUptime": {
+          "n": 1000,
+          "wins": 0,
+          "rate": 0.0,
+          "medianWinSeconds": null,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {
+            "TS05": 399,
+            "TS04": 376,
+            "TS06": 126,
+            "TS09": 14,
+            "TS07": 59,
+            "TS08": 25,
+            "TS02": 1
+          }
+        }
+      }
+    },
+    "regular-80000": {
+      "0": {
+        "contactOnly": {
+          "n": 1000,
+          "wins": 1000,
+          "rate": 1.0,
+          "medianWinSeconds": 105.66666666666667,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {}
+        },
+        "phaseUptime": {
+          "n": 1000,
+          "wins": 1000,
+          "rate": 1.0,
+          "medianWinSeconds": 108.01666666666667,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {}
+        }
+      },
+      "15": {
+        "contactOnly": {
+          "n": 1000,
+          "wins": 169,
+          "rate": 0.169,
+          "medianWinSeconds": 258.3333333333333,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {
+            "TS06": 37,
+            "TS09": 361,
+            "TS05": 91,
+            "TS08": 278,
+            "TS04": 64
+          }
+        },
+        "phaseUptime": {
+          "n": 1000,
+          "wins": 0,
+          "rate": 0.0,
+          "medianWinSeconds": null,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {
+            "TS05": 234,
+            "TS04": 215,
+            "TS08": 192,
+            "TS06": 124,
+            "TS09": 235
+          }
+        }
+      },
+      "30": {
+        "contactOnly": {
+          "n": 1000,
+          "wins": 0,
+          "rate": 0.0,
+          "medianWinSeconds": null,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {
+            "timeout": 1000
+          }
+        },
+        "phaseUptime": {
+          "n": 1000,
+          "wins": 0,
+          "rate": 0.0,
+          "medianWinSeconds": null,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {
+            "TS04": 432,
+            "TS05": 439,
+            "TS06": 129
+          }
+        }
+      }
+    },
+    "expert-60000": {
+      "0": {
+        "contactOnly": {
+          "n": 1000,
+          "wins": 1000,
+          "rate": 1.0,
+          "medianWinSeconds": 74.16666666666667,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {}
+        },
+        "phaseUptime": {
+          "n": 1000,
+          "wins": 1000,
+          "rate": 1.0,
+          "medianWinSeconds": 74.5,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {}
+        }
+      },
+      "15": {
+        "contactOnly": {
+          "n": 1000,
+          "wins": 816,
+          "rate": 0.816,
+          "medianWinSeconds": 149.1,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {
+            "TS09": 102,
+            "TS08": 78,
+            "TS05": 3,
+            "TS04": 1
+          }
+        },
+        "phaseUptime": {
+          "n": 1000,
+          "wins": 47,
+          "rate": 0.047,
+          "medianWinSeconds": 258.95,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {
+            "TS08": 395,
+            "TS09": 449,
+            "TS05": 42,
+            "TS06": 26,
+            "TS04": 41
+          }
+        }
+      },
+      "30": {
+        "contactOnly": {
+          "n": 1000,
+          "wins": 0,
+          "rate": 0.0,
+          "medianWinSeconds": null,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {
+            "timeout": 1000
+          }
+        },
+        "phaseUptime": {
+          "n": 1000,
+          "wins": 0,
+          "rate": 0.0,
+          "medianWinSeconds": null,
+          "winsAbove480": 0,
+          "lastMoveOrTimeout": {
+            "TS04": 426,
+            "TS05": 411,
+            "TS07": 23,
+            "TS06": 102,
+            "TS02": 2,
+            "TS08": 24,
+            "TS09": 12
+          }
+        }
+      }
+    }
+  }
+}
