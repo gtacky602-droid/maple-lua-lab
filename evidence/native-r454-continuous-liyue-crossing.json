@@ -1,0 +1,48 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "previous": "native-r454-continuous-valley-gear.json",
+  "frames": [
+    {
+      "file": "1418-r454-valley-level20-18.png",
+      "sha256": "52a12a230652f8ecf6abca03ee6138029846368033d4918c6798565936913040",
+      "observed": "銘記の谷・周辺、Lv19・EXP99.94%・HP162/162"
+    },
+    {
+      "file": "1418-r454-valley-level20-19.png",
+      "sha256": "229aeedd6ac4ed4a915da903833ee6a0e1d682b56dfa4276fec037e3dcfe1334",
+      "observed": "同じ谷でLv20・EXP0.84%・HP162/162"
+    },
+    {
+      "file": "1419-r454-lv20-valley-exit-gate.png",
+      "sha256": "4876613431cfe353477035bb1e761319182b62d2eab412a2bcecac396fa7426f",
+      "observed": "西の並木と神像へ歩いて帰還"
+    },
+    {
+      "file": "1420b-r454-statue-west-gate.png",
+      "sha256": "c07717e3924e41dcb1b2680ac475870488732e952add4e846ed13b4b8865e2ff",
+      "observed": "モンド・国境の道に到着。Lv20・HP162/162"
+    },
+    {
+      "file": "1421-r454-lv20-liyue-border-walk-2.png",
+      "sha256": "c991795655aad26ae1bb34030b259e3f950bc58e50f96de0ae153191de7866cd",
+      "observed": "国境の道でHP22/162"
+    },
+    {
+      "file": "1421b-r454-border-heal.png",
+      "sha256": "43564f5fe8bf133106fe9a540ed5380b9b881d9cbe48bf2ffc246ccb4fd2f46f",
+      "observed": "大回復薬でHP+81、103/162"
+    },
+    {
+      "file": "1421d-r454-level-gate-gate.png",
+      "sha256": "e31a64877306550b9cc7d91019c20c5bb7137b8cec5fe699f5e836bb00c96f5d",
+      "observed": "璃月・北の入口。Lv20・HP103/162"
+    },
+    {
+      "file": "1423-r454-harbor-hud.png",
+      "sha256": "2bb0fffa9f893f1d9f62ff78e2210c78bcc29e6050706f71ed5c204a2b6042c2",
+      "observed": "璃月・港の広場。Lv20・EXP0.84%・HP162/162"
+    }
+  ]
+}

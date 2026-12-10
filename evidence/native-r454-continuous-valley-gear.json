@@ -1,0 +1,58 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "previous": "native-r454-continuous-mondstadt-side5.json",
+  "frames": [
+    {
+      "file": "1374-r454-liyue-gate-level18.png",
+      "sha256": "74c0190b5d8a5428fffbfd23071118e442026d2d604dfe79c123ee4c55a1bbef",
+      "observed": "Lv18の入口で必要レベル20を表示"
+    },
+    {
+      "file": "1381-r454-enter-valley.png",
+      "sha256": "f3864fb9503da4b5cf24885a72879d5e3934836b8ccc7397f2c2b063e88f2b9b",
+      "observed": "銘記の谷・周辺に入場、Lv18・EXP84.42%・HP70/140"
+    },
+    {
+      "file": "1382-r454-valley-heal.png",
+      "sha256": "4d22ea5762989ef6af70277300818193fa593ddeaa54a8c66a05de81d8ade35d",
+      "observed": "大回復薬でHPが70上昇"
+    },
+    {
+      "file": "1390-r454-bag-check.png",
+      "sha256": "06df7044a273bacb705387ee509e562bae29236aca5ed0a11ed3215dc094f1aa",
+      "observed": "持ち物に聖遺物2個"
+    },
+    {
+      "file": "1397-r454-back-to-town-to-equip.png",
+      "sha256": "bed1c65ae415ff933e0aca6b724746285e17ef19ea5adf2dad63283863c7d65b",
+      "observed": "地図で城門広場へ帰還、Lv18・EXP92.54%"
+    },
+    {
+      "file": "1400-r454-equipped-amber-feather.png",
+      "sha256": "fefcde859b99110a2e8e523519c22680131ac56c3bf2411ef09c7ea505f850b0",
+      "observed": "Lv19・★3・強化0の羽、アンバー装備"
+    },
+    {
+      "file": "1402-r454-equipped-amber-timepiece.png",
+      "sha256": "e9ad30f2dacf5ae4544f73337b24e6de2816af05f8c3b8725f5d5f79bb629865",
+      "observed": "Lv19・★3・強化0の時計、アンバー装備"
+    },
+    {
+      "file": "1407-r454-geared-statue-return.png",
+      "sha256": "a3b2bc08dc60251ff2181ba0d1dc2f9c10c8166ed6e5d6dbeb1890d83f527454",
+      "observed": "地図で西の並木と神像に到着、装備後HP162/162"
+    },
+    {
+      "file": "1414-r454-confirm-valley-loaded.png",
+      "sha256": "8f3ddd2d46b9f3a2766060169aa20e169de0465b0535d2f271f3085fc14b4017",
+      "observed": "銘記の谷でLv19・EXP4.11%"
+    },
+    {
+      "file": "1417-r454-amber-equipped-valley-05.png",
+      "sha256": "863583ff72d72dc107adea65a4678a3e0d9b33697001c03ba5f16168a9fcf891",
+      "observed": "同じ狩場でLv19・EXP23.70%、HP162/162"
+    }
+  ]
+}
