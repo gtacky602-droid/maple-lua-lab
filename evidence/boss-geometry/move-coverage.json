@@ -1,11 +1,17 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 179,
-  "remainingMoves": 118,
+  "measuredMoves": 181,
+  "remainingMoves": 116,
   "groups": [
     {
       "source": "results.json",
       "cases": 212
+    },
+    {
+      "boss": "weekly/primal_fire",
+      "source": "primal-trials/results.json",
+      "packed": "primal-trials/stage.json",
+      "cases": 18
     },
     {
       "boss": "weekly/game_before_gate",
@@ -319,7 +325,10 @@
       "remaining": []
     },
     "weekly/primal_fire": {
-      "measured": [],
+      "measured": [
+        "WG14",
+        "WG15"
+      ],
       "remaining": [
         "WG01",
         "WG02",
@@ -334,8 +343,6 @@
         "WG11",
         "WG12",
         "WG13",
-        "WG14",
-        "WG15",
         "WG16",
         "WG17"
       ]
