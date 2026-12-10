@@ -39,7 +39,7 @@ return function(C,G,M)
    pixelsLine(rect,tipX-b.dir*3,tipY+4,headX,headY,pale,3)
    rect(startX-3,startY-2,7,7,'#c8a198')
   elseif c and not c.lamp and c.t<c.data.recovery[1] and (c.key~='RR05' or c.t>=48) then
-   local foot=c.key=='RR01' and c.t>=96
+   local foot=c.key=='RR01' and c.t>=c.windows[4].first-18
    local sy=b.y-(foot and 28 or 59)
    for i=0,2 do
     local length=active and 28 or 12
