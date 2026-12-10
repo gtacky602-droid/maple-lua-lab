@@ -1,0 +1,150 @@
+{
+  "driverSha256": "4ab186d0a4d83471731d42c21c0b0186c8f40ffcf7229c166743758a26982d68",
+  "attempts": 415,
+  "cells": 270,
+  "byStatus": {
+    "historical": 275,
+    "confirmed-replay": 124,
+    "not-a-loss": 16
+  },
+  "bosses": {
+    "andrius": {
+      "attempts": 76,
+      "losses": 76,
+      "originalUnknown": 67,
+      "recovered": 67,
+      "remaining": 0,
+      "moves": {
+        "WA04": 31,
+        "WA05": 34,
+        "WA10": 1,
+        "WA03": 1
+      }
+    },
+    "apep": {
+      "attempts": 18,
+      "losses": 18,
+      "originalUnknown": 9,
+      "recovered": 9,
+      "remaining": 0,
+      "moves": {
+        "WP03": 9
+      }
+    },
+    "azhdaha": {
+      "attempts": 18,
+      "losses": 18,
+      "originalUnknown": 6,
+      "recovered": 6,
+      "remaining": 0,
+      "moves": {
+        "WZ08": 6
+      }
+    },
+    "beidou": {
+      "attempts": 65,
+      "losses": 65,
+      "originalUnknown": 4,
+      "recovered": 4,
+      "remaining": 0,
+      "moves": {
+        "baited": 4
+      }
+    },
+    "childe": {
+      "attempts": 18,
+      "losses": 18,
+      "originalUnknown": 9,
+      "recovered": 9,
+      "remaining": 0,
+      "moves": {
+        "WC04": 1,
+        "WC01": 2,
+        "WC03": 1,
+        "WC05": 2,
+        "WC06": 1,
+        "WC02": 2
+      }
+    },
+    "dvalin": {
+      "attempts": 18,
+      "losses": 18,
+      "originalUnknown": 1,
+      "recovered": 1,
+      "remaining": 0,
+      "moves": {
+        "WD05": 1
+      }
+    },
+    "farka": {
+      "attempts": 36,
+      "losses": 36,
+      "originalUnknown": 12,
+      "recovered": 12,
+      "remaining": 0,
+      "moves": {
+        "FK02": 12
+      }
+    },
+    "loom": {
+      "attempts": 18,
+      "losses": 2,
+      "originalUnknown": 0,
+      "recovered": 0,
+      "remaining": 0,
+      "moves": {}
+    },
+    "raiden": {
+      "attempts": 18,
+      "losses": 18,
+      "originalUnknown": 1,
+      "recovered": 1,
+      "remaining": 0,
+      "moves": {
+        "WR01": 1
+      }
+    },
+    "shouki": {
+      "attempts": 18,
+      "losses": 18,
+      "originalUnknown": 9,
+      "recovered": 9,
+      "remaining": 0,
+      "moves": {
+        "WN03": 1,
+        "WN05": 5,
+        "WN01": 2,
+        "WN04": 1
+      }
+    },
+    "signora": {
+      "attempts": 18,
+      "losses": 18,
+      "originalUnknown": 0,
+      "recovered": 0,
+      "remaining": 0,
+      "moves": {}
+    },
+    "surveyor": {
+      "attempts": 76,
+      "losses": 76,
+      "originalUnknown": 1,
+      "recovered": 1,
+      "remaining": 0,
+      "moves": {
+        "TS01": 1
+      }
+    },
+    "wanderer": {
+      "attempts": 18,
+      "losses": 18,
+      "originalUnknown": 5,
+      "recovered": 5,
+      "remaining": 0,
+      "moves": {
+        "WD02": 4,
+        "WD01": 1
+      }
+    }
+  }
+}
