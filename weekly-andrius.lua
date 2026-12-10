@@ -67,6 +67,46 @@ return function(C)
    paint(layer,x,floor-6,math.min(6,right-x),3,color)
   end
  end
+ -- Charge path shared by the moving body, its warning and the contact overlay.
+ local function chargeX(c,t)
+  return c.origin+(c.finish-c.origin)*math.max(0,math.min(23,t-84))/24
+ end
+ local function drawChargeZone(layer,c,camera,paint)
+  if c.move.kind~='dash' or not c.finish or c.tick>=108 then return end
+  local active=c.tick>=84
+  local from=active and c.dashFrom or c.origin
+  local to=active and c.dashTo or chargeX(c,107)
+  if not from or not to then return end
+  local lo,hi=math.min(from,to),math.max(from,to)
+  local color=active and '#ffe0ad' or '#aff2ff'
+  -- Trace the two-pixel shell of the horizontal swept capsule at pixel centers.
+  local function span(radius,dy)
+   local width=math.sqrt(radius*radius-dy*dy)
+   return math.max(0,math.floor(lo-width-.5)+1),math.min(960,math.ceil(hi+width-.5))
+  end
+  local last={}
+  for y=404,479 do
+   local dy=y+.5-442
+   local left,right=span(38,dy)
+   local a,b=right,right
+   if math.abs(dy)<36 then a,b=span(36,dy) end
+   local nextRow={}
+   local function edge(x,ending)
+    if ending<=x then return end
+    local id=x..':'..ending
+    local r=last[id]
+    if r then r.h=r.h+1
+    else
+     paint(layer,x-camera,y,ending-x,1,color)
+     r=layer.draws[#layer.draws]
+    end
+    nextRow[id]=r
+   end
+   edge(left,a)
+   edge(b,right)
+   last=nextRow
+  end
+ end
  local function start(s,w,spec,id)
   if not id then
    local order=w.stage=='P2' and spec.rotation or spec.opening
@@ -145,7 +185,7 @@ return function(C)
    elseif t>=108 then body(w,c.center,spec.floorY);w.pose='land' end
   elseif m.kind=='dash' then
    if t<84 then w.pose='land' end
-   if t>=84 and t<108 then body(w,lerp(c.origin,c.finish,(t-84)/24),spec.floorY)
+   if t>=84 and t<108 then body(w,chargeX(c,t),spec.floorY)
    elseif t>=108 then body(w,c.finish,spec.floorY);w.pose='land' end
   elseif m.kind=='interlude' then transitionPosition(w,c,spec)
   end
@@ -217,7 +257,8 @@ return function(C)
    if c.variant=='ranged' then for i=1,3 do bolt(s,w,c,i,90,144,420+(i-1)*24,m.rangedDamage,'cryo',c.targets)end end
   elseif m.kind=='leap' and t>=108 and t<120 then area(s,w,c.seen[1],c.left,c.right,400,m.damage)
   elseif m.kind=='dash' and t>=84 and t<108 then
-   capsule(s,w,c.seen[1],c.lastX or c.origin,e.x,442,38,m.damage);c.lastX=e.x
+   c.dashFrom,c.dashTo=c.lastX or c.origin,e.x
+   capsule(s,w,c.seen[1],c.dashFrom,c.dashTo,442,38,m.damage);c.lastX=e.x
   elseif m.kind=='spin' and t>=84 and t<108 then area(s,w,c.seen[1],c.left,c.right,360,m.damage)
   elseif m.kind=='interlude' then
    if t>=150 and t<174 then capsule(s,w,c.seen[1],c.lastX1 or c.entry1,e.x,442,38,m.damage);c.lastX1=e.x
@@ -426,8 +467,9 @@ return function(C)
   C.drawAndriusWeeklyArt(layer,e.x-s.camera,e.y,variant..'-'..pose,height,mode,profile,e.dir>0,nil,wolfPose(c))
   if c then
    local m,t=c.move.kind,c.tick
+   drawChargeZone(layer,c,s.camera,rect)
    drawSpinZone(layer,c,spec.floorY,s.camera,rect)
-   local tellEnd=({swipe=72,tail=84,leap=120,dash=108})[m]
+   local tellEnd=({swipe=72,tail=84,leap=120})[m]
    if c.left and tellEnd and t<tellEnd then
     line(layer,c.left,c.right,476,ice)
    end

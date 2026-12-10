@@ -11,7 +11,7 @@ FLOOR=480
 BOSS='boss-29020101'
 
 
-def setup(core,vm,origin,facing,x):
+def setup(core,vm,origin,facing,x,move_id='WA05'):
     state=core.new(12)
     core.action(state,'story_start')
     core.grantExp(state,LEVELS[23]['maple_reference_total_exp_to_reach'],'quest')
@@ -23,7 +23,7 @@ def setup(core,vm,origin,facing,x):
     wolf.transitioned=True
     wolf.primary.x=origin
     wolf.primary.dir=facing
-    move=spec.moves.WA05
+    move=spec.moves[move_id]
     wolf.cast=vm.table(move=move,tick=0,origin=origin,originY=FLOOR,dir=facing,total=move.total,variant='melee',
                        seen=vm.table_from([{}, {}, {}],recursive=True),counts=vm.table(),bolts=vm.table())
     actor=state.actors[1]
