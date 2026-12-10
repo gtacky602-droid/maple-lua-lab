@@ -1,0 +1,53 @@
+{
+  "sourceFiles": [
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\p2-andrius-expert.jsonl.gz",
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\p2-andrius-regular.jsonl.gz",
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\standard-andrius-expert.jsonl.gz",
+    "C:\\Users\\tacky\\Documents\\genshin\\outputs\\maple-p2-boss-web-37dd35fd\\standard-andrius-regular.jsonl.gz",
+    "evidence\\p2-andrius-inputs\\holdout\\holdout.json",
+    "evidence\\p2-andrius-inputs\\holdout\\trials.jsonl.gz",
+    "evidence\\p2-andrius-inputs\\pilot-1.json",
+    "evidence\\p2-andrius-inputs\\pilot-2.json",
+    "evidence\\p2-andrius-inputs\\pilot-3.json",
+    "evidence\\p2-andrius-late-cues\\summary.json",
+    "evidence\\p2-andrius-late-cues\\trials.jsonl.gz",
+    "evidence\\p2-andrius-model\\calibration.json",
+    "evidence\\p2-andrius-model\\standard-gate.json",
+    "evidence\\p2-andrius-model\\windows.json",
+    "evidence\\p2-andrius-through-502\\observations.jsonl.gz",
+    "evidence\\p2-andrius-through-502\\summary.json",
+    "evidence\\p2-web-five\\wolf-cues\\wolf-latency-rows.json.gz",
+    "evidence\\p2-web-five\\wolf-cues\\wolf-latency.json",
+    "evidence\\p2-web-five\\wolf-floor-policy\\paired.json",
+    "evidence\\p2-web-five\\wolf-floor-proposal\\line24-lag0-rows.json.gz",
+    "evidence\\p2-web-five\\wolf-floor-proposal\\line24-lag0.json",
+    "evidence\\p2-web-five\\wolf-floor-proposal\\line24-lag5-rows.json.gz",
+    "evidence\\p2-web-five\\wolf-floor-proposal\\line24-lag5.json",
+    "evidence\\p2-web-five\\wolf-floor-proposal\\line25-lag5-rows.json.gz",
+    "evidence\\p2-web-five\\wolf-floor-proposal\\line25-lag5.json",
+    "evidence\\p2-web-five\\wolf-floor-proposal\\moving-target.json",
+    "evidence\\p2-web-five\\wolf-floor-proposal\\wolf-floor-pixels.json",
+    "evidence\\p2-web-five\\wolf-r502-model.json",
+    "evidence\\p2-weekly-expansion\\andrius.json"
+  ],
+  "previousDistinctSeeds": 64,
+  "developmentIndex": 1850,
+  "heldOutIndices": [
+    1851,
+    1852,
+    1853,
+    1854,
+    1855,
+    1856
+  ],
+  "selected": {
+    "1850": 140412489,
+    "1851": 597440565,
+    "1852": 1350701258,
+    "1853": 363474376,
+    "1854": 1292331473,
+    "1855": 1918994347,
+    "1856": 674876266
+  },
+  "overlap": []
+}
