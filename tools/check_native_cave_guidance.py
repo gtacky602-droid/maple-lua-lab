@@ -101,8 +101,9 @@ def main():
     parser.add_argument("candidate", type=Path)
     parser.add_argument("stage")
     parser.add_argument("out", type=Path)
+    parser.add_argument("--baseline-stage", default="MAPLE_R467")
     args = parser.parse_args()
-    original = measure(args.base, "MAPLE_R467")
+    original = measure(args.base, args.baseline_stage)
     candidate = measure(args.candidate, args.stage)
     before = {r["case"]: r for r in original}
     after = {r["case"]: r for r in candidate}
