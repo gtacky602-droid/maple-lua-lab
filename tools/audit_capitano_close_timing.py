@@ -113,15 +113,57 @@ def verify(source, output):
     )
 
 
-def packed(gil, out, readback):
+def capture_frames(ctx, folder):
+    from PIL import Image, ImageDraw
+    from measure_canopy_native_cleanup import to_image
+
+    panel = Image.new("RGB", (960, 4 * 168), "#232735")
+    titles = ImageDraw.Draw(panel)
+    results = []
+    for index, (key, offset) in enumerate(
+        (key, offset) for key in BASE for offset in (-80, 80)
+    ):
+        s, w, a = setup(key, offset)
+        sample = [0, w.cast.data.lock, 75]
+        row = []
+        for tick in range(76):
+            if tick in sample:
+                frame = ctx.C.frame(s, "sprite", "h64c32")
+                raster = ctx.raster(frame, 640, 360)
+                shot = to_image(raster, 640)
+                x = round(w.boss.x - s.camera)
+                shot = shot.crop((x - 160, 342, x + 160, 494)).convert("RGB")
+                panel.paste(shot, (320 * sample.index(tick), 168 * index + 16))
+                titles.text(
+                    (320 * sample.index(tick) + 2, 168 * index),
+                    f"{key}  start {offset:+}px  t{tick}  HP {a.hp}",
+                    fill="white",
+                )
+                row.append(
+                    dict(
+                        tick=tick,
+                        hp=a.hp,
+                        foregroundRectangles=len(raster),
+                        warningAreas=len(frame.endgameRun.areas),
+                    )
+                )
+            if tick < 75:
+                step(s)
+        assert row[-1]["hp"] < row[0]["hp"]
+        results.append(dict(move=key, offset=offset, samples=row))
+    panel.save(folder / "close-compositor.png")
+    (folder / "close-compositor.json").write_text(json.dumps(results, indent=2) + "\n")
+
+
+def packed(gil, out, readback, stage="CP_CLOSE_TIMING_TEST", captures=False):
     # The established mock starts all original embedded R465 modules; it adds
     # test-only state access. All executable script byte strings are verified first.
     harness_root = gil.parent.parent / "maple-native-r393-companion-ai"
     sys.path.insert(0, str(harness_root))
     import verify_readback as h
 
-    h.GIL = readback / "CP_CLOSE_TIMING_TEST.gil"
-    h.ROOT = readback / "work/CP_CLOSE_TIMING_TEST"
+    h.GIL = readback / (stage + ".gil")
+    h.ROOT = readback / "work" / stage
     modules = list((h.ROOT / "work/readback").glob("*.lua"))
     container = h.GIL.read_bytes()
     assert len(modules) == 57 and all(
@@ -162,6 +204,8 @@ def packed(gil, out, readback):
                     assert bool(row["hits"]) == (route == "idle"), row
                     rows.append(row)
         out.write_text(json.dumps(rows, separators=(",", ":")) + "\n")
+        if captures:
+            capture_frames(ctx, out.parent)
 
 
 if __name__ == "__main__":
@@ -169,8 +213,16 @@ if __name__ == "__main__":
     p.add_argument("output", type=Path)
     p.add_argument("--baseline-gil", type=Path)
     p.add_argument("--readback", type=Path)
+    p.add_argument("--stage", default="CP_CLOSE_TIMING_TEST")
+    p.add_argument("--captures", action="store_true")
     args = p.parse_args()
     if args.readback:
-        packed(args.baseline_gil.resolve(), args.output, args.readback.resolve())
+        packed(
+            args.baseline_gil.resolve(),
+            args.output,
+            args.readback.resolve(),
+            args.stage,
+            args.captures,
+        )
     else:
         verify("maple-lua-lab", args.output)
