@@ -141,6 +141,8 @@ for _ in range(3):
     normal(s,buds[0].x)
     step(s,24)
 step(s,180-c.t)
+assert len(c.shots)==1
+step(s,12)
 assert len(c.shots)==3
 normal(s,buds[0].x)
 assert events(s,'WG06:broken')[0].value==first_id

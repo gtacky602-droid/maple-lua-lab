@@ -255,7 +255,7 @@ return function(C)
  local function addObjects(s,w,spec,c)
   local kind=(c.key=='WG06' and 'bud') or (c.key=='WG14' and 'pillar') or 'gate'
   for i=1,(c.move.targets or 1) do
-   local x=kind=='gate' and w.primary.x or w.left+(spec.arena.right-w.left)*(.2+.3*(i-1))
+   local x=kind=='gate' and (w.left+spec.arena.right)/2 or w.left+(spec.arena.right-w.left)*(.2+.3*(i-1))
    local o={id=spec.entity+20+i,x=x,y=spec.floorY,hp=c.move.units,maxhp=c.move.units,
     hitTop=spec.floorY-120,hitBottom=spec.floorY-40,hitHalfWidth=kind=='gate' and 27 or 12,
     kind=kind,custom=true,boss=true,noRewards=true,weeklyPart=true,warning=0,respawn=math.huge,last=weakKeys(),seen=weakKeys()}
@@ -321,9 +321,14 @@ return function(C)
   local dir=owner and (c.mark<x and -1 or 1) or c.dir
   local count=c.key=='WG12' and 3 or 1
   local seen={}
+  c.shotSeq=(c.shotSeq or 0)+1
+  local wg01Offsets={-18,-6,6,18}
+  local fanDy={-0.85,0,0.85}
   for i=1,count do
    local z=spec.floorY-(c.key=='WG12' and (.55+(i-1)*.53)*U or .75*U)
-   local p={x=x,y=z,dx=dir*5*U/60,r=r,last=c.t+ttl,seen=seen,owner=owner,
+   if c.key=='WG01' then z=z+(wg01Offsets[((c.shotSeq-1)%4)+1] or 0) end
+   local dy=c.key=='WG12' and fanDy[i] or 0
+   local p={x=x,y=z,dx=dir*5*U/60,dy=dy,r=r,last=c.t+ttl,seen=seen,owner=owner,
     color=owner and ember or violet,erosion=c.key=='WG01'}
    c.shots[#c.shots+1]=p
   end
@@ -335,7 +340,7 @@ return function(C)
    else
     local z=ring(p.x,p.r,p.y+.57*U+p.r,2*p.r,p.color);z.erosion=p.erosion
     strike(s,w,spec,{z},p.seen,spec.damage.orb,c.key)
-    p.x=p.x+p.dx
+    p.x=p.x+p.dx;p.y=p.y+(p.dy or 0)
    end
   end
  end
@@ -382,11 +387,15 @@ return function(C)
   if c.t==m.groundAt then addGround(s,w,spec,c) end
   for _,p in ipairs(m.projectiles) do
    for _,at in ipairs(p.spawn_ticks or p.relative_spawn_ticks) do
-    if c.t==at then
-     if k=='WG06' then
-      c.mark=target(s,w.primary).x
-      for _,o in ipairs(w.objects) do if o.hp>0 then launch(w,spec,c,p.ttl_ticks,o) end end
-     else launch(w,spec,c,p.ttl_ticks) end
+    if k=='WG06' then
+     for idx,o in ipairs(w.objects) do
+      if o.hp>0 and c.t==at+(idx-1)*6 then
+       c.mark=target(s,w.primary).x
+       launch(w,spec,c,p.ttl_ticks,o)
+      end
+     end
+    elseif c.t==at then
+     launch(w,spec,c,p.ttl_ticks)
     end
    end
   end

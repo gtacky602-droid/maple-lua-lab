@@ -312,10 +312,16 @@ return function(C,M)
   if not w.cast then
    if w.rest>0 then w.rest=w.rest-1;return end
    if w.rewindLoss and not w.rewindUsed then start(s,w,spec,'WM17');return end
-   local key=spec.order[w.index];w.index=w.index%#spec.order+1
-   if (rules[key] or key=='WM08') and not ready(s) or key=='WM13' and w.clock<w.lastRift+spec.rift.spacing then
+   local key=w.deferred or spec.order[w.index]
+   if (rules[key] or key=='WM08') and not ready(s) then
+    w.deferred=key;w.deferTicks=(w.deferTicks or 0)+30
+    if w.deferTicks>=180 then w.deferred=nil;w.deferTicks=0;w.index=w.index%#spec.order+1 end
     w.rest=30;return
    end
+   if key=='WM13' and w.clock<w.lastRift+spec.rift.spacing then
+    w.deferred=nil;w.deferTicks=0;w.index=w.index%#spec.order+1;w.rest=30;return
+   end
+   if w.deferred then w.deferred=nil;w.deferTicks=0 else w.index=w.index%#spec.order+1 end
    start(s,w,spec,key);return
   end
   local c=w.cast

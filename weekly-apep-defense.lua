@@ -261,8 +261,14 @@ return function(C)
   end
   local q=d.queue[1]
   if q and q.due<=d.t then
+   local basics=0
+   for _,e in ipairs(d.units) do if e.role=='melee' or e.role=='ranged' then basics=basics+1 end end
    while #d.units<rule.limit and q.index<=#q.roles do
-    spawn(s,w,spec,d,q.roles[q.index]);q.index=q.index+1
+    local role=q.roles[q.index]
+    local isBasic=role=='melee' or role=='ranged'
+    if not isBasic and (#d.units-basics)>=math.max(1,rule.limit-2) then break end
+    spawn(s,w,spec,d,role);q.index=q.index+1
+    if isBasic then basics=basics+1 end
    end
    if q.index>#q.roles then table.remove(d.queue,1);d.lastWave=math.max(d.lastWave,d.t) end
   end
