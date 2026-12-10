@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {installChildeWaterSweep} from './native/childe-water-sweep.mjs';
+const [base,out]=process.argv.slice(2);assert(base && out && !fs.existsSync(out));
+const read=p=>fs.readFileSync(p,'utf8').replaceAll('\r\n','\n');
+const before=read(path.join(base,'MapleLogic009.lua'));
+const install=s=>installChildeWaterSweep(s,read('weekly-childe.lua'));
+const result=install(before);assert.throws(()=>install(result));
+fs.mkdirSync(out,{recursive:true});fs.writeFileSync(path.join(out,'MapleLogic009.lua'),result);
+fs.copyFileSync(path.join(base,'MapleView.lua'),path.join(out,'MapleView.lua'));

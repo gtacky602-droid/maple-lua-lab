@@ -1555,8 +1555,10 @@
       ]
     },
     "bodyMotionReview": {
-      "candidateMoveIds": [],
-      "remaining": "WC01の射撃準備、WC03・04の水刃の弧と回収姿勢。"
+      "candidateMoveIds": [
+        "WC04"
+      ],
+      "remaining": "水刃の払いはR460の通常・近接回転分岐を確認。WC01の射撃準備とWC03の水刃発射を照合。"
     }
   },
   {

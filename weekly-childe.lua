@@ -371,6 +371,34 @@ return function(C)
  end
 
  local ease=C.stygianEase
+ -- The front arm cuts across the body at the first contact. The scarf and rear
+ -- hand recoil on the return sweep, while the feet remain at their old anchor.
+ local function waterSweepPose(c)
+  if not c or c.id~='WC04' or c.cancelled then return end
+  local function smooth(t)
+   local v=math.max(0,math.min(1,t))
+   return v*v*(3-2*v)
+  end
+  local arm,shoulder,scarf=0,0,0
+  for i,window in ipairs(c.move.windows) do
+   local age=c.tick-window[1]
+   local side=(i==1 or not c.spin) and 1 or -1
+   local ready=smooth((age+28)/21)*(1-smooth((age+7)/8))
+   local release=smooth((age+7)/8)*(1-smooth((age-6)/17))
+   local trail=smooth((age+1)/10)*(1-smooth((age-14)/15))
+   arm=arm+side*(8*ready-19*release)
+   shoulder=shoulder+side*(4*ready-9*release)
+   scarf=scarf+side*(9*trail-3*ready)
+  end
+  if math.abs(arm)+math.abs(shoulder)+math.abs(scarf)<.02 then return end
+  return function(u,v)
+   local planted=1-smooth((v-.62)/.31)
+   local hand=(1-smooth((u-.23)/.24))*smooth((v-.36)/.24)
+   local back=smooth((u-.59)/.32)*smooth((v-.32)/.22)
+   return planted*(shoulder*(1-v)+arm*hand+back*scarf),
+    planted*(math.abs(shoulder)*.39-hand*math.abs(arm)*.42-back*math.abs(scarf)*.34)
+  end
+ end
  local function childePose(w,c)
   if w.shift then
    local shift=w.shift
@@ -484,8 +512,8 @@ return function(C)
   end
   local lean,dip,pull,release=childePose(w,c)
   local bodyArt=C.childeWeeklyArt[w.form==3 and 'foul' or 'human']
-  local pose
-  if math.abs(lean)+math.abs(dip)>.05 then
+  local pose=waterSweepPose(c)
+  if not pose and math.abs(lean)+math.abs(dip)>.05 then
    pose=function(u,v)
     local x,y=C.stygianGrip(-lean,dip,1,1-v)
     return x-(.5-u)*pull*10*(1-v),y
