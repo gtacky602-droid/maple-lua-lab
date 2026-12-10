@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 183,
-  "remainingMoves": 114,
+  "measuredMoves": 185,
+  "remainingMoves": 112,
   "groups": [
     {
       "source": "results.json",
@@ -24,6 +24,12 @@
       "source": "gate-king-steps/results.json",
       "packed": "gate-king-steps/stage.json",
       "cases": 2
+    },
+    {
+      "boss": "stygian/ronova",
+      "source": "ronova-bolts/results.json",
+      "packed": "ronova-bolts/stage.json",
+      "cases": 4
     },
     {
       "boss": "stygian/beidou",
@@ -515,19 +521,19 @@
     },
     "stygian/ronova": {
       "measured": [
+        "RN01",
         "RN04",
         "RN05",
         "RN07",
+        "RN10",
         "RN11"
       ],
       "remaining": [
-        "RN01",
         "RN02",
         "RN03",
         "RN06",
         "RN08",
         "RN09",
-        "RN10",
         "RN12"
       ]
     }

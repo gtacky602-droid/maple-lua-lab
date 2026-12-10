@@ -1,0 +1,3302 @@
+{
+  "cases": {
+    "RN01-L": {
+      "failedTicks": 0,
+      "before": {
+        "ticks": 210,
+        "active": 96,
+        "missingPixels": 31690,
+        "extraPixels": 23153,
+        "failedTicks": 96,
+        "hiddenActiveTicks": 0,
+        "peakRects": 6
+      },
+      "after": {
+        "ticks": 210,
+        "active": 96,
+        "missingPixels": 0,
+        "extraPixels": 0,
+        "failedTicks": 0,
+        "hiddenActiveTicks": 0,
+        "peakRects": 48
+      },
+      "control": {
+        "x": 485.0,
+        "dir": -1,
+        "ticks": 210,
+        "y": 480,
+        "hits": [
+          [
+            105,
+            105,
+            35
+          ]
+        ],
+        "hp": 105,
+        "hp0": 140
+      }
+    },
+    "RN01-R": {
+      "failedTicks": 0,
+      "before": {
+        "ticks": 210,
+        "active": 96,
+        "missingPixels": 31690,
+        "extraPixels": 23153,
+        "failedTicks": 96,
+        "hiddenActiveTicks": 0,
+        "peakRects": 6
+      },
+      "after": {
+        "ticks": 210,
+        "active": 96,
+        "missingPixels": 0,
+        "extraPixels": 0,
+        "failedTicks": 0,
+        "hiddenActiveTicks": 0,
+        "peakRects": 48
+      },
+      "control": {
+        "x": 665.0,
+        "dir": 1,
+        "ticks": 210,
+        "y": 480,
+        "hits": [
+          [
+            105,
+            105,
+            35
+          ]
+        ],
+        "hp": 105,
+        "hp0": 140
+      }
+    },
+    "RN10-L": {
+      "failedTicks": 0,
+      "before": {
+        "ticks": 288,
+        "active": 120,
+        "missingPixels": 33940,
+        "extraPixels": 15532,
+        "failedTicks": 120,
+        "hiddenActiveTicks": 1,
+        "peakRects": 2
+      },
+      "after": {
+        "ticks": 288,
+        "active": 120,
+        "missingPixels": 0,
+        "extraPixels": 0,
+        "failedTicks": 0,
+        "hiddenActiveTicks": 0,
+        "peakRects": 18
+      },
+      "control": {
+        "x": 485.0,
+        "dir": -1,
+        "ticks": 288,
+        "y": 480,
+        "hits": [
+          [
+            66,
+            98,
+            42
+          ],
+          [
+            191,
+            56,
+            42
+          ]
+        ],
+        "hp": 56,
+        "hp0": 140
+      }
+    },
+    "RN10-R": {
+      "failedTicks": 0,
+      "before": {
+        "ticks": 288,
+        "active": 116,
+        "missingPixels": 33018,
+        "extraPixels": 14884,
+        "failedTicks": 116,
+        "hiddenActiveTicks": 2,
+        "peakRects": 2
+      },
+      "after": {
+        "ticks": 288,
+        "active": 116,
+        "missingPixels": 0,
+        "extraPixels": 0,
+        "failedTicks": 0,
+        "hiddenActiveTicks": 0,
+        "peakRects": 18
+      },
+      "control": {
+        "x": 665.0,
+        "dir": 1,
+        "ticks": 288,
+        "y": 480,
+        "hits": [
+          [
+            66,
+            98,
+            42
+          ],
+          [
+            189,
+            56,
+            42
+          ]
+        ],
+        "hp": 56,
+        "hp0": 140
+      }
+    }
+  },
+  "openingOnly": {
+    "RN08-L": {
+      "failedTicks": 0,
+      "before": {
+        "ticks": 252,
+        "active": 72,
+        "missingPixels": 34245,
+        "extraPixels": 26183,
+        "failedTicks": 72,
+        "hiddenActiveTicks": 0,
+        "peakRects": 6
+      },
+      "after": {
+        "ticks": 252,
+        "active": 72,
+        "missingPixels": 0,
+        "extraPixels": 0,
+        "failedTicks": 0,
+        "hiddenActiveTicks": 0,
+        "peakRects": 50
+      },
+      "control": {
+        "x": 485.0,
+        "dir": -1,
+        "ticks": 252,
+        "y": 480,
+        "hits": [
+          [
+            129,
+            103,
+            37
+          ]
+        ],
+        "hp": 103,
+        "hp0": 140
+      }
+    },
+    "RN08-R": {
+      "failedTicks": 0,
+      "before": {
+        "ticks": 252,
+        "active": 63,
+        "missingPixels": 30022,
+        "extraPixels": 22711,
+        "failedTicks": 63,
+        "hiddenActiveTicks": 1,
+        "peakRects": 6
+      },
+      "after": {
+        "ticks": 252,
+        "active": 63,
+        "missingPixels": 0,
+        "extraPixels": 0,
+        "failedTicks": 0,
+        "hiddenActiveTicks": 0,
+        "peakRects": 50
+      },
+      "control": {
+        "x": 665.0,
+        "dir": 1,
+        "ticks": 252,
+        "y": 480,
+        "hits": [
+          [
+            129,
+            103,
+            37
+          ]
+        ],
+        "hp": 103,
+        "hp0": 140
+      }
+    }
+  },
+  "inputs": [
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "cross-dodge",
+      "x": 82.5,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "cross-walk",
+      "x": 20,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": -1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "cross-dodge",
+      "x": 135.0,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "cross-walk",
+      "x": 35.0,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "cross-dodge",
+      "x": 187.5,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "cross-walk",
+      "x": 87.5,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "cross-dodge",
+      "x": 114.0,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "cross-walk",
+      "x": 20,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "cross-dodge",
+      "x": 166.5,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "cross-walk",
+      "x": 66.5,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "cross-dodge",
+      "x": 219.0,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "cross-walk",
+      "x": 119.0,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN01-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 210,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          106,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          106,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          54,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          96,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          96,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          58,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          96,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          54,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          104,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          104,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          56,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          104,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          82,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          82,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          62,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          82,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "cross-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          58,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "cross-walk",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": -1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          106,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "cross-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          63,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "cross-walk",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          54,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          96,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          96,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "cross-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "cross-walk",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          58,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          96,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "cross-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          61,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "cross-walk",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          54,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          104,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          104,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "cross-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          67,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "cross-walk",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          56,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          104,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          82,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          82,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "cross-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "cross-walk",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          62,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": [
+        [
+          82,
+          98,
+          42
+        ]
+      ],
+      "hp": 98,
+      "hp0": 140
+    },
+    {
+      "case": "RN10-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 288,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "cross-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "cross-walk",
+      "x": 940,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "hold-jump",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-L",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "aim-dodge",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "cross-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "cross-walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 0,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "cross-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "cross-walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 15,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "cross-dodge",
+      "x": 40.5,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "cross-walk",
+      "x": 20,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 15,
+      "latency": 30,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "cross-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "cross-walk",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 0,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "cross-dodge",
+      "x": 20,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "cross-walk",
+      "x": 20,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 15,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "walk",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "cross-dodge",
+      "x": 72.0,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "cross-walk",
+      "x": 20,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "hold-jump",
+      "x": 940,
+      "dir": 1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    },
+    {
+      "case": "RN08-R",
+      "reaction": 24,
+      "latency": 30,
+      "policy": "aim-dodge",
+      "x": 20,
+      "dir": -1,
+      "ticks": 252,
+      "y": 480,
+      "hits": {},
+      "hp": 140,
+      "hp0": 140
+    }
+  ],
+  "foregroundSamples": {
+    "RN01--1-R518": {
+      "width": 592,
+      "runs": 5353
+    },
+    "RN01--1-R519": {
+      "width": 592,
+      "runs": 5345
+    },
+    "RN01-1-R518": {
+      "width": 592,
+      "runs": 4880
+    },
+    "RN01-1-R519": {
+      "width": 592,
+      "runs": 4876
+    },
+    "RN10--1-R518": {
+      "width": 592,
+      "runs": 5326
+    },
+    "RN10--1-R519": {
+      "width": 592,
+      "runs": 5333
+    },
+    "RN10-1-R518": {
+      "width": 592,
+      "runs": 4857
+    },
+    "RN10-1-R519": {
+      "width": 592,
+      "runs": 4866
+    },
+    "RN08--1-R518": {
+      "width": 592,
+      "runs": 5334
+    },
+    "RN08--1-R519": {
+      "width": 592,
+      "runs": 5293
+    },
+    "RN08-1-R518": {
+      "width": 592,
+      "runs": 5018
+    },
+    "RN08-1-R519": {
+      "width": 592,
+      "runs": 5011
+    }
+  }
+}

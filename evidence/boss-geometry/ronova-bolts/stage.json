@@ -1,0 +1,19 @@
+{
+  "geometry": {
+    "cases": 4,
+    "failedFrames": 0,
+    "partialRN08": 2,
+    "totalTicksIncludingPartial": 1500,
+    "activeTicksIncludingPartial": 563
+  },
+  "regressions": {
+    "field": 50,
+    "weekly": 16,
+    "ordinaryAreas": 7,
+    "ordinaryFrames": 175
+  },
+  "inputCases": 36,
+  "policies": 6,
+  "safeWithAtLeastOneRoute": 36,
+  "webAndPackedCasesAndHPMatch": true
+}
