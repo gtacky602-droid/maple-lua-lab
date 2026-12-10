@@ -1,0 +1,1033 @@
+{
+ "fps": 60,
+ "view_px": [
+  960,
+  540
+ ],
+ "max_distance_px": 0.0,
+ "max_timing_error_frames": 0,
+ "cases": {
+  "WD01-L": {
+   "frames": 198,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 72,
+      "end": 101,
+      "move": "WD01",
+      "tick": 72
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     42,
+     71
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 30,
+   "overlay": "WD01-L-attack-f72.png"
+  },
+  "WD01-R": {
+   "frames": 198,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 72,
+      "end": 101,
+      "move": "WD01",
+      "tick": 72
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     42,
+     71
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 30,
+   "overlay": "WD01-R-attack-f72.png"
+  },
+  "WD01-L-mid": {
+   "frames": 198,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 72,
+      "end": 101,
+      "move": "WD01",
+      "tick": 72
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     42,
+     71
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 30,
+   "overlay": "WD01-L-mid-attack-f72.png"
+  },
+  "WD02-L": {
+   "frames": 192,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 90,
+      "end": 101,
+      "move": "WD02",
+      "tick": 90
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     36,
+     89
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 12,
+   "overlay": "WD02-L-attack-f90.png"
+  },
+  "WD02-R": {
+   "frames": 192,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 90,
+      "end": 101,
+      "move": "WD02",
+      "tick": 90
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     36,
+     89
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 12,
+   "overlay": "WD02-R-attack-f90.png"
+  },
+  "WD02-L-mid": {
+   "frames": 192,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 90,
+      "end": 101,
+      "move": "WD02",
+      "tick": 90
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     36,
+     89
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 12,
+   "overlay": "WD02-L-mid-attack-f90.png"
+  },
+  "WD04-L": {
+   "frames": 240,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 72,
+      "end": 168,
+      "move": "WD04",
+      "tick": 72
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     54,
+     167
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 97,
+   "overlay": "WD04-L-attack-f72.png"
+  },
+  "WD04-R": {
+   "frames": 240,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 72,
+      "end": 168,
+      "move": "WD04",
+      "tick": 72
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     54,
+     167
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 97,
+   "overlay": "WD04-R-attack-f72.png"
+  },
+  "WD04-L-mid": {
+   "frames": 240,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 72,
+      "end": 168,
+      "move": "WD04",
+      "tick": 72
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     54,
+     167
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 97,
+   "overlay": "WD04-L-mid-attack-f72.png"
+  },
+  "WD06-L": {
+   "frames": 300,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 180,
+      "end": 191,
+      "move": "WD06",
+      "tick": 180
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     60,
+     179
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 12,
+   "overlay": "WD06-L-attack-f180.png"
+  },
+  "WD06-R": {
+   "frames": 300,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 180,
+      "end": 191,
+      "move": "WD06",
+      "tick": 180
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     60,
+     179
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 12,
+   "overlay": "WD06-R-attack-f180.png"
+  },
+  "WD06-L-mid": {
+   "frames": 300,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 180,
+      "end": 191,
+      "move": "WD06",
+      "tick": 180
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     60,
+     179
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 12,
+   "overlay": "WD06-L-mid-attack-f180.png"
+  },
+  "WD07-L": {
+   "frames": 300,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 120,
+      "end": 131,
+      "move": "WD07",
+      "tick": 120
+     },
+     {
+      "start": 150,
+      "end": 161,
+      "move": "WD07",
+      "tick": 150
+     },
+     {
+      "start": 180,
+      "end": 191,
+      "move": "WD07",
+      "tick": 180
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     60,
+     191
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 36,
+   "overlay": "WD07-L-attack-f120.png"
+  },
+  "WD07-R": {
+   "frames": 300,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 120,
+      "end": 131,
+      "move": "WD07",
+      "tick": 120
+     },
+     {
+      "start": 150,
+      "end": 161,
+      "move": "WD07",
+      "tick": 150
+     },
+     {
+      "start": 180,
+      "end": 191,
+      "move": "WD07",
+      "tick": 180
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     60,
+     191
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 36,
+   "overlay": "WD07-R-attack-f120.png"
+  },
+  "WD07-L-mid": {
+   "frames": 300,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 120,
+      "end": 131,
+      "move": "WD07",
+      "tick": 120
+     },
+     {
+      "start": 150,
+      "end": 161,
+      "move": "WD07",
+      "tick": 150
+     },
+     {
+      "start": 180,
+      "end": 191,
+      "move": "WD07",
+      "tick": 180
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     60,
+     191
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 36,
+   "overlay": "WD07-L-mid-attack-f120.png"
+  },
+  "WD04-R-mid": {
+   "frames": 240,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 72,
+      "end": 168,
+      "move": "WD04",
+      "tick": 72
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     54,
+     167
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 97,
+   "overlay": "WD04-R-mid-attack-f72.png"
+  },
+  "WD05-L": {
+   "frames": 960,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 270,
+      "end": 281,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 462,
+      "end": 473,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 654,
+      "end": 665,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 846,
+      "end": 857,
+      "move": "WD02",
+      "tick": 90
+     }
+    ],
+    "hazard": [
+     {
+      "start": 180,
+      "end": 779,
+      "move": "WD05",
+      "tick": 180
+     }
+    ]
+   },
+   "paleCueFrames": [
+    [
+     216,
+     269
+    ],
+    [
+     408,
+     461
+    ],
+    [
+     600,
+     653
+    ],
+    [
+     792,
+     845
+    ]
+   ],
+   "hazardCueFrames": [
+    [
+     60,
+     179
+    ]
+   ],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 612,
+   "overlay": "WD05-L-hazard-f180.png"
+  },
+  "WD05-L-rewarn": {
+   "frames": 1400,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 804,
+      "end": 815,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 996,
+      "end": 1007,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 1188,
+      "end": 1199,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 1380,
+      "end": 1391,
+      "move": "WD02",
+      "tick": 90
+     }
+    ],
+    "hazard": [
+     {
+      "start": 180,
+      "end": 180,
+      "move": "WD05",
+      "tick": 180
+     },
+     {
+      "start": 775,
+      "end": 1373,
+      "move": "WD02",
+      "tick": 61
+     }
+    ]
+   },
+   "paleCueFrames": [
+    [
+     750,
+     803
+    ],
+    [
+     942,
+     995
+    ],
+    [
+     1134,
+     1187
+    ],
+    [
+     1326,
+     1379
+    ]
+   ],
+   "hazardCueFrames": [
+    [
+     60,
+     179
+    ],
+    [
+     714,
+     774
+    ]
+   ],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 612,
+   "overlay": "WD05-L-rewarn-hazard-f180.png"
+  },
+  "WD05-R": {
+   "frames": 960,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 270,
+      "end": 281,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 462,
+      "end": 473,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 654,
+      "end": 665,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 846,
+      "end": 857,
+      "move": "WD02",
+      "tick": 90
+     }
+    ],
+    "hazard": [
+     {
+      "start": 180,
+      "end": 779,
+      "move": "WD05",
+      "tick": 180
+     }
+    ]
+   },
+   "paleCueFrames": [
+    [
+     216,
+     269
+    ],
+    [
+     408,
+     461
+    ],
+    [
+     600,
+     653
+    ],
+    [
+     792,
+     845
+    ]
+   ],
+   "hazardCueFrames": [
+    [
+     60,
+     179
+    ]
+   ],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 612,
+   "overlay": "WD05-R-hazard-f180.png"
+  },
+  "WD05-R-rewarn": {
+   "frames": 1400,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 804,
+      "end": 815,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 996,
+      "end": 1007,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 1188,
+      "end": 1199,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 1380,
+      "end": 1391,
+      "move": "WD02",
+      "tick": 90
+     }
+    ],
+    "hazard": [
+     {
+      "start": 180,
+      "end": 180,
+      "move": "WD05",
+      "tick": 180
+     },
+     {
+      "start": 775,
+      "end": 1373,
+      "move": "WD02",
+      "tick": 61
+     }
+    ]
+   },
+   "paleCueFrames": [
+    [
+     750,
+     803
+    ],
+    [
+     942,
+     995
+    ],
+    [
+     1134,
+     1187
+    ],
+    [
+     1326,
+     1379
+    ]
+   ],
+   "hazardCueFrames": [
+    [
+     60,
+     179
+    ],
+    [
+     714,
+     774
+    ]
+   ],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 612,
+   "overlay": "WD05-R-rewarn-hazard-f180.png"
+  },
+  "WD05-L-mid": {
+   "frames": 960,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 270,
+      "end": 281,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 462,
+      "end": 473,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 654,
+      "end": 665,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 846,
+      "end": 857,
+      "move": "WD02",
+      "tick": 90
+     }
+    ],
+    "hazard": [
+     {
+      "start": 180,
+      "end": 779,
+      "move": "WD05",
+      "tick": 180
+     }
+    ]
+   },
+   "paleCueFrames": [
+    [
+     216,
+     269
+    ],
+    [
+     408,
+     461
+    ],
+    [
+     600,
+     653
+    ],
+    [
+     792,
+     845
+    ]
+   ],
+   "hazardCueFrames": [
+    [
+     60,
+     179
+    ]
+   ],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 612,
+   "overlay": "WD05-L-mid-hazard-f180.png"
+  },
+  "WD05-L-mid-rewarn": {
+   "frames": 1400,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 804,
+      "end": 815,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 996,
+      "end": 1007,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 1188,
+      "end": 1199,
+      "move": "WD02",
+      "tick": 90
+     },
+     {
+      "start": 1380,
+      "end": 1391,
+      "move": "WD02",
+      "tick": 90
+     }
+    ],
+    "hazard": [
+     {
+      "start": 180,
+      "end": 180,
+      "move": "WD05",
+      "tick": 180
+     },
+     {
+      "start": 775,
+      "end": 1373,
+      "move": "WD02",
+      "tick": 61
+     }
+    ]
+   },
+   "paleCueFrames": [
+    [
+     750,
+     803
+    ],
+    [
+     942,
+     995
+    ],
+    [
+     1134,
+     1187
+    ],
+    [
+     1326,
+     1379
+    ]
+   ],
+   "hazardCueFrames": [
+    [
+     60,
+     179
+    ],
+    [
+     714,
+     774
+    ]
+   ],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 612,
+   "overlay": "WD05-L-mid-rewarn-hazard-f180.png"
+  },
+  "WD08-L": {
+   "frames": 534,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [],
+    "hazard": []
+   },
+   "paleCueFrames": [],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 0,
+   "overlay": null
+  },
+  "WD08-L-break": {
+   "frames": 654,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 72,
+      "end": 119,
+      "move": "WD04",
+      "tick": 72
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     54,
+     119
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 48,
+   "overlay": "WD08-L-break-attack-f72.png"
+  },
+  "WD08-R": {
+   "frames": 534,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [],
+    "hazard": []
+   },
+   "paleCueFrames": [],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 0,
+   "overlay": null
+  },
+  "WD08-R-break": {
+   "frames": 654,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 72,
+      "end": 119,
+      "move": "WD04",
+      "tick": 72
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     54,
+     119
+    ]
+   ],
+   "hazardCueFrames": [],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 48,
+   "overlay": "WD08-R-break-attack-f72.png"
+  }
+ }
+}

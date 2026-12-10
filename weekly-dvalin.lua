@@ -205,14 +205,19 @@ return function(C)
     end
    end
   end
+  -- Keep this tick's swept segment for the drawing; the final tick is drawn too.
+  p.fromX,p.fromY,p.lastTick=p.x,p.y,t
   p.x,p.y=nx,ny;if t>=impact then p.ended=true end
  end
  local function hazards(s,w,spec)
   local h=w.hazard
-  if not h or w.cast and w.cast.move.kind=='exposure' then return end
+  if not h then return end
+  -- live: the floor was tested on this tick. The drawing turns solid only then.
+  h.live=false
+  if w.cast and w.cast.move.kind=='exposure' then return end
   if h.warning>0 then h.warning=h.warning-1;return end
   if h.remaining<=0 then w.hazard=nil;return end
-  h.remaining=h.remaining-1
+  h.remaining=h.remaining-1;h.live=true
   local p=spec.platforms[h.zone]
   for _,a in ipairs(s.actors) do
    local key=actorKey(s,a)
@@ -238,6 +243,7 @@ return function(C)
   local c=w.cast;local m,t=c.move,c.tick
   if m.kind=='dive' and t>=diveStart and t<diveEnd then
    local q=(t-diveStart)/(diveEnd-diveStart);local x=c.dir<0 and c.right-(c.right-c.left)*q or c.left+(c.right-c.left)*q
+   c.diveX=x
    C.hitFieldCapsule(s,{id=w.primary.id,owner=w.primary,damageSkill=w.cast.move.id,damageElement='anemo'},c.seen[1],x-18,x+18,450,28,m.damage)
   elseif m.kind=='bite' and t>=90 and t<102 then area(s,w,c.seen[1],c.biteLeft,c.biteRight,410,m.damage)
   elseif m.kind=='breath' and t>=90 and t<234 then
@@ -378,6 +384,56 @@ return function(C)
  end
  local function rect(f,x,y,w,h,color)f.draws[#f.draws+1]={kind='rect',x=x,y=y,w=w,h=h,color=color}end
  local function text(f,x,y,label,color,size)f.draws[#f.draws+1]={kind='text',x=x,y=y,text=label,color=color,size=size or 12}end
+ local hurt,warn=teal..'44',pale..'22'
+ -- Pixels whose centre lies inside the capsule tested by C.hitFieldCapsule
+ -- (segment left..right at height y). Equal neighbouring rows share a rectangle.
+ local function capsuleFill(f,left,right,y,radius,color)
+  local run
+  for py=math.floor(y-radius),math.ceil(y+radius)-1 do
+   local dy=py+.5-y
+   local half=radius*radius-dy*dy
+   if half>0 then
+    half=math.sqrt(half)
+    local first,ending=math.floor(left-half-.5)+1,math.ceil(right+half-.5)
+    if ending<=first then run=nil
+    elseif run and run.first==first and run.ending==ending then run.draw.h=run.draw.h+1
+    else
+     rect(f,first,py,ending-first,1,color)
+     run={first=first,ending=ending,draw=f.draws[#f.draws]}
+    end
+   end
+  end
+ end
+ -- Pixels a wind bolt covers while it moves (x0,y0)-(x1,y1) on one tick. A pixel
+ -- belongs to the bolt when every 20 x 50 body touching it is hit by projectile()'s
+ -- test, which holds exactly when the four bodies touching it by a corner are hit.
+ local function boltFill(f,x0,y0,x1,y1,color)
+  local dx,dy=x1-x0,y1-y0
+  local length=dx*dx+dy*dy
+  -- projectile()'s test for a body centred on (cx,cy).
+  local function struck(cx,cy)
+   local u=length>0 and clamp(((cx-x0)*dx+(cy-y0)*dy)/length,0,1) or 0
+   local px,py=x0+u*dx,y0+u*dy
+   return math.abs(px-cx)<20 and py>cy-37 and py<cy+37
+  end
+  local function inside(px,py)
+   local x,y=px+.5,py+.5
+   return struck(x-10,y-25) and struck(x+10,y-25) and struck(x-10,y+25) and struck(x+10,y+25)
+  end
+  local first,ending=math.floor(math.min(x0,x1)-10)-1,math.ceil(math.max(x0,x1)+10)+1
+  local run
+  for py=math.floor(math.min(y0,y1)-12)-1,math.ceil(math.max(y0,y1)+12)+1 do
+   local left,right=first,ending
+   while left<=right and not inside(left,py) do left=left+1 end
+   while right>=left and not inside(right,py) do right=right-1 end
+   if left>right then run=nil
+   elseif run and run.left==left and run.right==right then run.draw.h=run.draw.h+1
+   else
+    rect(f,left,py,right-left+1,1,color)
+    run={left=left,right=right,draw=f.draws[#f.draws]}
+   end
+  end
+ end
  local function orb(f,x,y,size,mode,profile)
   C.drawDvalinWeeklyArt(f,x,y,'orb',size,mode,profile,false)
  end
@@ -518,17 +574,30 @@ return function(C)
    if c.left then
     if m.kind=='dive' and t<diveEnd then
      for x=c.left,c.right,18 do rect(layer,x,474,10,3,t>=diveStart and teal or pale)end
+     -- Before the pass: the whole swept path. During it: the capsule tested on this tick.
+     if t>=diveStart then
+      if c.diveX then capsuleFill(layer,c.diveX-18,c.diveX+18,450,28,hurt) end
+     else
+      local reach=(c.right-c.left)*(diveEnd-diveStart-1)/(diveEnd-diveStart)
+      local from=c.dir<0 and c.right-reach or c.left
+      capsuleFill(layer,from-18,from+reach+18,450,28,warn)
+     end
     elseif m.kind=='bite' and t<102 then
      for x=c.biteLeft,c.biteRight,16 do rect(layer,x,473,8,3,t>=90 and teal or pale)end
+     -- The bite box (half of the perch, 70 px tall) fills on its hit ticks [90,102).
+     rect(layer,c.biteLeft,410,c.biteRight-c.biteLeft,70,t>=90 and hurt or warn)
     elseif m.kind=='breath' and t<234 then
      local left,right,top,bottom=breathBounds(c)
      rect(layer,left,top,right-left,bottom-top,t>=90 and teal..'44' or pale..'22')
      rect(layer,left,bottom-6,right-left,3,teal)
     elseif m.kind=='giant' and t>=60 and t<192 then
      rect(layer,c.left,475,c.right-c.left,3,teal)
-     if t>=120 then local q=clamp((t-120)/60,0,1);orb(layer,c.center,210+240*q,96,mode,profile)end
+     -- The burst covers the whole platform up to 90 px; it fills on [180,192).
+     rect(layer,c.left,390,c.right-c.left,90,t>=180 and hurt or warn)
+     -- The orb lands on the floor and stays inside the burst (90 px tall).
+     if t>=120 then local q=clamp((t-120)/60,0,1);orb(layer,c.center,210+270*q,90,mode,profile)end
     elseif m.kind=='floor' and t>=60 then
-     rect(layer,c.left,474,c.right-c.left,4,purple);text(layer,c.center,450,'亀裂・別の足場へ',pale)
+     rect(layer,c.left,474,c.right-c.left,4,purple..'66');text(layer,c.center,450,'亀裂・別の足場へ',pale)
      for i,floor in ipairs(spec.platforms)do if i~=c.zone then text(layer,floor.x+floor.w/2,450,'SAFE',teal)end end
     end
    end
@@ -546,11 +615,17 @@ return function(C)
      local impact=90+i*30
      if t>=30+i*30 and t<impact+12 then
       rect(layer,x-25,474,50,4,pale)
+      -- Each drop's column (50 x 90) fills on its 12 hit ticks.
+      rect(layer,x-25,390,50,90,t>=impact and hurt or warn)
       if t>=impact-36 then local q=clamp((t-impact+36)/36,0,1);orb(layer,x,210+240*q,36,mode,profile)end
      end
     end
    end
-   for _,ball in pairs(c.bolts)do if not ball.ended then orb(layer,ball.x,ball.y,28,mode,profile)end end
+   for _,ball in pairs(c.bolts)do if ball.lastTick==t then
+    -- The area hit on this tick, with the orb (18 px, facing its travel) centred inside it.
+    boltFill(layer,ball.fromX,ball.fromY,ball.x,ball.y,hurt)
+    C.drawDvalinWeeklyArt(layer,ball.x,ball.y+9,'orb',18,mode,profile,ball.x<ball.fromX)
+   end end
   end
   if w.breakTail then
    local q=w.breakTail.ticks/12
@@ -561,8 +636,10 @@ return function(C)
   end
   if w.hazard and not(c and c.move.kind=='exposure')then
    local floor=spec.platforms[w.hazard.zone]
-   for x=floor.x+4,floor.x+floor.w-8,20 do rect(layer,x,476,12,4,purple)end
-   text(layer,floor.x+floor.w/2,464,w.hazard.warning>0 and '亀裂・再予告' or '危険な床',purple)
+   -- Solid strip over the whole platform while the floor is tested; dashes while it re-warns.
+   if w.hazard.live then rect(layer,floor.x,476,floor.w,4,purple)
+   else for x=floor.x+4,floor.x+floor.w-8,20 do rect(layer,x,476,12,4,purple..'66')end end
+   text(layer,floor.x+floor.w/2,464,w.hazard.live and '危険な床' or '亀裂・再予告',purple)
   end
   local draws={};local prefix=#(f.storyPortals or {})*4
   for i=1,prefix do draws[#draws+1]=f.draws[i] end

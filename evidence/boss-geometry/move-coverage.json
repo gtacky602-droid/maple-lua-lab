@@ -1,7 +1,7 @@
 {
   "totalMoves": 297,
-  "measuredMoves": 274,
-  "remainingMoves": 23,
+  "measuredMoves": 281,
+  "remainingMoves": 16,
   "groups": [
     {
       "source": "results.json",
@@ -170,6 +170,12 @@
       "cases": 20
     },
     {
+      "boss": "weekly/dvalin",
+      "source": "dvalin-remaining/results.json",
+      "packed": "dvalin-remaining/stage.json",
+      "cases": 26
+    },
+    {
       "boss": "stygian/ronova",
       "source": "ronova-remaining/results.json",
       "packed": "ronova-remaining/stage.json",
@@ -191,17 +197,16 @@
   "byBoss": {
     "weekly/dvalin": {
       "measured": [
-        "WD03"
-      ],
-      "remaining": [
         "WD01",
         "WD02",
+        "WD03",
         "WD04",
         "WD05",
         "WD06",
         "WD07",
         "WD08"
-      ]
+      ],
+      "remaining": []
     },
     "weekly/andrius": {
       "measured": [
