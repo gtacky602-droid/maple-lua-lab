@@ -15,6 +15,7 @@ sys.path.insert(0, str(ROOT))
 from runtime import native, runtime
 from audit_packed_roar import load_engine
 
+SIGNORA = ('WS01','WS02','WS02.seeking','WS03','WS04','WS05','WS06','WS07','WS10','WS10.long','WS11','WS12','WS13','WS13.giant','WS14')
 CAPTAIN = tuple(f'CP{i:02}' for i in range(1, 10))
 RONOVA = ('RN04', 'RN05', 'RN07', 'RN11')
 FARKA = ('FK01','FK02','FK03','FK04','FK05','FK06','FK07-A','FK07-B')
@@ -193,7 +194,7 @@ def inventory(weekly, matches):
         coverage['weekly/' + boss['controller']] = {
             k: (k in ('WA10', 'WD03') or boss['controller'] in ('loom','surveyor') or
                 boss['controller']=='false_moon' and k in MOON or
-                boss['controller']=='heretic' and k in HERETIC) for k in sorted(boss['moves'])}
+                boss['controller']=='signora' and k in SIGNORA or boss['controller']=='heretic' and k in HERETIC) for k in sorted(boss['moves'])}
     for encounter in read('stygian-encounters.json')['encounters']:
         boss = encounter['id']
         ids = set(keys(matches[boss])) | set(matches[boss].get('moves', {}))
@@ -264,6 +265,8 @@ def main():
                 if boss['controller'] == 'loom':
                     moves.extend(f'{move}-break{shuttle}' for move in ('LW01','LW04') for shuttle in (1,2))
                 suites.append((boss, moves))
+            elif boss['controller']=='signora':
+                suites.append((boss,SIGNORA))
             elif boss['controller']=='heretic':
                 suites.append((boss,HERETIC))
             elif boss['controller']=='false_moon':
