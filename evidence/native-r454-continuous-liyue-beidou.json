@@ -1,0 +1,82 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "previous": "native-r454-continuous-liyue-main3.json",
+  "quest": "beidou-join",
+  "nextQuest": "liyue-harbor-meal",
+  "report": {
+    "level": 35,
+    "expPercent": 6.06,
+    "healthAtReport": [
+      162,
+      162
+    ],
+    "healthAfterPartyChange": [
+      140,
+      140
+    ]
+  },
+  "frames": [
+    {
+      "file": "1476-r454-beidou-accepted.png",
+      "sha256": "62ed965bb7e587a3e5e462cbc56c8dfe9c21d8f46700ab72235a3f82d9070783",
+      "observed": "港で北斗の依頼「南十字の、ひと仕事」を受注。"
+    },
+    {
+      "file": "1477-r454-beidou-start.png",
+      "sha256": "e0f0ed91a3b5cc3856cc18550566fcf695cae5c64bcbf2883dc72ae64e51ee9d",
+      "observed": "開始時0/4。新しい荷物回収の依頼でも案内が岩間の狩場を示した。"
+    },
+    {
+      "file": "1478-r454-beidou-wharf-gate-gate.png",
+      "sha256": "ea31b00c1bdfc1b7be2b7e5a925c328337d647c7dd346bd763d6892eb78efa0b",
+      "observed": "港から南十字の荷受け場に入場。"
+    },
+    {
+      "file": "1479-r454-pier-barrel-gate.png",
+      "sha256": "fec415591140ae2efb9d5df3c564f24d8b4d89771cb36713f4d39d544add0a11",
+      "observed": "桟橋の樽を回収し1/4。"
+    },
+    {
+      "file": "1480-r454-wharf-crate-gate.png",
+      "sha256": "93be1d2e5a13580b01d7c2d4ce5968b3f031e2a951e0d45408dc120429fc474e",
+      "observed": "岩場の木箱を回収し2/4。"
+    },
+    {
+      "file": "1482-r454-recover-ledge-sail.png",
+      "sha256": "37b43136fc15cd32b3ab55dc398926cda89b0f273a1509a3f5663420f19bf9dc",
+      "observed": "足場で帆布を回収し3/4。"
+    },
+    {
+      "file": "1483-r454-stop-retreat-guard-gate.png",
+      "sha256": "22b9e5b7775eb59dfd4ee6d7b01c360c951e25427b518d3e8187d3567142c8c4",
+      "observed": "帰りの桟橋で4/4を確認。敵の数値HP、最後の一撃は画面からは特定できない。"
+    },
+    {
+      "file": "1484-r454-return-beidou-gate.png",
+      "sha256": "fa7443886cbb6f73cf2e028f8d15b2eb01c6520035175ed6501a6720ac4d64cf",
+      "observed": "港の広場へ帰着。Lv34・HP162/162。"
+    },
+    {
+      "file": "1486-r454-beidou-reported.png",
+      "sha256": "38d2b05a347ff9506889a880291df885373e67d1173f353e3c728d3ebec91cd7",
+      "observed": "達成表示。Lv35・EXP6.06%・HP162/162。"
+    },
+    {
+      "file": "1487b-r454-beidou-party-hud.png",
+      "sha256": "8acb455f1ef0217bbf80485afa11c0eb93208dda2b45c6f6cb6a8638eb481dcc",
+      "observed": "「北斗が同行中」と表示。HP140/140。"
+    },
+    {
+      "file": "1489-r454-beidou-playable.png",
+      "sha256": "cbe4a750d49c32b5982071cea9f394e16f2f2e3c7046d543afadac36538318f9",
+      "observed": "F切り替えで「操作 旅人」。"
+    },
+    {
+      "file": "1490-r454-control-beidou.png",
+      "sha256": "255c5a8cca1804bd860ef48d2235a6732604d7cdc37f6d43c37881e49a7c6c4c",
+      "observed": "再度のF切り替えで「操作 北斗(仮表示)」。Lv35・HP140/140。"
+    }
+  ]
+}
