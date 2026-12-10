@@ -222,7 +222,7 @@ return function(C)
   return function(u,v)
    -- Swing the source weight around the left-hand grip; its flex grows down the chain.
    local lever=(1-C.stygianEase((u-.23)/.17))*C.stygianEase((v-.59)/.18)
-   return 13*travel*lever,-11*travel*lever
+   return 13*travel*lever,-11*math.max(0,travel)*lever
   end
  end
  local function waterPulse(draws,move,tick,area)
