@@ -1,0 +1,131 @@
+{
+  "samples": [
+    {
+      "path": "-1/False",
+      "tick": 0,
+      "decision": "phase",
+      "width": 192,
+      "slots": 4639,
+      "rgbaErrors": 0,
+      "nativeFitMs": 182.638,
+      "integratedFitMs": 140.518
+    },
+    {
+      "path": "-1/False",
+      "tick": 48,
+      "decision": "phase",
+      "width": 192,
+      "slots": 4639,
+      "rgbaErrors": 0,
+      "nativeFitMs": 72.974,
+      "integratedFitMs": 66.992
+    },
+    {
+      "path": "-1/False",
+      "tick": 407,
+      "decision": "base",
+      "width": 192,
+      "slots": 4578,
+      "rgbaErrors": 0,
+      "nativeFitMs": 67.83,
+      "integratedFitMs": 51.267
+    },
+    {
+      "path": "-1/True",
+      "tick": 0,
+      "decision": "phase",
+      "width": 192,
+      "slots": 4639,
+      "rgbaErrors": 0,
+      "nativeFitMs": 71.113,
+      "integratedFitMs": 66.006
+    },
+    {
+      "path": "-1/True",
+      "tick": 69,
+      "decision": "phase",
+      "width": 192,
+      "slots": 4702,
+      "rgbaErrors": 0,
+      "nativeFitMs": 76.168,
+      "integratedFitMs": 70.044
+    },
+    {
+      "path": "-1/True",
+      "tick": 407,
+      "decision": "base",
+      "width": 192,
+      "slots": 4595,
+      "rgbaErrors": 0,
+      "nativeFitMs": 66.905,
+      "integratedFitMs": 102.37
+    },
+    {
+      "path": "1/False",
+      "tick": 0,
+      "decision": "phase",
+      "width": 192,
+      "slots": 4614,
+      "rgbaErrors": 0,
+      "nativeFitMs": 64.084,
+      "integratedFitMs": 72.129
+    },
+    {
+      "path": "1/False",
+      "tick": 48,
+      "decision": "phase",
+      "width": 192,
+      "slots": 4627,
+      "rgbaErrors": 0,
+      "nativeFitMs": 66.117,
+      "integratedFitMs": 64.199
+    },
+    {
+      "path": "1/False",
+      "tick": 407,
+      "decision": "base",
+      "width": 192,
+      "slots": 4576,
+      "rgbaErrors": 0,
+      "nativeFitMs": 65.267,
+      "integratedFitMs": 56.856
+    },
+    {
+      "path": "1/True",
+      "tick": 0,
+      "decision": "phase",
+      "width": 192,
+      "slots": 4614,
+      "rgbaErrors": 0,
+      "nativeFitMs": 167.038,
+      "integratedFitMs": 163.926
+    },
+    {
+      "path": "1/True",
+      "tick": 48,
+      "decision": "phase",
+      "width": 192,
+      "slots": 4627,
+      "rgbaErrors": 0,
+      "nativeFitMs": 68.158,
+      "integratedFitMs": 98.316
+    },
+    {
+      "path": "1/True",
+      "tick": 407,
+      "decision": "base",
+      "width": 192,
+      "slots": 4584,
+      "rgbaErrors": 0,
+      "nativeFitMs": 109.132,
+      "integratedFitMs": 70.951
+    }
+  ],
+  "retained": 9,
+  "original": 22,
+  "uncompressedBytes": 989521,
+  "gzipBytes": 180084,
+  "rectangles": 40521,
+  "bankLuaKiB": 13046.78,
+  "loadMs": 140.42
+}
