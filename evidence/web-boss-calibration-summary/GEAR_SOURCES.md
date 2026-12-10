@@ -19,6 +19,8 @@
 
 `audit_web_boss_gear_sources.py` の引数に検証記録の出力先を指定する。`measure_web_boss_combat.py` は既定で新しい入手先を使う。旧計測は `--legacy-gear-sources` を加える。各計測は別の出力先を指定する。
 
+R471の予兆変更を比べる専用コマンド `measure_xbalanque_fight_profiles.py` は当時の装備を既定にする。新しい入手先で同じ反応時間と入力遅延を試すには `--field-gear-sources` を指定する。通常・極限、旧装備・新装備は別の試行として再開できる。[24組の再現確認](../boss-geometry/xbalanque-r471/gear-replay.json)
+
 ```powershell
 python tools/audit_web_boss_gear_sources.py work/gear-sources.json
 python tools/measure_web_boss_combat.py --boss boss-29010101 --boss boss-29050101 --arm-companion --read-mechanics --collect-moths --compact-frames --repeat-seeds 5 --port 0 --output work/gear-fields
