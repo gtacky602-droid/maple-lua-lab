@@ -1,0 +1,2274 @@
+[
+  {
+    "index": 1851,
+    "hp": 145700,
+    "plan": "observe",
+    "seed": 597440565,
+    "policy": "118d8aa57cebc41f21dd89f61fb64224ac008ddd9084e51f5b8c2f28baaa8972",
+    "firstChangedInputEndsAtCastTick": 69,
+    "raw": "observe/145700-regular-r24-l15-s1851.json.gz",
+    "lock60": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 60,
+      "seenAt": 22854,
+      "painted": {
+        "355": [
+          -240,
+          409
+        ],
+        "452": [
+          -240,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        256.5,
+        443.21666666666664,
+        false,
+        206
+      ],
+      "delivery": 99,
+      "firstAppliedFrame": 102,
+      "input": {
+        "attack": true,
+        "jump": true,
+        "left": true
+      },
+      "actions": [
+        "jump"
+      ],
+      "poseAfterInput": [
+        382.5,
+        449.6666666666667,
+        false,
+        145
+      ],
+      "actorAtFirstWave": [
+        382.5,
+        480,
+        true,
+        145
+      ],
+      "firstWaveHits": [
+        {
+          "x": 382.5,
+          "y": 480,
+          "cast": 96,
+          "boltY": 452,
+          "boltX": 399.1666666666667,
+          "time": 381.4999999999817,
+          "ground": true,
+          "hp": 206,
+          "remaining": 145,
+          "actor": 2,
+          "active": 2
+        }
+      ],
+      "allHits": [
+        {
+          "x": 382.5,
+          "y": 480,
+          "cast": 96,
+          "boltY": 452,
+          "boltX": 399.1666666666667,
+          "time": 381.4999999999817,
+          "ground": true,
+          "hp": 206,
+          "remaining": 145,
+          "actor": 2,
+          "active": 2
+        },
+        {
+          "x": 120.0,
+          "y": 398.75,
+          "cast": 186,
+          "boltY": 355,
+          "boltX": 129.16666666666666,
+          "time": 421.69999999994513,
+          "ground": false,
+          "hp": 16,
+          "remaining": 0,
+          "actor": 2,
+          "active": 2
+        }
+      ],
+      "hits": [
+        1,
+        1,
+        0
+      ],
+      "casts": 2,
+      "result": "loss",
+      "seconds": 421.7,
+      "death": "WA08",
+      "remaining": 69217,
+      "party": [
+        0,
+        0
+      ]
+    },
+    "lock26": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 27,
+      "seenAt": 22821,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        204,
+        356.8,
+        true,
+        206
+      ],
+      "delivery": 66,
+      "firstAppliedFrame": 69,
+      "input": {
+        "attack": true,
+        "jump": true,
+        "left": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        267,
+        480,
+        true,
+        206
+      ],
+      "actorAtFirstWave": [
+        172.5,
+        360.8333333333333,
+        false,
+        206
+      ],
+      "firstWaveHits": [],
+      "allHits": [
+        {
+          "time": 383.26666666664676,
+          "hp": 206,
+          "boltY": 355,
+          "cast": 202,
+          "y": 414.27777777777777,
+          "remaining": 145,
+          "ground": false,
+          "active": 2,
+          "x": 204.0,
+          "boltX": 225.83333333333334,
+          "actor": 2
+        },
+        {
+          "time": 421.69999999994513,
+          "hp": 16,
+          "boltY": 355.0,
+          "cast": 186,
+          "y": 398.75,
+          "remaining": 0,
+          "ground": false,
+          "active": 2,
+          "x": 130.5,
+          "boltX": 130.5,
+          "actor": 2
+        }
+      ],
+      "hits": [
+        0,
+        2,
+        0
+      ],
+      "casts": 2,
+      "result": "loss",
+      "seconds": 421.7,
+      "death": "WA08",
+      "remaining": 69071,
+      "party": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "index": 1852,
+    "hp": 145700,
+    "plan": "observe",
+    "seed": 1350701258,
+    "policy": "118d8aa57cebc41f21dd89f61fb64224ac008ddd9084e51f5b8c2f28baaa8972",
+    "firstChangedInputEndsAtCastTick": 69,
+    "raw": "observe/145700-regular-r24-l15-s1852.json.gz",
+    "lock60": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 60,
+      "seenAt": 23010,
+      "painted": {
+        "355": [
+          -240,
+          409
+        ],
+        "452": [
+          -240,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        246,
+        443.21666666666664,
+        false,
+        206
+      ],
+      "delivery": 99,
+      "firstAppliedFrame": 102,
+      "input": {
+        "attack": true,
+        "jump": true,
+        "left": true
+      },
+      "actions": [
+        "jump"
+      ],
+      "poseAfterInput": [
+        372,
+        449.6666666666667,
+        false,
+        145
+      ],
+      "actorAtFirstWave": [
+        372,
+        480,
+        true,
+        206
+      ],
+      "firstWaveHits": [
+        {
+          "y": 480,
+          "x": 375.5,
+          "active": 2,
+          "remaining": 145,
+          "hp": 206,
+          "boltY": 452,
+          "cast": 97,
+          "boltX": 388.3333333333333,
+          "ground": true,
+          "actor": 2,
+          "time": 384.116666666646
+        }
+      ],
+      "allHits": [
+        {
+          "y": 480,
+          "x": 375.5,
+          "active": 2,
+          "remaining": 145,
+          "hp": 206,
+          "boltY": 452,
+          "cast": 97,
+          "boltX": 388.3333333333333,
+          "ground": true,
+          "actor": 2,
+          "time": 384.116666666646
+        },
+        {
+          "y": 480,
+          "x": 151.5,
+          "active": 2,
+          "remaining": 0,
+          "hp": 16,
+          "boltY": 452,
+          "cast": 96,
+          "boltX": 148.5,
+          "ground": true,
+          "actor": 2,
+          "time": 422.79999999994413
+        }
+      ],
+      "hits": [
+        2,
+        0,
+        0
+      ],
+      "casts": 2,
+      "result": "loss",
+      "seconds": 422.8,
+      "death": "WA08",
+      "remaining": 69152,
+      "party": [
+        0,
+        0
+      ]
+    },
+    "lock26": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 27,
+      "seenAt": 22977,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        204,
+        356.8,
+        true,
+        206
+      ],
+      "delivery": 66,
+      "firstAppliedFrame": 69,
+      "input": {
+        "attack": true,
+        "jump": true,
+        "left": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        256.5,
+        480,
+        true,
+        206
+      ],
+      "actorAtFirstWave": [
+        162,
+        360.8333333333333,
+        false,
+        206
+      ],
+      "firstWaveHits": [],
+      "allHits": [
+        {
+          "hp": 206,
+          "actor": 2,
+          "remaining": 145,
+          "time": 385.8666666666444,
+          "active": 2,
+          "ground": false,
+          "y": 414.27777777777777,
+          "boltX": 225.83333333333334,
+          "boltY": 355,
+          "x": 204.0,
+          "cast": 202
+        },
+        {
+          "hp": 16,
+          "actor": 2,
+          "remaining": 0,
+          "time": 424.29999999994277,
+          "active": 2,
+          "ground": false,
+          "y": 398.75,
+          "boltX": 130.5,
+          "boltY": 355.0,
+          "x": 130.5,
+          "cast": 186
+        }
+      ],
+      "hits": [
+        0,
+        2,
+        0
+      ],
+      "casts": 2,
+      "result": "loss",
+      "seconds": 424.3,
+      "death": "WA08",
+      "remaining": 69152,
+      "party": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "index": 1851,
+    "hp": 90100,
+    "plan": "observe",
+    "seed": 597440565,
+    "policy": "118d8aa57cebc41f21dd89f61fb64224ac008ddd9084e51f5b8c2f28baaa8972",
+    "firstChangedInputEndsAtCastTick": 69,
+    "raw": "observe/90100-regular-r24-l15-s1851.json.gz",
+    "lock60": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 60,
+      "seenAt": 8220,
+      "painted": {
+        "355": [
+          -240,
+          409
+        ],
+        "452": [
+          -240,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        267,
+        443.21666666666664,
+        false,
+        206
+      ],
+      "delivery": 99,
+      "firstAppliedFrame": 102,
+      "input": {
+        "attack": true,
+        "jump": true,
+        "left": true
+      },
+      "actions": [
+        "jump"
+      ],
+      "poseAfterInput": [
+        393,
+        449.6666666666667,
+        false,
+        145
+      ],
+      "actorAtFirstWave": [
+        393,
+        480,
+        true,
+        145
+      ],
+      "firstWaveHits": [
+        {
+          "boltX": 399.1666666666667,
+          "hp": 206,
+          "active": 2,
+          "actor": 2,
+          "ground": true,
+          "remaining": 145,
+          "time": 137.60000000000164,
+          "boltY": 452,
+          "cast": 96,
+          "y": 480,
+          "x": 393.0
+        }
+      ],
+      "allHits": [
+        {
+          "boltX": 399.1666666666667,
+          "hp": 206,
+          "active": 2,
+          "actor": 2,
+          "ground": true,
+          "remaining": 145,
+          "time": 137.60000000000164,
+          "boltY": 452,
+          "cast": 96,
+          "y": 480,
+          "x": 393.0
+        },
+        {
+          "boltX": 129.16666666666666,
+          "hp": 16,
+          "active": 2,
+          "actor": 2,
+          "ground": false,
+          "remaining": 0,
+          "time": 177.80000000003363,
+          "boltY": 355,
+          "cast": 186,
+          "y": 398.75,
+          "x": 120.0
+        }
+      ],
+      "hits": [
+        1,
+        1,
+        0
+      ],
+      "casts": 2,
+      "result": "loss",
+      "seconds": 177.8,
+      "death": "WA08",
+      "remaining": 41138,
+      "party": [
+        0,
+        0
+      ]
+    },
+    "lock26": {
+      "rawTerminal": "censored",
+      "rawPartyAfterBatch": [
+        369,
+        342
+      ],
+      "returned": true,
+      "exitEvent": [
+        {
+          "actor": 2,
+          "skill": "WA09",
+          "kind": "hurt",
+          "seq": 712,
+          "value": 61,
+          "t": 185.08333333337276,
+          "element": "cryo",
+          "target": 29020101
+        },
+        {
+          "actor": 0,
+          "kind": "return",
+          "seq": 713,
+          "value": 0,
+          "t": 185.10000000003944,
+          "target": 0
+        }
+      ],
+      "seen": 27,
+      "seenAt": 8187,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        193.5,
+        356.8,
+        true,
+        206
+      ],
+      "delivery": 66,
+      "firstAppliedFrame": 69,
+      "input": {
+        "attack": true,
+        "jump": true,
+        "left": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        277.5,
+        480,
+        true,
+        206
+      ],
+      "actorAtFirstWave": [
+        183,
+        360.8333333333333,
+        false,
+        206
+      ],
+      "firstWaveHits": [],
+      "allHits": [
+        {
+          "remaining": 145,
+          "cast": 203,
+          "time": 139.3833333333364,
+          "actor": 2,
+          "x": 200.5,
+          "y": 406.3333333333333,
+          "boltY": 355,
+          "ground": false,
+          "active": 2,
+          "hp": 206,
+          "boltX": 215.0
+        }
+      ],
+      "hits": [
+        0,
+        1,
+        0
+      ],
+      "casts": 2,
+      "result": "loss",
+      "seconds": 185.1,
+      "death": "WA09",
+      "remaining": null,
+      "party": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "index": 1852,
+    "hp": 90100,
+    "plan": "observe",
+    "seed": 1350701258,
+    "policy": "118d8aa57cebc41f21dd89f61fb64224ac008ddd9084e51f5b8c2f28baaa8972",
+    "firstChangedInputEndsAtCastTick": 69,
+    "raw": "observe/90100-regular-r24-l15-s1852.json.gz",
+    "lock60": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 60,
+      "seenAt": 8220,
+      "painted": {
+        "355": [
+          -240,
+          409
+        ],
+        "452": [
+          -240,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        267,
+        443.21666666666664,
+        false,
+        206
+      ],
+      "delivery": 99,
+      "firstAppliedFrame": 102,
+      "input": {
+        "attack": true,
+        "jump": true,
+        "left": true
+      },
+      "actions": [
+        "jump"
+      ],
+      "poseAfterInput": [
+        393,
+        449.6666666666667,
+        false,
+        145
+      ],
+      "actorAtFirstWave": [
+        393,
+        480,
+        true,
+        145
+      ],
+      "firstWaveHits": [
+        {
+          "cast": 96,
+          "x": 393.0,
+          "time": 137.60000000000164,
+          "boltX": 399.1666666666667,
+          "actor": 2,
+          "ground": true,
+          "hp": 206,
+          "remaining": 145,
+          "y": 480,
+          "active": 2,
+          "boltY": 452
+        }
+      ],
+      "allHits": [
+        {
+          "cast": 96,
+          "x": 393.0,
+          "time": 137.60000000000164,
+          "boltX": 399.1666666666667,
+          "actor": 2,
+          "ground": true,
+          "hp": 206,
+          "remaining": 145,
+          "y": 480,
+          "active": 2,
+          "boltY": 452
+        },
+        {
+          "cast": 186,
+          "x": 120.0,
+          "time": 177.80000000003363,
+          "boltX": 129.16666666666666,
+          "actor": 2,
+          "ground": false,
+          "hp": 16,
+          "remaining": 0,
+          "y": 398.75,
+          "active": 2,
+          "boltY": 355
+        }
+      ],
+      "hits": [
+        1,
+        1,
+        0
+      ],
+      "casts": 2,
+      "result": "loss",
+      "seconds": 177.8,
+      "death": "WA08",
+      "remaining": 41438,
+      "party": [
+        0,
+        0
+      ]
+    },
+    "lock26": {
+      "rawTerminal": "censored",
+      "rawPartyAfterBatch": [
+        369,
+        342
+      ],
+      "returned": true,
+      "exitEvent": [
+        {
+          "seq": 712,
+          "element": "cryo",
+          "skill": "WA09",
+          "t": 185.08333333337276,
+          "value": 61,
+          "target": 29020101,
+          "actor": 2,
+          "kind": "hurt"
+        },
+        {
+          "seq": 713,
+          "t": 185.10000000003944,
+          "value": 0,
+          "target": 0,
+          "actor": 0,
+          "kind": "return"
+        }
+      ],
+      "seen": 27,
+      "seenAt": 8187,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        193.5,
+        356.8,
+        true,
+        206
+      ],
+      "delivery": 66,
+      "firstAppliedFrame": 69,
+      "input": {
+        "attack": true,
+        "jump": true,
+        "left": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        277.5,
+        480,
+        true,
+        206
+      ],
+      "actorAtFirstWave": [
+        183,
+        360.8333333333333,
+        false,
+        206
+      ],
+      "firstWaveHits": [],
+      "allHits": [
+        {
+          "ground": false,
+          "actor": 2,
+          "time": 139.3833333333364,
+          "remaining": 145,
+          "y": 406.3333333333333,
+          "cast": 203,
+          "boltY": 355,
+          "boltX": 215.0,
+          "hp": 206,
+          "active": 2,
+          "x": 200.5
+        }
+      ],
+      "hits": [
+        0,
+        1,
+        0
+      ],
+      "casts": 2,
+      "result": "loss",
+      "seconds": 185.1,
+      "death": "WA09",
+      "remaining": null,
+      "party": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "index": 1851,
+    "hp": 145700,
+    "plan": "oneway",
+    "seed": 597440565,
+    "policy": "13651c71e60e4f66f061caebc35c1be768f5b8adc08f863f48aa16df05f849b7",
+    "firstChangedInputEndsAtCastTick": null,
+    "raw": "oneway/145700-regular-r24-l15-s1851.json.gz",
+    "lock60": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 60,
+      "seenAt": 22854,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        256.5,
+        443.21666666666664,
+        false,
+        206
+      ],
+      "delivery": 99,
+      "firstAppliedFrame": 102,
+      "input": {
+        "attack": true,
+        "right": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        403.5,
+        480,
+        true,
+        145
+      ],
+      "actorAtFirstWave": [
+        382.5,
+        480,
+        true,
+        145
+      ],
+      "firstWaveHits": [
+        {
+          "ground": true,
+          "hp": 206,
+          "boltY": 452,
+          "active": 2,
+          "time": 381.4999999999817,
+          "y": 480,
+          "x": 382.5,
+          "cast": 96,
+          "boltX": 399.1666666666667,
+          "remaining": 145,
+          "actor": 2
+        }
+      ],
+      "allHits": [
+        {
+          "ground": true,
+          "hp": 206,
+          "boltY": 452,
+          "active": 2,
+          "time": 381.4999999999817,
+          "y": 480,
+          "x": 382.5,
+          "cast": 96,
+          "boltX": 399.1666666666667,
+          "remaining": 145,
+          "actor": 2
+        }
+      ],
+      "hits": [
+        1,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 400.55,
+      "death": "WA01",
+      "remaining": 70677,
+      "party": [
+        0,
+        0
+      ]
+    },
+    "lock26": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 27,
+      "seenAt": 22821,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        204,
+        356.8,
+        true,
+        206
+      ],
+      "delivery": 66,
+      "firstAppliedFrame": 69,
+      "input": {
+        "attack": true,
+        "right": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        288,
+        480,
+        true,
+        206
+      ],
+      "actorAtFirstWave": [
+        382.5,
+        480,
+        true,
+        145
+      ],
+      "firstWaveHits": [
+        {
+          "y": 480,
+          "x": 382.5,
+          "ground": true,
+          "actor": 2,
+          "time": 381.4999999999817,
+          "remaining": 145,
+          "boltY": 452,
+          "cast": 96,
+          "boltX": 399.1666666666667,
+          "hp": 206,
+          "active": 2
+        }
+      ],
+      "allHits": [
+        {
+          "y": 480,
+          "x": 382.5,
+          "ground": true,
+          "actor": 2,
+          "time": 381.4999999999817,
+          "remaining": 145,
+          "boltY": 452,
+          "cast": 96,
+          "boltX": 399.1666666666667,
+          "hp": 206,
+          "active": 2
+        }
+      ],
+      "hits": [
+        1,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 400.55,
+      "death": "WA01",
+      "remaining": 70677,
+      "party": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "index": 1852,
+    "hp": 145700,
+    "plan": "oneway",
+    "seed": 1350701258,
+    "policy": "13651c71e60e4f66f061caebc35c1be768f5b8adc08f863f48aa16df05f849b7",
+    "firstChangedInputEndsAtCastTick": null,
+    "raw": "oneway/145700-regular-r24-l15-s1852.json.gz",
+    "lock60": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 60,
+      "seenAt": 23010,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        246,
+        443.21666666666664,
+        false,
+        206
+      ],
+      "delivery": 99,
+      "firstAppliedFrame": 102,
+      "input": {
+        "attack": true,
+        "right": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        393,
+        480,
+        true,
+        145
+      ],
+      "actorAtFirstWave": [
+        372,
+        480,
+        true,
+        206
+      ],
+      "firstWaveHits": [
+        {
+          "y": 480,
+          "time": 384.116666666646,
+          "boltX": 388.3333333333333,
+          "cast": 97,
+          "boltY": 452,
+          "hp": 206,
+          "ground": true,
+          "active": 2,
+          "remaining": 145,
+          "x": 375.5,
+          "actor": 2
+        }
+      ],
+      "allHits": [
+        {
+          "y": 480,
+          "time": 384.116666666646,
+          "boltX": 388.3333333333333,
+          "cast": 97,
+          "boltY": 452,
+          "hp": 206,
+          "ground": true,
+          "active": 2,
+          "remaining": 145,
+          "x": 375.5,
+          "actor": 2
+        }
+      ],
+      "hits": [
+        1,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 403.15,
+      "death": "WA01",
+      "remaining": 70758,
+      "party": [
+        0,
+        0
+      ]
+    },
+    "lock26": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 27,
+      "seenAt": 22977,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        204,
+        356.8,
+        true,
+        206
+      ],
+      "delivery": 66,
+      "firstAppliedFrame": 69,
+      "input": {
+        "attack": true,
+        "right": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        277.5,
+        480,
+        true,
+        206
+      ],
+      "actorAtFirstWave": [
+        372,
+        480,
+        true,
+        206
+      ],
+      "firstWaveHits": [
+        {
+          "x": 375.5,
+          "y": 480,
+          "boltX": 388.3333333333333,
+          "boltY": 452,
+          "hp": 206,
+          "remaining": 145,
+          "cast": 97,
+          "active": 2,
+          "ground": true,
+          "actor": 2,
+          "time": 384.116666666646
+        }
+      ],
+      "allHits": [
+        {
+          "x": 375.5,
+          "y": 480,
+          "boltX": 388.3333333333333,
+          "boltY": 452,
+          "hp": 206,
+          "remaining": 145,
+          "cast": 97,
+          "active": 2,
+          "ground": true,
+          "actor": 2,
+          "time": 384.116666666646
+        }
+      ],
+      "hits": [
+        1,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 403.15,
+      "death": "WA01",
+      "remaining": 70758,
+      "party": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "index": 1851,
+    "hp": 90100,
+    "plan": "oneway",
+    "seed": 597440565,
+    "policy": "13651c71e60e4f66f061caebc35c1be768f5b8adc08f863f48aa16df05f849b7",
+    "firstChangedInputEndsAtCastTick": null,
+    "raw": "oneway/90100-regular-r24-l15-s1851.json.gz",
+    "lock60": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 60,
+      "seenAt": 8220,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        267,
+        443.21666666666664,
+        false,
+        206
+      ],
+      "delivery": 99,
+      "firstAppliedFrame": 102,
+      "input": {
+        "attack": true,
+        "right": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        414,
+        480,
+        true,
+        145
+      ],
+      "actorAtFirstWave": [
+        393,
+        480,
+        true,
+        145
+      ],
+      "firstWaveHits": [
+        {
+          "active": 2,
+          "time": 137.60000000000164,
+          "boltX": 399.1666666666667,
+          "cast": 96,
+          "boltY": 452,
+          "y": 480,
+          "remaining": 145,
+          "actor": 2,
+          "x": 393.0,
+          "ground": true,
+          "hp": 206
+        }
+      ],
+      "allHits": [
+        {
+          "active": 2,
+          "time": 137.60000000000164,
+          "boltX": 399.1666666666667,
+          "cast": 96,
+          "boltY": 452,
+          "y": 480,
+          "remaining": 145,
+          "actor": 2,
+          "x": 393.0,
+          "ground": true,
+          "hp": 206
+        }
+      ],
+      "hits": [
+        1,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 156.65,
+      "death": "WA01",
+      "remaining": 42306,
+      "party": [
+        0,
+        0
+      ]
+    },
+    "lock26": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 27,
+      "seenAt": 8187,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        193.5,
+        356.8,
+        true,
+        206
+      ],
+      "delivery": 66,
+      "firstAppliedFrame": 69,
+      "input": {
+        "attack": true,
+        "right": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        298.5,
+        480,
+        true,
+        206
+      ],
+      "actorAtFirstWave": [
+        393,
+        480,
+        true,
+        145
+      ],
+      "firstWaveHits": [
+        {
+          "remaining": 145,
+          "boltY": 452,
+          "boltX": 399.1666666666667,
+          "actor": 2,
+          "time": 137.60000000000164,
+          "cast": 96,
+          "active": 2,
+          "hp": 206,
+          "ground": true,
+          "x": 393.0,
+          "y": 480
+        }
+      ],
+      "allHits": [
+        {
+          "remaining": 145,
+          "boltY": 452,
+          "boltX": 399.1666666666667,
+          "actor": 2,
+          "time": 137.60000000000164,
+          "cast": 96,
+          "active": 2,
+          "hp": 206,
+          "ground": true,
+          "x": 393.0,
+          "y": 480
+        }
+      ],
+      "hits": [
+        1,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 156.65,
+      "death": "WA01",
+      "remaining": 42306,
+      "party": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "index": 1852,
+    "hp": 90100,
+    "plan": "oneway",
+    "seed": 1350701258,
+    "policy": "13651c71e60e4f66f061caebc35c1be768f5b8adc08f863f48aa16df05f849b7",
+    "firstChangedInputEndsAtCastTick": null,
+    "raw": "oneway/90100-regular-r24-l15-s1852.json.gz",
+    "lock60": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 60,
+      "seenAt": 8220,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        267,
+        443.21666666666664,
+        false,
+        206
+      ],
+      "delivery": 99,
+      "firstAppliedFrame": 102,
+      "input": {
+        "attack": true,
+        "right": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        414,
+        480,
+        true,
+        145
+      ],
+      "actorAtFirstWave": [
+        393,
+        480,
+        true,
+        145
+      ],
+      "firstWaveHits": [
+        {
+          "remaining": 145,
+          "actor": 2,
+          "cast": 96,
+          "active": 2,
+          "time": 137.60000000000164,
+          "x": 393.0,
+          "y": 480,
+          "boltX": 399.1666666666667,
+          "hp": 206,
+          "ground": true,
+          "boltY": 452
+        }
+      ],
+      "allHits": [
+        {
+          "remaining": 145,
+          "actor": 2,
+          "cast": 96,
+          "active": 2,
+          "time": 137.60000000000164,
+          "x": 393.0,
+          "y": 480,
+          "boltX": 399.1666666666667,
+          "hp": 206,
+          "ground": true,
+          "boltY": 452
+        }
+      ],
+      "hits": [
+        1,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 156.65,
+      "death": "WA01",
+      "remaining": 42606,
+      "party": [
+        0,
+        0
+      ]
+    },
+    "lock26": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 27,
+      "seenAt": 8187,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        193.5,
+        356.8,
+        true,
+        206
+      ],
+      "delivery": 66,
+      "firstAppliedFrame": 69,
+      "input": {
+        "attack": true,
+        "right": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        298.5,
+        480,
+        true,
+        206
+      ],
+      "actorAtFirstWave": [
+        393,
+        480,
+        true,
+        145
+      ],
+      "firstWaveHits": [
+        {
+          "time": 137.60000000000164,
+          "actor": 2,
+          "hp": 206,
+          "boltX": 399.1666666666667,
+          "remaining": 145,
+          "boltY": 452,
+          "y": 480,
+          "cast": 96,
+          "active": 2,
+          "x": 393.0,
+          "ground": true
+        }
+      ],
+      "allHits": [
+        {
+          "time": 137.60000000000164,
+          "actor": 2,
+          "hp": 206,
+          "boltX": 399.1666666666667,
+          "remaining": 145,
+          "boltY": 452,
+          "y": 480,
+          "cast": 96,
+          "active": 2,
+          "x": 393.0,
+          "ground": true
+        }
+      ],
+      "hits": [
+        1,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 156.65,
+      "death": "WA01",
+      "remaining": 42606,
+      "party": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "index": 1851,
+    "hp": 145700,
+    "plan": "cuejump",
+    "seed": 597440565,
+    "policy": "c4f207bbfb00ef883e37d32842b2a34c0ec5bc822468f5a8e8bb783045c7948e",
+    "firstChangedInputEndsAtCastTick": 69,
+    "raw": "cuejump/145700-regular-r24-l15-s1851.json.gz",
+    "lock60": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 60,
+      "seenAt": 22854,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        256.5,
+        443.21666666666664,
+        false,
+        206
+      ],
+      "delivery": 99,
+      "firstAppliedFrame": 102,
+      "input": {
+        "attack": true,
+        "right": true,
+        "jump": true
+      },
+      "actions": [
+        "jump"
+      ],
+      "poseAfterInput": [
+        403.5,
+        449.6666666666667,
+        false,
+        145
+      ],
+      "actorAtFirstWave": [
+        382.5,
+        480,
+        true,
+        145
+      ],
+      "firstWaveHits": [
+        {
+          "boltY": 452,
+          "boltX": 399.1666666666667,
+          "x": 382.5,
+          "actor": 2,
+          "hp": 206,
+          "ground": true,
+          "y": 480,
+          "remaining": 145,
+          "cast": 96,
+          "time": 381.4999999999817,
+          "active": 2
+        }
+      ],
+      "allHits": [
+        {
+          "boltY": 452,
+          "boltX": 399.1666666666667,
+          "x": 382.5,
+          "actor": 2,
+          "hp": 206,
+          "ground": true,
+          "y": 480,
+          "remaining": 145,
+          "cast": 96,
+          "time": 381.4999999999817,
+          "active": 2
+        }
+      ],
+      "hits": [
+        1,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 400.55,
+      "death": "WA01",
+      "remaining": 70677,
+      "party": [
+        0,
+        0
+      ]
+    },
+    "lock26": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 27,
+      "seenAt": 22821,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        204,
+        356.8,
+        true,
+        206
+      ],
+      "delivery": 66,
+      "firstAppliedFrame": 69,
+      "input": {
+        "attack": true,
+        "right": true,
+        "jump": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        288,
+        480,
+        true,
+        206
+      ],
+      "actorAtFirstWave": [
+        382.5,
+        360.8333333333333,
+        false,
+        206
+      ],
+      "firstWaveHits": [],
+      "allHits": [],
+      "hits": [
+        0,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 416.1,
+      "death": "WA07",
+      "remaining": 69217,
+      "party": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "index": 1852,
+    "hp": 145700,
+    "plan": "cuejump",
+    "seed": 1350701258,
+    "policy": "c4f207bbfb00ef883e37d32842b2a34c0ec5bc822468f5a8e8bb783045c7948e",
+    "firstChangedInputEndsAtCastTick": 69,
+    "raw": "cuejump/145700-regular-r24-l15-s1852.json.gz",
+    "lock60": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 60,
+      "seenAt": 23010,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        246,
+        443.21666666666664,
+        false,
+        206
+      ],
+      "delivery": 99,
+      "firstAppliedFrame": 102,
+      "input": {
+        "attack": true,
+        "right": true,
+        "jump": true
+      },
+      "actions": [
+        "jump"
+      ],
+      "poseAfterInput": [
+        393,
+        449.6666666666667,
+        false,
+        145
+      ],
+      "actorAtFirstWave": [
+        372,
+        480,
+        true,
+        206
+      ],
+      "firstWaveHits": [
+        {
+          "x": 375.5,
+          "y": 480,
+          "cast": 97,
+          "boltX": 388.3333333333333,
+          "ground": true,
+          "time": 384.116666666646,
+          "boltY": 452,
+          "remaining": 145,
+          "active": 2,
+          "hp": 206,
+          "actor": 2
+        }
+      ],
+      "allHits": [
+        {
+          "x": 375.5,
+          "y": 480,
+          "cast": 97,
+          "boltX": 388.3333333333333,
+          "ground": true,
+          "time": 384.116666666646,
+          "boltY": 452,
+          "remaining": 145,
+          "active": 2,
+          "hp": 206,
+          "actor": 2
+        }
+      ],
+      "hits": [
+        1,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 403.15,
+      "death": "WA01",
+      "remaining": 70758,
+      "party": [
+        0,
+        0
+      ]
+    },
+    "lock26": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 27,
+      "seenAt": 22977,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        204,
+        356.8,
+        true,
+        206
+      ],
+      "delivery": 66,
+      "firstAppliedFrame": 69,
+      "input": {
+        "attack": true,
+        "right": true,
+        "jump": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        277.5,
+        480,
+        true,
+        206
+      ],
+      "actorAtFirstWave": [
+        372,
+        360.8333333333333,
+        false,
+        206
+      ],
+      "firstWaveHits": [],
+      "allHits": [],
+      "hits": [
+        0,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 418.7,
+      "death": "WA07",
+      "remaining": 69298,
+      "party": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "index": 1851,
+    "hp": 90100,
+    "plan": "cuejump",
+    "seed": 597440565,
+    "policy": "c4f207bbfb00ef883e37d32842b2a34c0ec5bc822468f5a8e8bb783045c7948e",
+    "firstChangedInputEndsAtCastTick": 69,
+    "raw": "cuejump/90100-regular-r24-l15-s1851.json.gz",
+    "lock60": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 60,
+      "seenAt": 8220,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        267,
+        443.21666666666664,
+        false,
+        206
+      ],
+      "delivery": 99,
+      "firstAppliedFrame": 102,
+      "input": {
+        "attack": true,
+        "right": true,
+        "jump": true
+      },
+      "actions": [
+        "jump"
+      ],
+      "poseAfterInput": [
+        414,
+        449.6666666666667,
+        false,
+        145
+      ],
+      "actorAtFirstWave": [
+        393,
+        480,
+        true,
+        145
+      ],
+      "firstWaveHits": [
+        {
+          "boltY": 452,
+          "x": 393.0,
+          "y": 480,
+          "boltX": 399.1666666666667,
+          "actor": 2,
+          "remaining": 145,
+          "time": 137.60000000000164,
+          "hp": 206,
+          "ground": true,
+          "active": 2,
+          "cast": 96
+        }
+      ],
+      "allHits": [
+        {
+          "boltY": 452,
+          "x": 393.0,
+          "y": 480,
+          "boltX": 399.1666666666667,
+          "actor": 2,
+          "remaining": 145,
+          "time": 137.60000000000164,
+          "hp": 206,
+          "ground": true,
+          "active": 2,
+          "cast": 96
+        }
+      ],
+      "hits": [
+        1,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 156.65,
+      "death": "WA01",
+      "remaining": 42306,
+      "party": [
+        0,
+        0
+      ]
+    },
+    "lock26": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 27,
+      "seenAt": 8187,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        193.5,
+        356.8,
+        true,
+        206
+      ],
+      "delivery": 66,
+      "firstAppliedFrame": 69,
+      "input": {
+        "attack": true,
+        "right": true,
+        "jump": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        298.5,
+        480,
+        true,
+        206
+      ],
+      "actorAtFirstWave": [
+        393,
+        360.8333333333333,
+        false,
+        206
+      ],
+      "firstWaveHits": [],
+      "allHits": [],
+      "hits": [
+        0,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 172.2,
+      "death": "WA07",
+      "remaining": 40846,
+      "party": [
+        0,
+        0
+      ]
+    }
+  },
+  {
+    "index": 1852,
+    "hp": 90100,
+    "plan": "cuejump",
+    "seed": 1350701258,
+    "policy": "c4f207bbfb00ef883e37d32842b2a34c0ec5bc822468f5a8e8bb783045c7948e",
+    "firstChangedInputEndsAtCastTick": 69,
+    "raw": "cuejump/90100-regular-r24-l15-s1852.json.gz",
+    "lock60": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 60,
+      "seenAt": 8220,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        267,
+        443.21666666666664,
+        false,
+        206
+      ],
+      "delivery": 99,
+      "firstAppliedFrame": 102,
+      "input": {
+        "attack": true,
+        "right": true,
+        "jump": true
+      },
+      "actions": [
+        "jump"
+      ],
+      "poseAfterInput": [
+        414,
+        449.6666666666667,
+        false,
+        145
+      ],
+      "actorAtFirstWave": [
+        393,
+        480,
+        true,
+        145
+      ],
+      "firstWaveHits": [
+        {
+          "boltX": 399.1666666666667,
+          "ground": true,
+          "time": 137.60000000000164,
+          "active": 2,
+          "hp": 206,
+          "x": 393.0,
+          "y": 480,
+          "boltY": 452,
+          "cast": 96,
+          "remaining": 145,
+          "actor": 2
+        }
+      ],
+      "allHits": [
+        {
+          "boltX": 399.1666666666667,
+          "ground": true,
+          "time": 137.60000000000164,
+          "active": 2,
+          "hp": 206,
+          "x": 393.0,
+          "y": 480,
+          "boltY": 452,
+          "cast": 96,
+          "remaining": 145,
+          "actor": 2
+        }
+      ],
+      "hits": [
+        1,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 156.65,
+      "death": "WA01",
+      "remaining": 42606,
+      "party": [
+        0,
+        0
+      ]
+    },
+    "lock26": {
+      "rawTerminal": "loss",
+      "rawPartyAfterBatch": [
+        0,
+        0
+      ],
+      "returned": false,
+      "exitEvent": [],
+      "seen": 27,
+      "seenAt": 8187,
+      "painted": {
+        "355": [
+          0,
+          409
+        ],
+        "452": [
+          0,
+          409
+        ]
+      },
+      "actor": 2,
+      "poseAtMark": [
+        193.5,
+        356.8,
+        true,
+        206
+      ],
+      "delivery": 66,
+      "firstAppliedFrame": 69,
+      "input": {
+        "attack": true,
+        "right": true,
+        "jump": true
+      },
+      "actions": [],
+      "poseAfterInput": [
+        298.5,
+        480,
+        true,
+        206
+      ],
+      "actorAtFirstWave": [
+        393,
+        360.8333333333333,
+        false,
+        206
+      ],
+      "firstWaveHits": [],
+      "allHits": [],
+      "hits": [
+        0,
+        0,
+        0
+      ],
+      "casts": 1,
+      "result": "loss",
+      "seconds": 172.2,
+      "death": "WA07",
+      "remaining": 41146,
+      "party": [
+        0,
+        0
+      ]
+    }
+  }
+]

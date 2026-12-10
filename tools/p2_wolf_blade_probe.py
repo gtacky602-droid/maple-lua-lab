@@ -36,7 +36,7 @@ def instrument(driver,plan):
     assert driver.count(trace)==1
     driver=driver.replace(trace," const blades=[];let bladeStart=null,bladeExit=null;\n"+trace)
     anchor="  if(a.id===1 && Math.abs"
-    if plan in ("retreat","oneway"):
+    if plan in ("retreat","oneway","cuejump"):
         driver=driver.replace(anchor,"""  if(obs?.blade && (Object.keys(obs.blade.bands).length || obs.blade.shots.length)){
    // Read the extent before moving. All input still traverses the ordinary delayed queue.
    if(bladeStart===null && obs.blade.bands["452"]){
@@ -59,7 +59,7 @@ def instrument(driver,plan):
    }
   }else if(!obs?.blade){bladeStart=null;bladeExit=null;}
 """+anchor)
-    if plan=="oneway":
+    if plan in ("oneway","cuejump"):
         driver=driver.replace("let bladeStart=null,bladeExit=null","let bladeStart=null,bladeExit=null,exitSide=0,edge=null")
         old="   if(bladeExit!==null){"
         driver=driver.replace(old,"""   if(bladeStart===obs.tick && bladeExit!==null){
@@ -71,18 +71,39 @@ def instrument(driver,plan):
         driver=driver.replace('if(Math.abs(a.x-bladeExit)>6)keys[a.x<bladeExit?"right":"left"]=true;', 'const distance=exitSide*(a.x-edge);if(distance<80)keys[exitSide===1?"right":"left"]=true;')
         driver=driver.replace('if(a.y<390 && a.ground && from>=80','if(distance<30 && a.y<390 && a.ground && from>=80')
         driver=driver.replace('if(a.y>=390 && ((from<80','if(distance<30 && a.y>=390 && ((from<80')
+    if plan=="cuejump":
+        anchor='    const nearLow=obs.blade.shots.some'
+        assert driver.count(anchor)==1
+        driver=driver.replace(anchor,"""    // A ground-line warning is visible before the first blade itself appears.
+    // Start a normal held jump on the first available floor, then release at 42 observed ticks.
+    if(from<42 && distance<30 && a.y>370){
+     keys.jump=true;
+     if(a.ground)acts.push("jump");
+    }
+"""+anchor)
     driver=driver.replace("  let kill=false;", """  if(w.move==="WA08")blades.push({tick,cast:w.tick,view:w.blade,poses:f.actors.map(a=>[a.x,a.y,a.ground,a.hp]),keys:input,actions});
   let kill=false;""")
     driver=driver.replace("milestones,cues,usage};","milestones,cues,usage,blades};").replace("observations.push({tick,","observations.push({tick,blade:w.blade,")
     return driver
 
-def save_frame(frame,key):
-    path=OUT/"captures"/(key+".json.gz")
+def save_frame(frame,key,folder=None):
+    path=(folder or OUT/"captures")/(key+".json.gz")
     path.parent.mkdir(parents=True,exist_ok=True)
     if path.exists():return
     graph=path.parent/"story-graph.json.gz"
+    if folder:graph=OUT/"captures/story-graph.json.gz"
     if "storyGraph" in frame:
         data=frame.pop("storyGraph")
         if graph.exists():assert json.loads(gzip.decompress(graph.read_bytes()))==data
         else:graph.write_bytes(gzip.compress(json.dumps(data,ensure_ascii=False,separators=(",",":"),sort_keys=True).encode(),mtime=0))
     path.write_bytes(gzip.compress(json.dumps(frame,ensure_ascii=False,separators=(",",":")).encode(),mtime=0))
+
+def terminal_guard(driver):
+    """Store genuine kill/party KO events when the encounter disappears during the three-tick batch."""
+    anchor='  if(w.move==="WA08")blades.push'
+    assert driver.count(anchor)==1
+    driver=driver.replace(anchor,'  if(w?.move==="WA08")blades.push')
+    driver=driver.replace("&&w.hp<=first.hp*p/100","&&w && w.hp<=first.hp*p/100")
+    driver=driver.replace('kill||w.hp===0','kill||w?.hp===0').replace('w.status==="failed"','w?.status==="failed"').replace('tick>=cap*60?"censored"', '!w||tick>=cap*60?"censored"')
+    driver=driver.replace('bossHP:w.hp,party:', 'bossHP:w?.hp??(kill?0:null),exitEvent:!w?Object.values(f.events??{}):null,party:')
+    return driver

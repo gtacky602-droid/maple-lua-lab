@@ -53,7 +53,9 @@ class Display(bench.Quiet):
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument('--blade-plan',choices=('observe','retreat','oneway','capture'))
+    p.add_argument("--blade-snaps",action="store_true")
+    p.add_argument('--blade-lock',type=int,choices=(26,60),default=60)
+    p.add_argument('--blade-plan',choices=('observe','retreat','oneway','cuejump','capture'))
     p.add_argument('--dash-display',choices=('r517','shape42','r518','r518-walk','r517-filter10'),help='Compare the earlier line and the drawn swept capsule at frozen/standard lock')
     p.add_argument('--spin-display',choices=('baseline','r517'),help='Measure the first actual old/new WA05 drawing in a separate diagnostic series')
     p.add_argument('--verify-projection',action='store_true',help='Store a matching-seed replay separately for comparison with the original full-frame conversion')
@@ -65,6 +67,7 @@ def main():
     p.add_argument('--lag',type=int,choices=[0,15,30],required=True)
     p.add_argument('--cap',type=int,default=600)
     args=p.parse_args()
+    if args.blade_lock!=60 and not args.blade_plan:p.error("--blade-lock requires --blade-plan")
     driver=DRIVER.read_text(encoding='utf8')
     if args.route=='retained':
         extra=DRIVER.with_name('p2_wolf_retained_cover.js').read_text(encoding='utf8')
@@ -80,6 +83,9 @@ def main():
     if args.blade_plan:
         assert args.dash_display=="r518"
         driver=blade.instrument(driver,args.blade_plan)
+    policy_before_guard=hashlib.sha256(driver.encode()).hexdigest()
+    if args.blade_lock==26 or args.blade_plan=='cuejump':
+        driver=blade.terminal_guard(driver)
     original=p2_web_trial.read_proposals
     def sample(root):
         rows=deepcopy(original(root))
@@ -94,7 +100,12 @@ def main():
         if hasattr(f,'items') and f.draws is not None and f.actors is not None:
             env=next((e for e in bench.SESSIONS.values() if 'wolfProjection' in e),None)
             if env is not None:
-                if args.blade_plan in ('observe','capture') and env.get('wolfCapture') and f.weeklyBoss and f.weeklyBoss.move=='WA08' and f.weeklyBoss.tick in (60,102,195,282):
+                if args.blade_lock==26 and args.blade_plan in ('observe','cuejump') and env.get('wolfCapture') and f.weeklyBoss and f.weeklyBoss.move=='WA08' and f.weeklyBoss.tick in (27,69,96):
+                    tag=args.blade_plan+'-'+str(f.weeklyBoss.tick)
+                    if tag not in env['wolfCaptured']:
+                        blade.save_frame(raw_native(f),tag,OUT/'blade-lock26/captures')
+                        env['wolfCaptured'].add(tag)
+                if args.blade_lock==60 and args.blade_plan in ('observe','capture') and env.get('wolfCapture') and f.weeklyBoss and f.weeklyBoss.move=='WA08' and f.weeklyBoss.tick in (60,102,195,282):
                     tag='WA08-'+str(f.weeklyBoss.tick)
                     if tag not in env['wolfCaptured']:
                         blade.save_frame(raw_native(f),tag)
@@ -128,6 +139,12 @@ def main():
             if args.spin_display:dest=OUT/'spin-display'/args.spin_display/(key+'.json.gz')
             if args.dash_display:dest=OUT/'dash-display'/{'r517':'r517-control','r517-filter10':'r517'}.get(args.dash_display,args.dash_display)/(key+'.json.gz')
             if args.blade_plan:dest=blade.OUT/args.blade_plan/(key+'.json.gz')
+            if args.blade_lock==26 or args.blade_plan=='cuejump':
+                group='cuejump60' if args.blade_lock==60 else args.blade_plan
+                dest=OUT/'blade-lock26'/group/(key+'.json.gz')
+            if args.blade_snaps:
+                assert (args.blade_lock,args.blade_plan)==(26,'cuejump')
+                dest=OUT/'blade-lock26/capture-replay'/(key+'.json.gz')
             if dest.exists():continue
             sid=page.evaluate("""async()=>(await(await fetch('/api/frame',{method:'POST',body:JSON.stringify({steps:0})})).json()).session""")
             seed=1+int.from_bytes(hashlib.sha256(f'maple-boss-benchmark:{7244183+index}'.encode()).digest()[:8],'big')%2147483646
@@ -139,6 +156,9 @@ def main():
                     assert spec.moves.WA04.lock==42 and spec.moves.WA04.damage==25
                     if args.dash_display in ('r518','r518-walk'):spec.moves.WA04.lock=24
                 if args.blade_plan:
+                    move=spec.moves.WA08
+                    assert (move.lock,move.total,move.damage)==(60,408,18)
+                    move.lock=args.blade_lock
                     blade_log=blade.attach(env)
                     env['bladeLog']=blade_log
                     env['wolfCapture']=(args.hp,index)==(90100,1851)
@@ -154,7 +174,7 @@ def main():
                 end""")
             row=page.evaluate(driver,dict(sid=sid,seed=seed,style=args.style,reaction=args.reaction,lag=args.lag,cap=args.cap))
             row.update(index=index,route=args.route,setup=setup,game=bench.BUILD,policySha256=hashlib.sha256(driver.encode()).hexdigest())
-            if args.blade_plan:row.update(bladePlan=args.blade_plan,bladeHits=raw_native(blade_log))
+            if args.blade_plan:row.update(bladePlan=args.blade_plan,bladeLock=args.blade_lock,policyBeforeTerminalGuard=policy_before_guard,bladeHits=raw_native(blade_log))
             if args.spin_display:row['spinDisplay']=args.spin_display
             if args.dash_display:row['dashDisplay']=args.dash_display
             dest.parent.mkdir(parents=True,exist_ok=True)

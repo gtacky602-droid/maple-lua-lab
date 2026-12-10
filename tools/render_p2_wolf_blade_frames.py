@@ -9,15 +9,15 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 from p2_wolf_blade_probe import OUT
 
-def render():
-    folder=OUT/"captures"
+def render(folder=None):
+    folder=folder or OUT/"captures"
     root=Path(__file__).resolve().parents[1]
     handler=functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(root))
     with http.server.ThreadingHTTPServer(("127.0.0.1",0),handler) as server, sync_playwright() as pw:
         threading.Thread(target=server.serve_forever,daemon=True).start()
         browser=pw.chromium.launch(headless=True,channel="chrome",args=["--disable-gpu"])
         receipts=[]
-        graph=json.loads(gzip.decompress((folder/"story-graph.json.gz").read_bytes()))
+        graph=json.loads(gzip.decompress((OUT/"captures/story-graph.json.gz").read_bytes()))
         for path in sorted(folder.glob("*.json.gz")):
             if path.name=="story-graph.json.gz":continue
             raw=path.read_bytes()
@@ -38,4 +38,7 @@ def render():
         server.shutdown()
     (folder/"frames.json").write_text(json.dumps(receipts,indent=2)+"\n",encoding="utf8")
 
-if __name__=="__main__":render()
+if __name__=="__main__":
+    import argparse
+    p=argparse.ArgumentParser();p.add_argument("--folder",type=Path)
+    render(p.parse_args().folder)
