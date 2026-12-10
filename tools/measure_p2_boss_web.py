@@ -217,6 +217,8 @@ def main():
         choices=["stock", "wait-walk", "bait-jump"],
         help="Separate cue/input witness; never pool these seeds with the benchmark",
     )
+    p.add_argument("--surveyor-damage-scale", type=float,
+                   help="Override the outgoing Surveyor damage multiplier in an opt-in P2 trial")
     p.add_argument(
         "--diagnostic-hp",
         type=int,
@@ -257,6 +259,11 @@ def main():
         BUILD,
     )
     case = deepcopy(CASES[args.boss])
+    if args.surveyor_damage_scale is not None and not (
+        args.boss == "tide-surveyor" and args.variant == "p2" and args.surveyor_vary_reaction
+        and args.diagnostic_hp and 0 < args.surveyor_damage_scale <= 3
+    ):
+        p.error("--surveyor-damage-scale needs the per-cast Surveyor P2 HP test and a value in (0,3]")
     if args.boss == "tide-surveyor":
         if args.proposed_values is None:
             p.error("--boss tide-surveyor requires --proposed-values")
@@ -292,6 +299,9 @@ def main():
             rows = deepcopy(read_source(root))
             assert (rows[section]["id"], rows[section]["P2"]["hp"]) == (source_id, parent_hp)
             rows[section]["P2"]["hp"] = args.diagnostic_hp
+            if args.surveyor_damage_scale is not None:
+                assert rows[section]["P2"]["damage_scale"] == 2.94
+                rows[section]["P2"]["damage_scale"] = args.surveyor_damage_scale
             return rows
 
         p2_web_trial.read_proposals = trial_row
@@ -501,6 +511,8 @@ def main():
     if args.diagnostic_hp is not None:
         key = "diagnostic/beidou-hp" if args.boss == "beidou-hard" else "diagnostic/surveyor-hp"
         fingerprints[key] = str(args.diagnostic_hp)
+    if args.surveyor_damage_scale is not None:
+        fingerprints["diagnostic/surveyor-damage-scale"] = str(args.surveyor_damage_scale)
     fingerprints["policy/web_boss_driver.js"] = hashlib.sha256(
         script.encode()
     ).hexdigest()
