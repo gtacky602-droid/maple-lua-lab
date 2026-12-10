@@ -19,7 +19,7 @@ SHEETS={
 # Track this body-motion pass separately from older work recorded in each arena.
 WEEKLY_REVIEW={
     'dvalin':('WD03 WD06', '広域ブレスと巨大風弾に翼・首の姿勢を追加。R456で順12の中継と床終端を確認。'),
-    'andrius':('WA10', '既存の頭・たてがみの3パルスを確認。R456で順11の床風紋を確認。'),
+    'andrius':('WA10', 'R514で3回の咆哮の床風紋と、左右・中央の色を収録Luaで確認。原神ソロは未確認。'),
     'shouki':('WN01 WN02', '順13の巨腕はR458で確認。属性別の床煙と可動部の初回表示は実機未確認。'),
     'raiden':('WR10 WR11 WR11.sweep WR13 WR15', '順15の巨大形態で腕の動きを確認。斬線・雷柱と接触境界の全コマ照合は未完。'),
     'azhdaha':('WZ09', 'R460で形態移行の角・前肩・樹尾を確認。R467で19技の危険表示を判定と照合した。WZ02・04の本体の踏み込みは素材との照合が残る。'),
@@ -39,9 +39,9 @@ EXTRA_NODES={'narwhal':['narwhal-inner-echo'],'false_moon':['nod-false-moon-rift
 EFFECT_REQUESTS = {
     "andrius": {11: "WA10"},
     "dvalin": {12: "WD03"},
-    "shouki": {13: "WN01 WN02"},
+    "shouki": {13: "WN01 WN02", 25: "WN02"},
     "game_before_gate": {14: "WT01 WT02 WT04"},
-    "raiden": {15: "WR10 WR11 WR11.sweep WR13 WR15"},
+    "raiden": {15: "WR10 WR11 WR11.sweep WR13 WR15", 26: "WR11"},
     "surveyor": {16: "TS01 TS03 TS04 TS07"},
     "loom": {17: "LW01 LW03 LW04"},
     "rerir": {18: "RR01 RR02", 24: "RR09 RR13"},
@@ -113,12 +113,16 @@ def inventory(sheet_dir):
                 if move not in moves:
                     raise ValueError(f"Unknown move {key}/{move} in request {order}")
                 if order in by_order:
-                    effect_sheets[move] = by_order[order]
+                    effect_sheets.setdefault(move, []).append(by_order[order])
         entries=[]
         for move,m in moves.items():
             entry={'move':move,'name':m.get('title',m.get('name',move))}
             entry['recordedViews']=frames.pop(move,[])
-            if move in effect_sheets: entry['effectSheet']=effect_sheets[move]
+            sheets = effect_sheets.get(move, [])
+            if sheets:
+                entry['effectSheet'] = sheets[0]
+                if len(sheets) > 1:
+                    entry['supplementalEffectSheets'] = sheets[1:]
             # Keep spawn windows separate from damage windows. Some collisions are resolved in Lua.
             for field in ['kind','pose','lock','locks','windows','warning','mark','launches','projectiles','shots','floors','shapes']:
                 if m.get(field) not in (None,[]): entry[field]=m[field]
