@@ -5,6 +5,7 @@ import shutil
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from PIL import Image,ImageDraw
+import numpy as np
 from audit_boss_geometry import ROOT
 from experience import LEVELS
 from test_weekly_composed_tiles import instrument,pixels
@@ -41,18 +42,30 @@ def main():
             for _,d in ipairs(runs) do
               if d[5]=='#be4468' or d[5]=='#ff98bd' then area=area+d[3]*d[4] end
             end
-            return runs,width,area
+            local clean={}
+            for k,v in pairs(f) do clean[k]=v end
+            clean.draws={}
+            for _,d in ipairs(f.draws) do
+              if d.color~='#be4468' and d.color~='#ff98bd' then clean.draws[#clean.draws+1]=d end
+            end
+            local reference=ctx.raster(clean,width,width*9//16)
+            return runs,width,area,reference
           end,c.data.lock_ticks[1],c.windows[1].first
         end""")
         for i,(key,cue) in enumerate([("RR01",0),("RR06",0),("RR10",60 if args.overlay or "R490" in args.stage.stem else 108)]):
             render,lock,impact=setup(ctx,key,LEVELS[192]["maple_reference_total_exp_to_reach"])
             results[key]={}
             for j,(label,t) in enumerate([("cue",cue),("lock",lock),("impact",impact)]):
-                runs,width,ink=render(t)
+                runs,width,ink,reference=render(t)
                 img=pixels(runs,width)
                 canvas.paste(img.resize((320,180),Image.Resampling.NEAREST),(320*j,204*i+20))
                 pen.text((320*j+4,204*i+3),f"{key} {label} t={t} w={width}",fill="white")
-                results[key][label]=[t,width,len(runs),round(ink,2)]
+                region=tuple(round(c*width/960) for c in (385,398,416,479))
+                ref=np.asarray(pixels(reference,width).crop(region))
+                actual=np.asarray(img.crop(region))
+                actor=(ref!=0).any(axis=2)
+                retained=((ref==actual).all(axis=2)&actor).sum()
+                results[key][label]=[t,width,len(runs),round(ink,2),int(actor.sum()),int(retained)]
     canvas.save(args.out/"warning-frames.png")
     (args.out/"foreground.json").write_text(json.dumps(results,indent=2)+"\n",encoding="utf8")
 if __name__=="__main__":main()

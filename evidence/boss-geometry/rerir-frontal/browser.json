@@ -1,0 +1,72 @@
+{
+  "background": {
+    "key": "mistHunt",
+    "file": "false-moon-rift-background-v1.png",
+    "state": "ready"
+  },
+  "normalClear": true,
+  "trail": {
+    "stages": [
+      1,
+      2
+    ],
+    "lamps": [
+      1,
+      0
+    ],
+    "air": [
+      1,
+      2
+    ],
+    "pickups": {
+      "1": {
+        "count": 3,
+        "high": true,
+        "jumps": 1
+      },
+      "2": {
+        "count": 3,
+        "high": true,
+        "jumps": 1
+      }
+    },
+    "bursts": {
+      "1": {
+        "damage": 0,
+        "protected": true
+      },
+      "2": {
+        "damage": 0,
+        "protected": true
+      }
+    },
+    "endGauges": {
+      "1": 2180,
+      "2": 2470
+    },
+    "firstMiss": true,
+    "arts": [
+      "rerir-idle-left-source-v1.png",
+      "rerir-idle-right-source-v1.png"
+    ],
+    "interlude": true,
+    "secondResolved": true
+  },
+  "questReportSaveRestore": true,
+  "viewport390": true,
+  "target": 3,
+  "resultText": "第2局面 ｜ 光 3 / 3 ｜ 最終衝撃を防いだ",
+  "commands": {
+    "png": 167,
+    "standard": 8567,
+    "light": 2317
+  },
+  "transfer": {
+    "plainDraws": 2317,
+    "packedDraws": 167,
+    "plainGzip": 48139,
+    "packedGzip": 35496,
+    "identicalCanvas": true
+  },
+  "errors": []
+}
