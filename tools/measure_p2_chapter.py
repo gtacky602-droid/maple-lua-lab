@@ -44,7 +44,19 @@ def setup(core, lua, earned, seed, tier, party, native):
     return s, boss
 
 
-def trial(core, lua, earned, seed, tier, party, skill, native, position, opening=None):
+def trial(
+    core,
+    lua,
+    earned,
+    seed,
+    tier,
+    party,
+    skill,
+    native,
+    position,
+    opening=None,
+    potions=None,
+):
     s, boss = setup(core, lua, earned, seed, tier, party, native)
     metrics = lua.table_from(
         {
@@ -92,6 +104,8 @@ def trial(core, lua, earned, seed, tier, party, skill, native, position, opening
             s.p2OpeningHp = None
         h = s.actors[s.active]
         if tick >= next_decision:
+            if potions:
+                potions(tick, s)
             next_decision = tick + 12
             attack = rng.random() >= idle
             if attack and abs(boss.x - h.x) < 145:
