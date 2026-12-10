@@ -9,6 +9,10 @@ return function(C)
   [4]='旧道への抜け道が開いた。城門広場のベネットに報告しよう。'
  }
 
+ function cave.objective(count)
+  return objectives[count]
+ end
+
  local function near(s,item)
   local actor=s.actors[s.active]
   return actor.hp>0 and math.abs(actor.x-item.x)<56 and math.abs(actor.y-item.y)<30

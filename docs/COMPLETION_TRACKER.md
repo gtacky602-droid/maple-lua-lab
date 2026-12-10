@@ -6,6 +6,8 @@
 
 標準候補R468はR467を基に、隊長の氷剣二連・黒鋼三連の初撃を75コマにした。収録Luaで左右20・40・80pxからの歩行72件がすべて無傷、停止12件はすべて被弾。左右4ケース790コマで判定と表示の時間差0、最大距離は不可視側3.0px・表示側3.606px（許容8px）。フィールド50・週ボス16・通常敵7地点175コマの回帰を通した。原神ソロでの見え方と入力感は未確認。 [R468の読戻し記録](../evidence/native-capitano-close-r468.json)・[予兆、固定、初撃の画面合成](../evidence/boss-geometry/capitano-close/r468-native-compositor.png)
 
+R469の幽境・放浪者は6技を左右・風標の成否で16ケース再生し、6,772コマで命中と攻撃着色が一致した。[R469の読み戻しと回帰](../evidence/boss-geometry/wanderer-r469.json)。
+
 | 状態 | 判定 |
 | --- | --- |
 | 完了 | その行の受入条件を対象版で達成し、根拠がある。 |
@@ -45,7 +47,7 @@
 | 稲妻 Lv40–59 | 3／5 | 綾華 | 1戦 | 実機未確認 | [メイン3本と章ボスの原神記録](../evidence/native-inazuma-main-r426.json) · [通常サブ5本](../evidence/native-inazuma-sides-r426.json) · [設計](quest-v1/regions/03_INAZUMA.md) · [Web](../evidence/inazuma-browser-journey-20261129.json) |
 | スメール Lv60–80 | メイン3/3・サブ5/5確認 | 放浪者加入・操作確認 | 初戦・報告確認 | 実機未確認 | [サブ5本と放浪者の原神記録](../evidence/native-sumeru-sides-join-r426.json) · [メイン3本と章ボスの原神記録](../evidence/native-sumeru-main-r426.json) · [設計](quest-v1/regions/04_SUMERU.md) · [Web](../evidence/sumeru-browser-journey-20261129.json) |
 
-標準MAPLE_R454の原神ソロはLv1・EXP0から開始し、同じ進行でモンドのメイン3件と街道の大親分、通常サブの「休憩するための大仕事」を報告した。街道脇の休憩所の茶でHP112/140→140/140、城門広場でサブ1の報告後はLv16・EXP99.16%。続く「返却箱の小さな逃亡者」は果樹道で本を回収し、城門広場で達成。報告後はLv17・EXP12.96%・HP140/140。「大当たりは、帰り道」を受注した。 [果樹道からリサへの報告まで](../evidence/native-r454-continuous-mondstadt-side2.json) [連続プレイの撮影記録](../evidence/native-r454-continuous-mondstadt-checkpoint.json)
+標準MAPLE_R454の原神ソロはLv1・EXP0から開始し、同じ進行でモンドのメイン3件と街道の大親分、通常サブの「休憩するための大仕事」を報告した。街道脇の休憩所の茶でHP112/140→140/140、城門広場でサブ1の報告後はLv16・EXP99.16%。続く「返却箱の小さな逃亡者」は果樹道で本を回収し、城門広場で達成。報告後はLv17・EXP12.96%・HP140/140。「大当たりは、帰り道」は宝箱、床の崩落、下層の鉱石、旧道への抜け道を経て城門広場で報告した。Lv17・EXP58.88%・HP140/140。地下で上段を指す案内をR454の実機で確認。標準R470では、中央案内と近くのZ操作表示を直し、R469とR470の収録Luaで18条件ずつ照合した。案内修正後の実機は未確認。 [洞窟から報告までのR454実機](../evidence/native-r454-continuous-mondstadt-side3.json) [R470の案内修正と回帰](../evidence/native-cave-guidance-r470.json) [果樹道からリサへの報告まで](../evidence/native-r454-continuous-mondstadt-side2.json) [連続プレイの撮影記録](../evidence/native-r454-continuous-mondstadt-checkpoint.json)
 
 ## ボス外観
 
