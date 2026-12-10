@@ -1,0 +1,31 @@
+{
+  "trials": 414,
+  "seed": 1103,
+  "game": "a8dfdf205cc11fd1861578aad703291782ee3253",
+  "originalHarness": "37f4bc16d01585fcb452e95c995717e7a24748712219f5a708a4f69deb81d6ff",
+  "mergedHarness": "c203c2158f21c328baa01ade92dd626cbf81000e725b3c5e226f56874f3b988f",
+  "matchedColumns": [
+    "build",
+    "gearSources",
+    "seedScheme",
+    "policy",
+    "mode",
+    "setup",
+    "outcome",
+    "elapsedTicks",
+    "actorHp",
+    "bossHp",
+    "deathCause",
+    "moves",
+    "phases",
+    "casts",
+    "outgoing",
+    "outgoingHits",
+    "hurtEvents",
+    "mechanicInputs",
+    "simulatedSeconds"
+  ],
+  "differences": [],
+  "source": "one-seed/attempts.ndjson",
+  "sha256": "d456c7fce47550492cfe65f3f8781f475b4c9a5625d4a9d45f2d569b44138729"
+}
