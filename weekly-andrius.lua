@@ -287,8 +287,11 @@ return function(C)
  end
  local function rect(f,x,y,w,h,color)f.draws[#f.draws+1]={kind='rect',x=x,y=y,w=w,h=h,color=color}end
  local function text(f,x,y,t,color,size)f.draws[#f.draws+1]={kind='text',x=x,y=y,text=t,color=color,size=size or 12}end
- local function line(f,left,right,y,color)
-  for x=left,right,16 do rect(f,x,y,9,3,color)end
+ local function line(f,left,right,y,color,clip)
+  for x=left,right,16 do
+   local width=clip and math.min(9,right-x) or 9
+   if width>0 then rect(f,x,y,width,3,color) end
+  end
  end
  local ease=C.stygianEase
  local function wolfPose(c)
@@ -353,8 +356,8 @@ return function(C)
     local pulse
     for i,at in ipairs(roarPulses) do if t>=at and t<at+12 then pulse=i;break end end
     local edge=pulse and '#ffd2a0' or wind
-    line(layer,left,right,roarHeight,edge)
-    line(layer,left,right,spec.floorY-4,edge)
+    line(layer,left,right,roarHeight,edge,true)
+    line(layer,left,right,spec.floorY-4,edge,true)
     rect(layer,left,roarHeight,3,spec.floorY-roarHeight,edge)
     rect(layer,right-3,roarHeight,3,spec.floorY-roarHeight,edge)
     text(layer,c.origin,220,pulse and ('北風の咆哮 '..pulse..'/3') or '咆哮の範囲',pale,15)
