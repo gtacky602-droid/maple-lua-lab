@@ -316,6 +316,29 @@ return function(C)
   end
   return avoid and avoid(s,a)
  end
+ local function breathForecast(f,c,t,s,center,draw)
+  if t<1 or c.left then return end
+  local actor=s.actors[s.active]
+  if not actor or actor.hp<=0 then
+   actor=nil
+   for _,a in ipairs(s.actors) do if a.hp>0 then actor=a;break end end
+  end
+  if not actor then return end
+  local floor,best=nil,math.huge
+  for _,p in ipairs(s.platforms) do
+   local d=math.abs(actor.x-(p.x+p.w/2))
+   if not p.weeklyStep and d<best then floor,best=p,d end
+  end
+  if not floor then return end
+  local side=actor.x<center and 1 or -1
+  local x=floor.x+floor.w/2+side*112
+  -- Open green brackets forecast the first landing before the target locks.
+  for _,sign in ipairs({-1,1}) do
+   local edge=x+sign*38
+   draw(f,sign<0 and edge or edge-4,465,4,15,'#82e7b4')
+   draw(f,sign<0 and edge or edge-14,476,14,4,'#82e7b4')
+  end
+ end
  local function breathCue(f,c,t,mouthX,mouthY,draw)
   if not c.left or t>=234 then return end
   local x=c.beamX or (c.dir<0 and c.right or c.left)
@@ -476,6 +499,7 @@ return function(C)
     end
     C.drawDvalinWeeklyArt(layer,headX,headY,'head',115,mode,profile,flip)
     if m.kind=='breath' then
+     breathForecast(foreground,c,t,s,spec.center,rect)
      breathCue(foreground,c,t,headX+(flip and 38 or -38),headY-41,rect)
     end
    end

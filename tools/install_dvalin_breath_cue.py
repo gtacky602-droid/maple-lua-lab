@@ -13,6 +13,7 @@ def patch(source):
     stop = web.index(' local function rect(', start)
     cue = web[start:stop]
     call = web[web.index(HEAD)+len(HEAD):].split('\n   end', 1)[0]
+    call='\n'.join(line for line in call.split('\n') if 'breathForecast(' not in line)
     assert "breathCue(foreground,c,t," in call and call.endswith('    end')
     assert source.count(HEAD) == source.count(NATIVE_ANCHOR) == 1
     assert 'local function breathCue(' not in source
