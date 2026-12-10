@@ -1,0 +1,78 @@
+{
+  "stage": "MAPLE_R454",
+  "stageSha256": "4ea4269ead5646be9732bc13bfe5e7c3db80e730531f20054c71f4673bc7ccb6",
+  "sourceDirectory": "C:/Users/tacky/Documents/genshin/outputs/maple-native-r426-liyue-journey/evidence/native-solo",
+  "previous": "native-r454-continuous-liyue-stones.json",
+  "quest": "liyue-hauling-shortcut",
+  "nextQuest": "cross-to-inazuma-at-lv40",
+  "report": {
+    "level": 37,
+    "expPercent": 66.01,
+    "health": [
+      140,
+      140
+    ]
+  },
+  "frames": [
+    {
+      "file": "1562-r454-cart-shortcut-accepted.png",
+      "sha256": "9f24636b62630906d37b42067b482faa3c979cb1c5c2a3b2995ac7fb31899dfb",
+      "observed": "受注して0/6。調査対象は屋根、地上の遠回り、古い昇降台。"
+    },
+    {
+      "file": "1575-r454-roof-marks-gate.png",
+      "sha256": "1e783f27bf8921b9738fcba1cafbdcf14c87ff6a3efc1c61cfe3af64da5f7ca7",
+      "observed": "屋根へ跳び移って調査。1/6。"
+    },
+    {
+      "file": "1576-r454-ground-marks-gate.png",
+      "sha256": "b5e0dde82e18597cb927145caee53d89137b45dc110a87e10bd8cfa65673e300",
+      "observed": "広場の地上路を調査。2/6。"
+    },
+    {
+      "file": "1578-r454-old-hoist-checked-gate.png",
+      "sha256": "ef9d1933b15da5a7b54df6bfef4bf62bb641fb057c3bd5d0366b97bee7602b0e",
+      "observed": "石切り場の古い昇降台を調査。3/6。"
+    },
+    {
+      "file": "1584-r454-plan-for-the-cart-gate.png",
+      "sha256": "1d7b86ff146215079361eb4c1381ba33ba86d07764367b34dda9554a915f8ed3",
+      "observed": "港の施工案で「地上路を整備する」を選択中。"
+    },
+    {
+      "file": "1585-r454-plan-ground-selected.png",
+      "sha256": "f11860d61fa184baf09008d15b491093c825d578f7171595047c092a22fd2244",
+      "observed": "地上路の施工を決定。4/6。"
+    },
+    {
+      "file": "1586-r454-clear-the-cart-road-gate.png",
+      "sha256": "d301a7d4e89655536b96ba8a9ebe35c9551024a223bf5f39f9868ff99684de81",
+      "observed": "港西側の障害を片付け、5/6。"
+    },
+    {
+      "file": "1587-r454-hauling-materials.png",
+      "sha256": "20ebeb618482c6d56109d8f3f79b403827a21c7508ba8cdf0d7fbdbdc8a11dab",
+      "observed": "同じ工事現場で資材を渡して6/6。"
+    },
+    {
+      "file": "1588-r454-hauling-report-menu.png",
+      "sha256": "448397dacf69d57452947e3ecece24d755ed142d067fe8ef5cea796ced30a3b8",
+      "observed": "刻晴への報告が選べる。"
+    },
+    {
+      "file": "1589-r454-hauling-reported.png",
+      "sha256": "54bed2ab9cd6d94cfdc689397dde1c010fac83255a3cc56b0a7a21bb720447dc",
+      "observed": "達成済み。Lv37・EXP66.01%・HP140/140。"
+    },
+    {
+      "file": "1591-r454-new-ground-route.png",
+      "sha256": "e1b33a7fc763c060c35ade3f3bf9323c795f1c1e00d51ecf7e63c67352f20485",
+      "observed": "広場西の入口から整備した港の荷車道に入る。小さな荷車が見える。"
+    },
+    {
+      "file": "1592-r454-market-road-to-field-gate.png",
+      "sha256": "46f3a2e9a558b360fcccef41de16a65033c5631aced8182e5f3718eb1142e375",
+      "observed": "整備した道の向こう側から岩間の狩場へ入場。"
+    }
+  ]
+}
