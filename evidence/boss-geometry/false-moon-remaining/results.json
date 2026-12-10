@@ -1,0 +1,1843 @@
+{
+  "fps": 60,
+  "view_px": [
+    960,
+    540
+  ],
+  "max_distance_px": 8.0,
+  "max_timing_error_frames": 0,
+  "cases": {
+    "WM09-L-obey": {
+      "presentation_only": true,
+      "frames": 601,
+      "firstTick": 0,
+      "lastTick": 600,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM09",
+        "false-moon:WM09:success"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM09-L-violate": {
+      "frames": 601,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          480,
+          485
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.0
+      ],
+      "warningPeriods": [
+        [
+          420,
+          479
+        ]
+      ],
+      "activeDrawingTicks": [
+        480,
+        481,
+        482,
+        483,
+        484,
+        485
+      ],
+      "overlay": "WM09-L-violate-left-f480.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 480,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM09",
+        "false-moon:WM09:violation:walk",
+        "false-moon:WM12"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM10-L-obey": {
+      "presentation_only": true,
+      "frames": 601,
+      "firstTick": 0,
+      "lastTick": 600,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM10",
+        "false-moon:WM10:success"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM10-L-violate-facing": {
+      "frames": 601,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          480,
+          485
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.0
+      ],
+      "warningPeriods": [
+        [
+          420,
+          479
+        ]
+      ],
+      "activeDrawingTicks": [
+        480,
+        481,
+        482,
+        483,
+        484,
+        485
+      ],
+      "overlay": "WM10-L-violate-facing-left-f480.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 480,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM10",
+        "false-moon:WM10:violation:facing",
+        "false-moon:WM12"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM10-L-violate-turn": {
+      "frames": 601,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          480,
+          485
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.0
+      ],
+      "warningPeriods": [
+        [
+          420,
+          479
+        ]
+      ],
+      "activeDrawingTicks": [
+        480,
+        481,
+        482,
+        483,
+        484,
+        485
+      ],
+      "overlay": "WM10-L-violate-turn-left-f480.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 480,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM10",
+        "false-moon:WM10:violation:facing",
+        "false-moon:WM12"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM11-L": {
+      "presentation_only": true,
+      "frames": 421,
+      "firstTick": 0,
+      "lastTick": 420,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM11"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM12-L": {
+      "frames": 181,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          480,
+          485
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.0
+      ],
+      "warningPeriods": [
+        [
+          420,
+          479
+        ]
+      ],
+      "activeDrawingTicks": [
+        480,
+        481,
+        482,
+        483,
+        484,
+        485
+      ],
+      "overlay": "WM12-L-left-f480.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 480,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM09",
+        "false-moon:WM09:violation:walk",
+        "false-moon:WM12"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM12-L-wm10": {
+      "frames": 181,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          480,
+          485
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.0
+      ],
+      "warningPeriods": [
+        [
+          420,
+          479
+        ]
+      ],
+      "activeDrawingTicks": [
+        480,
+        481,
+        482,
+        483,
+        484,
+        485
+      ],
+      "overlay": "WM12-L-wm10-left-f480.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 480,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM10",
+        "false-moon:WM10:violation:facing",
+        "false-moon:WM12"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM13-L": {
+      "frames": 901,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          180,
+          180
+        ],
+        [
+          360,
+          360
+        ],
+        [
+          540,
+          540
+        ],
+        [
+          720,
+          720
+        ],
+        [
+          900,
+          900
+        ]
+      ],
+      "warningToHitSeconds": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6
+      ],
+      "warningPeriods": [
+        [
+          144,
+          179
+        ],
+        [
+          324,
+          359
+        ],
+        [
+          504,
+          539
+        ],
+        [
+          684,
+          719
+        ],
+        [
+          864,
+          899
+        ]
+      ],
+      "activeDrawingTicks": [
+        180,
+        360,
+        540,
+        720,
+        900
+      ],
+      "overlay": "WM13-L-left-f180.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 1440,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM13"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM13-L-enter": {
+      "frames": 221,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          180,
+          180
+        ]
+      ],
+      "warningToHitSeconds": [
+        0.6
+      ],
+      "warningPeriods": [
+        [
+          144,
+          179
+        ]
+      ],
+      "activeDrawingTicks": [
+        180
+      ],
+      "overlay": "WM13-L-enter-left-f180.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 1440,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM13",
+        "false-moon:WM13:confirm",
+        "false-moon:WM14"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": "WM14"
+    },
+    "WM14-L": {
+      "presentation_only": true,
+      "frames": 181,
+      "firstTick": 0,
+      "lastTick": 180,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM14",
+        "false-moon:WM18:scene",
+        "false-moon:WM15"
+      ],
+      "sceneSwitches": 1,
+      "finalCast": "WM15"
+    },
+    "WM15-L": {
+      "frames": 1801,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          132,
+          132
+        ],
+        [
+          192,
+          192
+        ],
+        [
+          252,
+          252
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          372,
+          372
+        ],
+        [
+          432,
+          432
+        ],
+        [
+          492,
+          492
+        ],
+        [
+          552,
+          552
+        ],
+        [
+          612,
+          612
+        ],
+        [
+          672,
+          672
+        ],
+        [
+          732,
+          732
+        ],
+        [
+          792,
+          792
+        ],
+        [
+          852,
+          852
+        ],
+        [
+          912,
+          912
+        ],
+        [
+          972,
+          972
+        ],
+        [
+          1032,
+          1032
+        ],
+        [
+          1092,
+          1092
+        ],
+        [
+          1152,
+          1152
+        ],
+        [
+          1212,
+          1212
+        ],
+        [
+          1272,
+          1272
+        ],
+        [
+          1332,
+          1332
+        ],
+        [
+          1392,
+          1392
+        ],
+        [
+          1452,
+          1452
+        ],
+        [
+          1512,
+          1512
+        ],
+        [
+          1572,
+          1572
+        ],
+        [
+          1632,
+          1632
+        ],
+        [
+          1692,
+          1692
+        ],
+        [
+          1752,
+          1752
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.2,
+        2.2,
+        3.2,
+        4.2,
+        5.2,
+        6.2,
+        7.2,
+        8.2,
+        9.2,
+        10.2,
+        11.2,
+        12.2,
+        13.2,
+        14.2,
+        15.2,
+        16.2,
+        17.2,
+        18.2,
+        19.2,
+        20.2,
+        21.2,
+        22.2,
+        23.2,
+        24.2,
+        25.2,
+        26.2,
+        27.2,
+        28.2
+      ],
+      "warningPeriods": [
+        [
+          60,
+          1799
+        ]
+      ],
+      "activeDrawingTicks": [
+        132,
+        192,
+        252,
+        312,
+        372,
+        432,
+        492,
+        552,
+        612,
+        672,
+        732,
+        792,
+        852,
+        912,
+        972,
+        1032,
+        1092,
+        1152,
+        1212,
+        1272,
+        1332,
+        1392,
+        1452,
+        1512,
+        1572,
+        1632,
+        1692,
+        1752
+      ],
+      "overlay": "WM15-L-left-f132.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 780,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM15",
+        "false-moon:WM16"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": "WM16"
+    },
+    "WM15-L-kill": {
+      "frames": 1801,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          132,
+          132
+        ],
+        [
+          252,
+          252
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          432,
+          432
+        ],
+        [
+          492,
+          492
+        ],
+        [
+          612,
+          612
+        ],
+        [
+          672,
+          672
+        ],
+        [
+          792,
+          792
+        ],
+        [
+          852,
+          852
+        ],
+        [
+          972,
+          972
+        ],
+        [
+          1032,
+          1032
+        ],
+        [
+          1152,
+          1152
+        ],
+        [
+          1212,
+          1212
+        ],
+        [
+          1332,
+          1332
+        ],
+        [
+          1392,
+          1392
+        ],
+        [
+          1512,
+          1512
+        ],
+        [
+          1572,
+          1572
+        ],
+        [
+          1692,
+          1692
+        ],
+        [
+          1752,
+          1752
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2
+      ],
+      "warningPeriods": [
+        [
+          60,
+          149
+        ],
+        [
+          180,
+          311
+        ],
+        [
+          360,
+          491
+        ],
+        [
+          540,
+          671
+        ],
+        [
+          720,
+          851
+        ],
+        [
+          900,
+          1031
+        ],
+        [
+          1080,
+          1211
+        ],
+        [
+          1260,
+          1391
+        ],
+        [
+          1440,
+          1571
+        ],
+        [
+          1620,
+          1751
+        ]
+      ],
+      "activeDrawingTicks": [
+        132,
+        252,
+        312,
+        432,
+        492,
+        612,
+        672,
+        792,
+        852,
+        972,
+        1032,
+        1152,
+        1212,
+        1332,
+        1392,
+        1512,
+        1572,
+        1692,
+        1752
+      ],
+      "overlay": "WM15-L-kill-left-f132.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 780,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM15",
+        "false-moon:WM16"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": "WM16"
+    },
+    "WM15-L-exit": {
+      "frames": 401,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          132,
+          132
+        ],
+        [
+          192,
+          192
+        ],
+        [
+          252,
+          252
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          372,
+          372
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.2,
+        2.2,
+        3.2,
+        4.2,
+        5.2
+      ],
+      "warningPeriods": [
+        [
+          60,
+          399
+        ]
+      ],
+      "activeDrawingTicks": [
+        132,
+        192,
+        252,
+        312,
+        372
+      ],
+      "overlay": "WM15-L-exit-left-f132.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 780,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM15",
+        "false-moon:WM15:exit",
+        "false-moon:WM16"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": "WM16"
+    },
+    "WM16-L": {
+      "presentation_only": true,
+      "frames": 541,
+      "firstTick": 0,
+      "lastTick": 540,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM16",
+        "false-moon:WM18:scene"
+      ],
+      "sceneSwitches": 1,
+      "finalCast": null
+    },
+    "WM16-L-settle": {
+      "presentation_only": true,
+      "frames": 541,
+      "firstTick": 0,
+      "lastTick": 540,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM16",
+        "false-moon:WM18:scene",
+        "false-moon:WM16:loss"
+      ],
+      "sceneSwitches": 1,
+      "finalCast": null
+    },
+    "WM17-L": {
+      "presentation_only": true,
+      "frames": 361,
+      "firstTick": 0,
+      "lastTick": 360,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM17",
+        "false-moon:WM17:heal"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM18-L": {
+      "presentation_only": true,
+      "frames": 722,
+      "firstTick": 0,
+      "lastTick": 721,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM14",
+        "false-moon:WM18:scene",
+        "false-moon:WM15",
+        "false-moon:WM15:exit",
+        "false-moon:WM16",
+        "false-moon:WM18:scene"
+      ],
+      "sceneSwitches": 2,
+      "finalCast": null
+    },
+    "WM09-R-obey": {
+      "presentation_only": true,
+      "frames": 601,
+      "firstTick": 0,
+      "lastTick": 600,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM09",
+        "false-moon:WM09:success"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM09-R-violate": {
+      "frames": 601,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          480,
+          485
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.0
+      ],
+      "warningPeriods": [
+        [
+          420,
+          479
+        ]
+      ],
+      "activeDrawingTicks": [
+        480,
+        481,
+        482,
+        483,
+        484,
+        485
+      ],
+      "overlay": "WM09-R-violate-right-f480.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 480,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM09",
+        "false-moon:WM09:violation:walk",
+        "false-moon:WM12"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM10-R-obey": {
+      "presentation_only": true,
+      "frames": 601,
+      "firstTick": 0,
+      "lastTick": 600,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM10",
+        "false-moon:WM10:success"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM10-R-violate-facing": {
+      "frames": 601,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          480,
+          485
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.0
+      ],
+      "warningPeriods": [
+        [
+          420,
+          479
+        ]
+      ],
+      "activeDrawingTicks": [
+        480,
+        481,
+        482,
+        483,
+        484,
+        485
+      ],
+      "overlay": "WM10-R-violate-facing-right-f480.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 480,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM10",
+        "false-moon:WM10:violation:facing",
+        "false-moon:WM12"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM10-R-violate-turn": {
+      "frames": 601,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          480,
+          485
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.0
+      ],
+      "warningPeriods": [
+        [
+          420,
+          479
+        ]
+      ],
+      "activeDrawingTicks": [
+        480,
+        481,
+        482,
+        483,
+        484,
+        485
+      ],
+      "overlay": "WM10-R-violate-turn-right-f480.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 480,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM10",
+        "false-moon:WM10:violation:facing",
+        "false-moon:WM12"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM11-R": {
+      "presentation_only": true,
+      "frames": 421,
+      "firstTick": 0,
+      "lastTick": 420,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM11"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM12-R": {
+      "frames": 181,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          480,
+          485
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.0
+      ],
+      "warningPeriods": [
+        [
+          420,
+          479
+        ]
+      ],
+      "activeDrawingTicks": [
+        480,
+        481,
+        482,
+        483,
+        484,
+        485
+      ],
+      "overlay": "WM12-R-right-f480.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 480,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM09",
+        "false-moon:WM09:violation:walk",
+        "false-moon:WM12"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM12-R-wm10": {
+      "frames": 181,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          480,
+          485
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.0
+      ],
+      "warningPeriods": [
+        [
+          420,
+          479
+        ]
+      ],
+      "activeDrawingTicks": [
+        480,
+        481,
+        482,
+        483,
+        484,
+        485
+      ],
+      "overlay": "WM12-R-wm10-right-f480.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 480,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM10",
+        "false-moon:WM10:violation:facing",
+        "false-moon:WM12"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM13-R": {
+      "frames": 901,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          180,
+          180
+        ],
+        [
+          360,
+          360
+        ],
+        [
+          540,
+          540
+        ],
+        [
+          720,
+          720
+        ],
+        [
+          900,
+          900
+        ]
+      ],
+      "warningToHitSeconds": [
+        0.6,
+        0.6,
+        0.6,
+        0.6,
+        0.6
+      ],
+      "warningPeriods": [
+        [
+          144,
+          179
+        ],
+        [
+          324,
+          359
+        ],
+        [
+          504,
+          539
+        ],
+        [
+          684,
+          719
+        ],
+        [
+          864,
+          899
+        ]
+      ],
+      "activeDrawingTicks": [
+        180,
+        360,
+        540,
+        720,
+        900
+      ],
+      "overlay": "WM13-R-right-f180.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 1440,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM13"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM13-R-enter": {
+      "frames": 221,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          180,
+          180
+        ]
+      ],
+      "warningToHitSeconds": [
+        0.6
+      ],
+      "warningPeriods": [
+        [
+          144,
+          179
+        ]
+      ],
+      "activeDrawingTicks": [
+        180
+      ],
+      "overlay": "WM13-R-enter-right-f180.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 1440,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM13",
+        "false-moon:WM13:confirm",
+        "false-moon:WM14"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": "WM14"
+    },
+    "WM14-R": {
+      "presentation_only": true,
+      "frames": 181,
+      "firstTick": 0,
+      "lastTick": 180,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM14",
+        "false-moon:WM18:scene",
+        "false-moon:WM15"
+      ],
+      "sceneSwitches": 1,
+      "finalCast": "WM15"
+    },
+    "WM15-R": {
+      "frames": 1801,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          132,
+          132
+        ],
+        [
+          192,
+          192
+        ],
+        [
+          252,
+          252
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          372,
+          372
+        ],
+        [
+          432,
+          432
+        ],
+        [
+          492,
+          492
+        ],
+        [
+          552,
+          552
+        ],
+        [
+          612,
+          612
+        ],
+        [
+          672,
+          672
+        ],
+        [
+          732,
+          732
+        ],
+        [
+          792,
+          792
+        ],
+        [
+          852,
+          852
+        ],
+        [
+          912,
+          912
+        ],
+        [
+          972,
+          972
+        ],
+        [
+          1032,
+          1032
+        ],
+        [
+          1092,
+          1092
+        ],
+        [
+          1152,
+          1152
+        ],
+        [
+          1212,
+          1212
+        ],
+        [
+          1272,
+          1272
+        ],
+        [
+          1332,
+          1332
+        ],
+        [
+          1392,
+          1392
+        ],
+        [
+          1452,
+          1452
+        ],
+        [
+          1512,
+          1512
+        ],
+        [
+          1572,
+          1572
+        ],
+        [
+          1632,
+          1632
+        ],
+        [
+          1692,
+          1692
+        ],
+        [
+          1752,
+          1752
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.2,
+        2.2,
+        3.2,
+        4.2,
+        5.2,
+        6.2,
+        7.2,
+        8.2,
+        9.2,
+        10.2,
+        11.2,
+        12.2,
+        13.2,
+        14.2,
+        15.2,
+        16.2,
+        17.2,
+        18.2,
+        19.2,
+        20.2,
+        21.2,
+        22.2,
+        23.2,
+        24.2,
+        25.2,
+        26.2,
+        27.2,
+        28.2
+      ],
+      "warningPeriods": [
+        [
+          60,
+          1799
+        ]
+      ],
+      "activeDrawingTicks": [
+        132,
+        192,
+        252,
+        312,
+        372,
+        432,
+        492,
+        552,
+        612,
+        672,
+        732,
+        792,
+        852,
+        912,
+        972,
+        1032,
+        1092,
+        1152,
+        1212,
+        1272,
+        1332,
+        1392,
+        1452,
+        1512,
+        1572,
+        1632,
+        1692,
+        1752
+      ],
+      "overlay": "WM15-R-right-f132.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 780,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM15",
+        "false-moon:WM16"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": "WM16"
+    },
+    "WM15-R-kill": {
+      "frames": 1801,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          132,
+          132
+        ],
+        [
+          252,
+          252
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          432,
+          432
+        ],
+        [
+          492,
+          492
+        ],
+        [
+          612,
+          612
+        ],
+        [
+          672,
+          672
+        ],
+        [
+          792,
+          792
+        ],
+        [
+          852,
+          852
+        ],
+        [
+          972,
+          972
+        ],
+        [
+          1032,
+          1032
+        ],
+        [
+          1152,
+          1152
+        ],
+        [
+          1212,
+          1212
+        ],
+        [
+          1332,
+          1332
+        ],
+        [
+          1392,
+          1392
+        ],
+        [
+          1512,
+          1512
+        ],
+        [
+          1572,
+          1572
+        ],
+        [
+          1692,
+          1692
+        ],
+        [
+          1752,
+          1752
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2,
+        1.2,
+        2.2
+      ],
+      "warningPeriods": [
+        [
+          60,
+          149
+        ],
+        [
+          180,
+          311
+        ],
+        [
+          360,
+          491
+        ],
+        [
+          540,
+          671
+        ],
+        [
+          720,
+          851
+        ],
+        [
+          900,
+          1031
+        ],
+        [
+          1080,
+          1211
+        ],
+        [
+          1260,
+          1391
+        ],
+        [
+          1440,
+          1571
+        ],
+        [
+          1620,
+          1751
+        ]
+      ],
+      "activeDrawingTicks": [
+        132,
+        252,
+        312,
+        432,
+        492,
+        612,
+        672,
+        792,
+        852,
+        972,
+        1032,
+        1152,
+        1212,
+        1332,
+        1392,
+        1512,
+        1572,
+        1692,
+        1752
+      ],
+      "overlay": "WM15-R-kill-right-f132.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 780,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM15",
+        "false-moon:WM16"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": "WM16"
+    },
+    "WM15-R-exit": {
+      "frames": 401,
+      "failedTicks": [],
+      "hitPeriods": [
+        [
+          132,
+          132
+        ],
+        [
+          192,
+          192
+        ],
+        [
+          252,
+          252
+        ],
+        [
+          312,
+          312
+        ],
+        [
+          372,
+          372
+        ]
+      ],
+      "warningToHitSeconds": [
+        1.2,
+        2.2,
+        3.2,
+        4.2,
+        5.2
+      ],
+      "warningPeriods": [
+        [
+          60,
+          399
+        ]
+      ],
+      "activeDrawingTicks": [
+        132,
+        192,
+        252,
+        312,
+        372
+      ],
+      "overlay": "WM15-R-exit-right-f132.png",
+      "maxInvisiblePx": 5.0,
+      "maxVisualOnlyPx": 0,
+      "maxInvisibleAreaPx": 780,
+      "maxVisualOnlyAreaPx": 0,
+      "timingErrorFrames": 0,
+      "pass": true,
+      "events": [
+        "false-moon:WM15",
+        "false-moon:WM15:exit",
+        "false-moon:WM16"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": "WM16"
+    },
+    "WM16-R": {
+      "presentation_only": true,
+      "frames": 541,
+      "firstTick": 0,
+      "lastTick": 540,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM16",
+        "false-moon:WM18:scene"
+      ],
+      "sceneSwitches": 1,
+      "finalCast": null
+    },
+    "WM16-R-settle": {
+      "presentation_only": true,
+      "frames": 541,
+      "firstTick": 0,
+      "lastTick": 540,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM16",
+        "false-moon:WM18:scene",
+        "false-moon:WM16:loss"
+      ],
+      "sceneSwitches": 1,
+      "finalCast": null
+    },
+    "WM17-R": {
+      "presentation_only": true,
+      "frames": 361,
+      "firstTick": 0,
+      "lastTick": 360,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM17",
+        "false-moon:WM17:heal"
+      ],
+      "sceneSwitches": 0,
+      "finalCast": null
+    },
+    "WM18-R": {
+      "presentation_only": true,
+      "frames": 722,
+      "firstTick": 0,
+      "lastTick": 721,
+      "failedTicks": [],
+      "hitPeriods": [],
+      "activeDrawingPeriods": [],
+      "warningPeriods": [],
+      "overlay": null,
+      "maxInvisiblePx": 0,
+      "maxVisualOnlyPx": 0,
+      "timingErrorFrames": 0,
+      "events": [
+        "false-moon:WM14",
+        "false-moon:WM18:scene",
+        "false-moon:WM15",
+        "false-moon:WM15:exit",
+        "false-moon:WM16",
+        "false-moon:WM18:scene"
+      ],
+      "sceneSwitches": 2,
+      "finalCast": null
+    }
+  }
+}
