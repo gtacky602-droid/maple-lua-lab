@@ -40,6 +40,8 @@ R473のゲームデータとWeb版のフレームAPIを使い、23体のボス�
 
 ## 死因・与ダメージ・被ダメージ
 
+[同じ78条件の命中履歴と戦闘時間](HIT_EVENTS.md)では、旅人・同行者の各命中と被弾を時刻順に照合できる。
+
 敗北時の記録を件数の多い順に示す。encounter-failed/last-hurt/WD05（19件）、encounter-failed/last-hurt/WZ09（11件）、encounter-failed/last-hurt/TS03（10件）、encounter-failed/last-hurt/WA01（7件）、fatal-hit/WA04（5件）。 `fatal-hit` は旅人のHPが0になった直前の命中イベント、`last-hurt` は戦闘失敗前に最後に観測した被弾を示す。後者は死因を特定できない。
 
 [各戦の結末・経過ティック・両陣営のHP](trials.json)と、[全414条件の勝率・95% Wilson区間・勝敗別の時間中央値・開幕の攻撃力と最大HP](cells.json)を収録した。1秒は60ティック。[技別のダメージ・命中数・DPS](damage.json)は旅人（1）／アンバー（2）、技、対象に分けた。DPSの分母は同じ条件でダメージを観測した全戦の合計戦闘時間。被ダメージは命中イベントの技IDごとに集計した。
