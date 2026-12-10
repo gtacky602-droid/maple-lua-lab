@@ -191,7 +191,13 @@ health=s.actors[s.active].hp
 step(s,228)
 assert s.actors[s.active].hp==health and len(marks(s,'RN08:verdict-safe',final.serial))==1
 windows(s,final)
-step(s,24)
+step(s,6)
+v_hold=core.frame(s,'sprite','legacy').endgameRun
+assert final.t==846 and v_hold.gate and v_hold.gate.x==final.gateX
+step(s,1)
+v_fade=core.frame(s,'sprite','legacy').endgameRun
+assert final.t==847 and not v_fade.gate
+step(s,17)
 assert r.finaleOpen and final.recover==864 and final.stop==1134
 place(s.actors[1],160)
 place(s.actors[2],160)
@@ -282,6 +288,33 @@ assert miss.t==707 and miss.found==0
 step(s)
 lethal=marks(s,'authority_lethal',miss.serial)
 assert len(lethal)==1 and lethal[0].tick==708 and r.lamps==4
+
+# RN08 must always spawn 3 trial shadows even at Life=1 or Life=2 so 2/3 collection can open the gate.
+for start_life,expected_values in ((1,[0,0,0]),(2,[1,0,0])):
+    s2,r2,b2=begin('extreme')
+    gentle(s2)
+    r2.stage,r2.phase,r2.rest,r2.index=4,'ready',0,1
+    b2.hp=max(2,math.ceil(b2.maxhp*.10))
+    b2.invulnerable,b2.noAutoTarget=False,False
+    r2.finaleSeen=False
+    rn8=at(s2,r2,'RN08',239)
+    r2.life=start_life
+    step(s2)
+    assert len(rn8.shadows)==3 and [p.value for p in rn8.shadows.values()]==expected_values
+    assert r2.life==1
+    step(s2,12)
+    floor_pick(s2,rn8,1)
+    floor_pick(s2,rn8,2)
+    step(s2,612-rn8.t)
+    assert rn8.found==2 and rn8.gateX
+    place(s2.actors[s2.active],rn8.gateX)
+    hp_before=s2.actors[s2.active].hp
+    step(s2,228)
+    assert s2.actors[s2.active].hp==hp_before and len(marks(s2,'RN08:verdict-safe',rn8.serial))==1
+    step(s2,6)
+    assert core.frame(s2,'sprite','legacy').endgameRun.gate is not None
+    step(s2,1)
+    assert core.frame(s2,'sprite','legacy').endgameRun.gate is None
 
 fixture=ready(164)
 fixture.mora=1250000

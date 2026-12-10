@@ -226,7 +226,7 @@ return function(C,G,M)
    v.beat=c.t<240 and 1 or c.t<612 and 2 or c.t<840 and 3 or 4
    for i=1,4 do rect(435+i*17,49,11,6,i==v.beat and white or ink,.9) end
    local exempt=p.downGeneration~=r.generation and (c.t<840 or p.finalVerdict=='prior-down')
-   if not exempt and p.gateX and c.t<=840 then
+   if not exempt and p.gateX and c.t<=846 then
     local w=.7*r.spec.arena.unit
     v.gate={x=p.gateX,width=w,inside=M.gate(s,r,c)}
     gate(rect,p.gateX,w,floor,true)

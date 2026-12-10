@@ -124,16 +124,17 @@ return function(C,G,A)
   local owner=s.coopMember and s.coopMember.id or 1
   for i,p in ipairs(r.spec.arena.shadowSlots) do
    local value=lo+((i<=hi) and 1 or 0)
-   if value>0 then
+   if value>0 or c.key=='RN08' then
     progress.shadows[#progress.shadows+1]={x=p[1],y=p[2]-24,sole=p[2],id=i,value=value,owner=owner,cast=c.serial}
    end
   end
   log(s,r,c,'shadows',n)
  end
  local function split(s,r,c,p)
-  local n=math.min(r.spec.life.splitMax,math.max(0,r.life-1))
-  if n==0 or r.protected>0 then
-   if c.key=='RN03' then p.done=true end
+  local n=(r.protected>0) and 0 or math.min(r.spec.life.splitMax,math.max(0,r.life-1))
+  if n==0 then
+   if c.key=='RN03' then p.done=true
+   elseif c.key=='RN08' then spawnShadows(s,r,c,p,0,0,0) end
    return
   end
   A.lose(s,r,n,c,false)
@@ -160,7 +161,7 @@ return function(C,G,A)
    if not p.taken and touches(a,p.x,p.y) then
     p.taken=true
     progress.found=progress.found+1
-    A.gain(s,r,p.value,c)
+    if p.value>0 then A.gain(s,r,p.value,c) end
     log(s,r,c,'collected',progress.found)
    end
   end
