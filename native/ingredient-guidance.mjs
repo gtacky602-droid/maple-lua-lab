@@ -16,7 +16,8 @@ export function installIngredientGuidance(source) {
  for _,item in ipairs(q.cooking.ingredients) do
   if not state.cooking.gathered[item.id] then
    if item.node==node then
-    local approach=item.approachHint and item.approachHint..'。' or ''
+    local hint=item.approachHint or (item.id=='herb' and '西の低い足場から二段目へ上がる')
+    local approach=hint and hint..'。' or ''
     return'objective',approach..item.name..'のそばでZを押して採集する。'
    end
    nextItem=nextItem or item
