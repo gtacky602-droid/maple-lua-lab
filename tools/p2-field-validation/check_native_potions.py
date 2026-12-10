@@ -28,7 +28,7 @@ def main():
         if path != driver:
             return text
         embedded = "archive=ArchiveClient(ctx.owner,ArchiveCodec,ArchiveText"
-        hooks = "ctx.qaRestore=restoreCheckpoint;ctx.qaDrink=drink;ctx.qaSwap=function()held.swap=false;swapParty()end;ctx.qaStock=function()return potionCounts.small,potionCounts.large end;"
+        hooks = "ctx.qaCapture=function() archive.update=function()end;archive.isReady=function()return true end;archive.save=function(v)ctx.qaSaved=v end;saveAt=0 end;ctx.qaRestore=restoreCheckpoint;ctx.qaDrink=drink;ctx.qaSwap=function()held.swap=false;swapParty()end;ctx.qaStock=function()return potionCounts.small,potionCounts.large end;"
         marker = "        code=code.replace(b'ctx.start=start;'"
         assert text.count(marker) == 1
         text = text.replace(
@@ -99,6 +99,15 @@ def main():
     record("paused: no consumption")
     assert ctx.qaStock() == stock and second.hp == 1
     s.paused = False
+    ctx.qaCapture()
+    ctx.update(1 / 60)
+    saved = ctx.qaSaved
+    assert (saved.nativeOptions.small, saved.nativeOptions.large) == (11, 5)
+    assert ctx.qaRestore(saved)
+    s = ctx.state()[0]
+    first, second = s.actors[1], s.actors[2]
+    record("post-use archive payload restored: counts 11/5")
+    assert ctx.qaStock() == (11, 5)
     checkpoint["nativeOptions"]["small"] = 0
     assert ctx.qaRestore(lua.table_from(checkpoint, recursive=True))
     s = ctx.state()[0]

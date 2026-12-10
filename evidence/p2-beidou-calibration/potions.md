@@ -4,7 +4,7 @@
 
 | 条件 | R500 読み戻しで確認した結果 |
 |---|---|
-| 保存データ復元 | `nativeOptions.small=12, large=6` を読み戻した。在庫を0にした複製でも0が維持され、小薬を使ってもHPを回復しなかった。 |
+| 保存データ復元 | `nativeOptions.small=12, large=6` を読み戻した。使用後の自動保存処理がアーカイブへ渡した小11・大5の内容を、同じ復元関数に戻して在庫一致も確認した。在庫を0にした複製でも0が維持され、小薬を使ってもHPを回復しなかった。 |
 | 旅人操作中 | 両者のHPを1にした試験で、小薬使用後は旅人36、同行1。在庫は小11・大6。 |
 | 加入済みの同行者へ交代した直後 | 同じ状態で通常の交代関数を呼び、大薬使用後は旅人36、同行71。在庫は小11・大5。 |
 | 満タン・戦闘不能・一時停止 | いずれもHPと在庫は変わらず、倒れている同行者は蘇生しなかった。 |
@@ -13,4 +13,5 @@
 
 **Solとの照合。** `3f2245b1/simulate.py` の感度試験は共有3本、最大HP40%、被弾後HP35%以下、操作0.4秒を仮定する。生存した操作中の役を回復する。北斗のP2比較に使った条件は薬なし。元Solの薬モデルをこの比較の成績に足していない。P2のWebラボで確認できたモンドの休憩所・稲妻の茶屋の回復は現地で操作中の役に作用する。ネイティブHUDの小薬・大薬とは別に扱う。
 
-[7条件の機械検査とGIL・保存データのハッシュ](packed-potions.json)。再現は `python tools/p2-field-validation/check_native_potions.py <genshin/outputs> evidence/p2-beidou-calibration/packed-potions.json`。元関数参照はR500読戻し `MapleView.lua:2210`（使用）、`:3029`（交代）、`:3159`（復元）、`:3202`（保存）、`MapleLogic000.lua:105`（回復）、`MapleLogic011.lua:1028`（回復債務）。
+[8条件の機械検査とGIL・保存データのハッシュ](packed-potions.json)。再現は `python tools/p2-field-validation/check_native_potions.py <genshin/outputs> evidence/p2-beidou-calibration/packed-potions.json`。元関数参照はR500読戻し `MapleView.lua:2210`（使用）、`:3029`（交代）、`:3159`（復元）、`:3202`（保存）、`MapleLogic000.lua:105`（回復）、`MapleLogic011.lua:1028`（回復債務）。
+
