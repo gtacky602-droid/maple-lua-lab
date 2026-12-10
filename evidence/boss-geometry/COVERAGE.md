@@ -9,7 +9,7 @@
 | weekly/dvalin | 8 | WD03 | WD01、WD02、WD04、WD05、WD06、WD07、WD08 |
 | weekly/andrius | 11 | WA10 | WA01、WA02、WA03、WA04、WA05、WA06、WA07、WA08、WA09、WA11 |
 | weekly/surveyor | 9 | TS01、TS02、TS03、TS04、TS05、TS06、TS07、TS08、TS09 | — |
-| weekly/loom | 4 | LW01、LW02、LW03、LW04 | — |
+| weekly/loom | 4 | [LW01〜LW04、杼の破壊、固定照準、上下段の被弾](loom-branches/README.md) | — |
 | weekly/childe | 12 | [WC01〜WC12、左右・条件分岐](childe.md) | — |
 | weekly/azhdaha | 19 | WZ01、WZ02、WZ03、WZ04、WZ04.infused、WZ05、WZ05.cryo、WZ05.electro、WZ06、WZ07、WZ08、WZ09、WZ10、WZ10.hydro、WZ11、WZ11.cryo、WZ12、WZ12.cryo、WZ14 | — |
 | weekly/signora | 17 | WS01、WS02、WS02.seeking、WS03、WS04、WS05、WS06、WS07、WS10、WS10.long、WS11、WS12、WS13、WS13.giant、WS14 | WS05.pyro、WS09 |
