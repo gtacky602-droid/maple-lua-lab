@@ -1,0 +1,518 @@
+{
+  "seed": 222497079,
+  "policy": "platform-physical",
+  "first": {
+    "hp": 145700,
+    "stats": [
+      [
+        126,
+        369
+      ],
+      [
+        75,
+        342
+      ]
+    ],
+    "node": "andrius-wolf-ring",
+    "level": 24
+  },
+  "end": "loss",
+  "ticks": 15936,
+  "remaining": 34509,
+  "milestones": {
+    "25": 14544,
+    "50": 7422,
+    "75": 3966
+  },
+  "log": [
+    {
+      "ticks": 0,
+      "hp": 145700,
+      "move": null,
+      "actor": 1,
+      "x": 160,
+      "y": 480,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 600,
+      "hp": 144176,
+      "move": "WA03",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 1200,
+      "hp": 138320,
+      "move": "WA02",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 1800,
+      "hp": 131774,
+      "move": "WA05",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 2400,
+      "hp": 125214,
+      "move": "WA03",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 3000,
+      "hp": 118778,
+      "move": "WA02",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 3600,
+      "hp": 112936,
+      "move": "WA05",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 4200,
+      "hp": 106678,
+      "move": "WA03",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 4800,
+      "hp": 100016,
+      "move": "WA02",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 5400,
+      "hp": 94432,
+      "move": "WA05",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 6000,
+      "hp": 87718,
+      "move": "WA03",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 6600,
+      "hp": 81596,
+      "move": "WA02",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 7200,
+      "hp": 75379,
+      "move": "WA05",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 7800,
+      "hp": 72307,
+      "move": "WA06",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 8400,
+      "hp": 72307,
+      "move": "WA08",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        369,
+        342
+      ]
+    },
+    {
+      "ticks": 9000,
+      "hp": 72307,
+      "move": "WA09",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        186,
+        281
+      ]
+    },
+    {
+      "ticks": 9600,
+      "hp": 72307,
+      "move": "WA01",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        186,
+        281
+      ]
+    },
+    {
+      "ticks": 10200,
+      "hp": 69685,
+      "move": "WA04",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        186,
+        220
+      ]
+    },
+    {
+      "ticks": 10800,
+      "hp": 63207,
+      "move": "WA08",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        186,
+        220
+      ]
+    },
+    {
+      "ticks": 11400,
+      "hp": 57085,
+      "move": "WA09",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        3,
+        220
+      ]
+    },
+    {
+      "ticks": 12000,
+      "hp": 51727,
+      "move": "WA01",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        3,
+        220
+      ]
+    },
+    {
+      "ticks": 12600,
+      "hp": 45549,
+      "move": "WA04",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        3,
+        220
+      ]
+    },
+    {
+      "ticks": 13200,
+      "hp": 39113,
+      "move": "WA08",
+      "actor": 1,
+      "x": 160,
+      "y": 356.8,
+      "party": [
+        3,
+        220
+      ]
+    },
+    {
+      "ticks": 13800,
+      "hp": 37429,
+      "move": "WA10",
+      "actor": 2,
+      "x": 179.5,
+      "y": 356.8,
+      "party": [
+        0,
+        98
+      ]
+    },
+    {
+      "ticks": 14400,
+      "hp": 36553,
+      "move": "WA02",
+      "actor": 2,
+      "x": 179.5,
+      "y": 356.8,
+      "party": [
+        0,
+        98
+      ]
+    },
+    {
+      "ticks": 15000,
+      "hp": 35750,
+      "move": "WA05",
+      "actor": 2,
+      "x": 179.5,
+      "y": 356.8,
+      "party": [
+        0,
+        98
+      ]
+    },
+    {
+      "ticks": 15600,
+      "hp": 34947,
+      "move": "WA08",
+      "actor": 2,
+      "x": 179.5,
+      "y": 356.8,
+      "party": [
+        0,
+        37
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "ticks": 0,
+      "stage": "P1"
+    },
+    {
+      "ticks": 7488,
+      "stage": "INTERLUDE"
+    },
+    {
+      "ticks": 8106,
+      "stage": "P2"
+    }
+  ],
+  "damage": {
+    "2/beidou:skill4": 4550,
+    "2/beidou:skill2": 7872,
+    "1/normal": 70080,
+    "2/beidou:normal": 28689
+  },
+  "taken": [
+    {
+      "t": 142.5333333333389,
+      "actor": 1,
+      "source": "WA08",
+      "damage": 61
+    },
+    {
+      "t": 142.58333333333894,
+      "actor": 2,
+      "source": "WA08",
+      "damage": 61
+    },
+    {
+      "t": 148.70000000001048,
+      "actor": 1,
+      "source": "WA09",
+      "damage": 61
+    },
+    {
+      "t": 149.30000000001095,
+      "actor": 1,
+      "source": "WA09",
+      "damage": 61
+    },
+    {
+      "t": 163.11666666668862,
+      "actor": 2,
+      "source": "WA02",
+      "damage": 61
+    },
+    {
+      "t": 181.70000000003674,
+      "actor": 1,
+      "source": "WA08",
+      "damage": 61
+    },
+    {
+      "t": 188.2000000000419,
+      "actor": 1,
+      "source": "WA09",
+      "damage": 61
+    },
+    {
+      "t": 188.8000000000424,
+      "actor": 1,
+      "source": "WA09",
+      "damage": 61
+    },
+    {
+      "t": 220.40000000006754,
+      "actor": 1,
+      "source": "WA08",
+      "damage": 61
+    },
+    {
+      "t": 226.9000000000727,
+      "actor": 2,
+      "source": "WA09",
+      "damage": 61
+    },
+    {
+      "t": 227.5000000000732,
+      "actor": 2,
+      "source": "WA09",
+      "damage": 61
+    },
+    {
+      "t": 259.100000000093,
+      "actor": 2,
+      "source": "WA08",
+      "damage": 61
+    },
+    {
+      "t": 265.6000000000871,
+      "actor": 2,
+      "source": "WA09",
+      "damage": 61
+    }
+  ],
+  "commands": {
+    "jump": 3,
+    "light": 174
+  },
+  "heights": {
+    "otherSamples": 17,
+    "platformSamples": 2639
+  },
+  "dps": 418.640813253012,
+  "setup": {
+    "level": 24,
+    "mode": "story",
+    "node": "andrius-wolf-ring",
+    "companion": "beidou",
+    "weapon": "SW02",
+    "allyWeapon": "START-BEIDOU",
+    "actors": [
+      [
+        126,
+        369
+      ],
+      [
+        75,
+        342
+      ]
+    ],
+    "bossHp": 145700,
+    "weeklyDifficulty": null,
+    "artifacts": [
+      {
+        "slot": 1,
+        "enhance": 4,
+        "id": 1,
+        "itemLv": 44,
+        "rarity": 3,
+        "setId": "gladiator",
+        "owner": 1,
+        "subpair": "hp_crit"
+      },
+      {
+        "slot": 2,
+        "enhance": 4,
+        "id": 2,
+        "itemLv": 44,
+        "rarity": 3,
+        "setId": "troupe",
+        "owner": 1,
+        "subpair": "atk_crit"
+      }
+    ]
+  },
+  "baseline": {
+    "hp": 133828,
+    "ticks": 2658
+  },
+  "codeSha256": "5260c8d402e3445ea7f6ea6e4d8e4765fef3e3f6e44295def78f288b521f1a2d",
+  "game": {
+    "artifacts.lua": "adcb80f45d174784b1130ada7bf9b3afa17cc072b546cb79c8cd4018f2b1a128",
+    "p2-web-combat.lua": "f14871994a3e89ef227a5e273f14cb59f8ed5d4a7b23d4f2d1eeb2826daca91c",
+    "p2_web_trial.py": "6b5c2894f8c664f4e1b13f50aeee71ad74114e2ba8e9b45ab2451a423850ab14",
+    "runtime.py": "1c34a5de7e696e32cf1ad3d94a1797cdf9134b5c300a3e49862886c9704a8f7c",
+    "server.py": "b24e1c7da907a11bd73d7b1d1f839d8448a660c0ef3f255c026a89bce109fa0a",
+    "evidence/p2-web-five/proposals.json": "fe619c3e3d880982d12d859eaff0364a58894d11f6526e3d3a0c2a82d9adb5a5",
+    "policy/web_boss_driver.js": "4ab186d0a4d83471731d42c21c0b0186c8f40ffcf7229c166743758a26982d68"
+  }
+}
