@@ -4,7 +4,7 @@ import sys, json
 from stygian_art import stygian_parts
 from field_pose_files import enemy_pose_files, legend_pose_files
 import common_boss_art as boss_parts
-from packed_poses import deferred_grid, load_pose_pack, read_packed_pose, shared_pack
+from packed_poses import deferred_grid, load_bitmap_poses, load_pose_pack, read_packed_pose, shared_pack
 from experience import LEVELS, RUNTIME_EXP, resolve_story_exp, resolve_stygian_exp, resolve_weekly_rewards
 from story_scope import suspended_stage_returns
 ROOT = Path(__file__).resolve().parent
@@ -432,6 +432,7 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
     ruin_guardian=lua.execute((ROOT/'field-ruin-guardian.lua').read_text(encoding='utf8'))
     wind_ring=ruin_guardian(core,core.windRingFieldArt)
     bell_gate=ruin_guardian(core,core.bellGateFieldArt)
+    core.canopySheetArt=load_bitmap_poses(lua, ROOT/'assets/canopy-fungus-sheet-poses-v2.json')
     canopy_fungus=ruin_guardian(core,core.canopyFungusFieldArt)
     river_racer=field_display(core,core.riverRacerFieldArt)
     river_racer.damageFactor=duel.damageFactor
