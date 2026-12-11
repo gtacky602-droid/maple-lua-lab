@@ -25,9 +25,9 @@ export function encodeProfile(p) {
   return `{${p.width},${p.height},${keys.length},"${nativeBytes(data)}"}`;
 }
 
-// One Lua chunk per pose: its two profile records and its makeArt entry in ctx[table].
+// One Lua chunk per pose: its profile records (h48c32, and h32c16 unless h32 is false) and its makeArt entry in ctx[table].
 // files maps pose name -> asset file name. Ids count down from firstId, two per pose.
-export function poseChunks(lab, table, files, firstId) {
+export function poseChunks(lab, table, files, firstId, {h32=true}={}) {
   assert.match(table,/^[a-z][A-Za-z]+PoseArt$/);
   const chunks=[];
   let id=firstId;
@@ -35,12 +35,14 @@ export function poseChunks(lab, table, files, firstId) {
     assert.match(pose,/^[a-z][a-zA-Z]*$/);
     const sprite=JSON.parse(fs.readFileSync(path.join(lab,'assets',file)));
     assert.equal(sprite.box.length,4);
-    const h48=id--, h32=id--;
+    const h48=id--, h32Id=id--;
+    // Without h32 the h32c16 entry points at the h48c32 record as well (the body's idle quality).
+    const small=h32?h32Id:h48;
     const lines=[
-      `assert(profiles[${h48}]==nil and profiles[${h32}]==nil)`,
+      `assert(profiles[${h48}]==nil and profiles[${small}]==nil)`,
       `profiles[${h48}]=${encodeProfile(sprite.profiles.h48c32)}`,
-      `profiles[${h32}]=${encodeProfile(sprite.profiles.h32c16)}`,
-      `${table}.${pose}=makeArt({source="${file}",anchorX=${sprite.anchorX},box={${sprite.box.join(',')}},legacyHeight=${sprite.profiles.legacy.height}},{legacy=${h48},h48c32=${h48},h32c16=${h32}})`,
+      ...(h32?[`profiles[${h32Id}]=${encodeProfile(sprite.profiles.h32c16)}`]:[]),
+      `${table}.${pose}=makeArt({source=${JSON.stringify(sprite.source)},anchorX=${sprite.anchorX},box={${sprite.box.join(',')}},legacyHeight=${sprite.profiles.legacy.height}},{legacy=${h48},h48c32=${h48},h32c16=${small}})`,
     ];
     chunks.push({table,pose,text:lines.join('\n')});
   }
