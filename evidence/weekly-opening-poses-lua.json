@@ -7,8 +7,10 @@
       "sites-hunt-7111"
     ],
     "png": {
-      "y": 330,
+      "flip": false,
+      "kind": "boss_sprite",
       "source": "dvalin-weekly-body-source-v1.png",
+      "h": 244,
       "anchorX": 0.5,
       "box": [
         25,
@@ -16,11 +18,9 @@
         435,
         395
       ],
+      "y": 330,
       "w": 268.7088607594937,
-      "x": 480,
-      "flip": false,
-      "kind": "boss_sprite",
-      "h": 244
+      "x": 480
     },
     "behindRects": [],
     "heldRects": [],
@@ -46,8 +46,10 @@
       "mond-road"
     ],
     "png": {
-      "y": 480,
+      "flip": false,
+      "kind": "boss_sprite",
       "source": "andrius-weekly-normal-source-v1.png",
+      "h": 180.0,
       "anchorX": 0.5121951219512195,
       "box": [
         25,
@@ -55,11 +57,9 @@
         492,
         323
       ],
+      "y": 480,
       "w": 274.1795665634675,
-      "x": 480,
-      "flip": false,
-      "kind": "boss_sprite",
-      "h": 180.0
+      "x": 480
     },
     "behindRects": [],
     "heldRects": [],
@@ -85,8 +85,10 @@
       "liyue-harbor"
     ],
     "png": {
-      "y": 480,
+      "flip": false,
+      "kind": "boss_sprite",
       "source": "childe-weekly-poses-source-v1.png",
+      "h": 112.0,
       "anchorX": 0.5,
       "box": [
         102,
@@ -94,12 +96,10 @@
         310,
         470
       ],
-      "w": 73.87234042553192,
-      "x": 480,
-      "flip": false,
+      "y": 480,
       "bodyBand": 0.25,
-      "kind": "boss_sprite",
-      "h": 112.0
+      "w": 73.87234042553192,
+      "x": 480
     },
     "behindRects": [],
     "heldRects": [],
@@ -125,8 +125,10 @@
       "liyue-harbor"
     ],
     "png": {
-      "y": 480,
+      "flip": false,
+      "kind": "boss_sprite",
       "source": "azhdaha-weekly-poses-source-v1.png",
+      "h": 422.17599999999993,
       "anchorX": 0.4650602409638554,
       "box": [
         1346,
@@ -134,11 +136,9 @@
         415,
         343
       ],
+      "y": 480,
       "w": 510.7960349854227,
-      "x": 528,
-      "flip": false,
-      "kind": "boss_sprite",
-      "h": 422.17599999999993
+      "x": 528
     },
     "behindRects": [],
     "heldRects": [],
@@ -164,8 +164,10 @@
       "inazuma-town"
     ],
     "png": {
-      "y": 480,
+      "flip": false,
+      "kind": "boss_sprite",
       "source": "signora-weekly-poses-source-v1.png",
+      "h": 120.0,
       "anchorX": 0.49065420560747663,
       "box": [
         121,
@@ -173,12 +175,10 @@
         214,
         419
       ],
-      "w": 61.288782816229116,
-      "x": 480,
-      "flip": false,
+      "y": 480,
       "bodyBand": 0.25,
-      "kind": "boss_sprite",
-      "h": 120.0
+      "w": 61.288782816229116,
+      "x": 480
     },
     "behindRects": [],
     "heldRects": [],
@@ -204,8 +204,10 @@
       "inazuma-town"
     ],
     "png": {
-      "y": 480,
+      "flip": false,
+      "kind": "boss_sprite",
       "source": "raiden-weekly-poses-source-v1.png",
+      "h": 97.875,
       "anchorX": 0.6414634146341464,
       "box": [
         31,
@@ -213,12 +215,10 @@
         410,
         330
       ],
-      "w": 121.60227272727273,
-      "x": 480,
-      "flip": false,
+      "y": 480,
       "bodyBand": 0.25,
-      "kind": "boss_sprite",
-      "h": 97.875
+      "w": 121.60227272727273,
+      "x": 480
     },
     "behindRects": [],
     "heldRects": [],
@@ -244,8 +244,10 @@
       "sumeru-hub"
     ],
     "png": {
-      "y": 480,
+      "flip": false,
+      "kind": "boss_sprite",
       "source": "shouki-idle-source-v1.png",
+      "h": 1160,
       "anchorX": 0.5,
       "box": [
         87,
@@ -253,11 +255,9 @@
         868,
         723
       ],
+      "y": 480,
       "w": 1392.6417704011064,
-      "x": 480,
-      "flip": false,
-      "kind": "boss_sprite",
-      "h": 1160
+      "x": 480
     },
     "behindRects": [],
     "heldRects": [],
@@ -283,8 +283,10 @@
       "sumeru-hub"
     ],
     "png": {
-      "y": 480,
+      "flip": false,
+      "kind": "boss_sprite",
       "source": "apep-dark-idle-source-v1.png",
+      "h": 216,
       "anchorX": 0.275748502994012,
       "box": [
         57,
@@ -292,11 +294,9 @@
         1670,
         671
       ],
+      "y": 480,
       "w": 537.585692995529,
-      "x": 480,
-      "flip": false,
-      "kind": "boss_sprite",
-      "h": 216
+      "x": 480
     },
     "behindRects": [],
     "heldRects": [],
@@ -322,8 +322,10 @@
       "fontaine-hub"
     ],
     "png": {
-      "y": 468,
+      "flip": false,
+      "kind": "boss_sprite",
       "source": "narwhal-idle-source-v1.png",
+      "h": 244,
       "anchorX": 0.5,
       "box": [
         9,
@@ -331,11 +333,9 @@
         1757,
         850
       ],
+      "y": 468,
       "w": 504.3623529411765,
-      "x": 480,
-      "flip": false,
-      "kind": "boss_sprite",
-      "h": 244
+      "x": 480
     },
     "behindRects": [],
     "heldRects": [],
@@ -361,36 +361,36 @@
       "fontaine-hub"
     ],
     "png": {
-      "y": 480,
-      "source": "knave-weekly-single-source-v1.png",
-      "anchorX": 0.6800422386483632,
-      "box": [
-        50,
-        49,
-        947,
-        1205
-      ],
-      "w": 88.01991701244813,
-      "x": 480,
       "flip": true,
-      "bodyBand": 0.25,
       "kind": "boss_sprite",
-      "h": 112
+      "source": "knave-weekly-poses-source-v1.png",
+      "h": 104.0,
+      "anchorX": 0.689419795221843,
+      "box": [
+        56,
+        33,
+        293,
+        384
+      ],
+      "y": 480,
+      "bodyBand": 0.25,
+      "w": 79.35416666666667,
+      "x": 480
     },
     "behindRects": [],
     "heldRects": [],
     "profiles": {
       "legacy": {
-        "sourceRuns": 2610,
-        "drawnRuns": 2610
+        "sourceRuns": 2613,
+        "drawnRuns": 2613
       },
       "h48c32": {
-        "sourceRuns": 1616,
-        "drawnRuns": 1616
+        "sourceRuns": 1602,
+        "drawnRuns": 1602
       },
       "h32c16": {
-        "sourceRuns": 721,
-        "drawnRuns": 721
+        "sourceRuns": 735,
+        "drawnRuns": 735
       }
     }
   },
@@ -401,8 +401,11 @@
       "natlan-hub"
     ],
     "png": {
-      "y": 480,
+      "flip": false,
+      "kind": "boss_sprite",
       "source": "primal-weekly-poses-source-v1.png",
+      "h": 314.0,
+      "opacity": 1,
       "anchorX": 0.5286195286195287,
       "box": [
         39,
@@ -410,12 +413,9 @@
         297,
         319
       ],
+      "y": 480,
       "w": 292.3448275862069,
-      "x": 540,
-      "flip": false,
-      "kind": "boss_sprite",
-      "opacity": 1,
-      "h": 314.0
+      "x": 540
     },
     "behindRects": [
       [
@@ -1142,8 +1142,10 @@
       "nod-town"
     ],
     "png": {
-      "y": 465.0,
+      "flip": false,
+      "kind": "boss_sprite",
       "source": "false-moon-weekly-poses-source-v1.png",
+      "h": 126.0,
       "anchorX": 0.47029702970297027,
       "box": [
         125,
@@ -1151,12 +1153,10 @@
         202,
         330
       ],
-      "w": 77.12727272727273,
-      "x": 480,
-      "flip": false,
+      "y": 465.0,
       "bodyBand": 0.25,
-      "kind": "boss_sprite",
-      "h": 126.0
+      "w": 77.12727272727273,
+      "x": 480
     },
     "behindRects": [],
     "heldRects": [],
@@ -1182,8 +1182,10 @@
       "sumeru-hub"
     ],
     "png": {
-      "y": 480,
+      "flip": false,
+      "kind": "boss_sprite",
       "source": "heretic-weekly-poses-source-v1.png",
+      "h": 144.0,
       "anchorX": 0.427536231884058,
       "box": [
         85,
@@ -1191,12 +1193,10 @@
         276,
         365
       ],
-      "w": 108.88767123287671,
-      "x": 480,
-      "flip": false,
+      "y": 480,
       "bodyBand": 0.25,
-      "kind": "boss_sprite",
-      "h": 144.0
+      "w": 108.88767123287671,
+      "x": 480
     },
     "behindRects": [],
     "heldRects": [],

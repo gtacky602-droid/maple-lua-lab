@@ -137,6 +137,34 @@ BOSSES = {
         soles={'phantom-throw': [851, 100, 342], 'phantom-gather': [851, 545, 784],
                'phantom-collapse': [862, 946, 1257]},
     ),
+    'knave': dict(
+        idle='knave-weekly-single-sprites-v1.json',
+        grid=(4, 2),
+        # Order-34 sheet (redrawn with the blade in front), single-scythe form only (the double form
+        # keeps its idle).  Every cell faces right like the idle and every attack holds the blade on
+        # the facing side.  scythe-lean is drawn without the scythe (the thrown blade is in flight).
+        # The eighth cell (a spinning leap) is left out: the leaping cards WK05 and WK18 belong to the
+        # double form.
+        poses=['scythe-ready', 'scythe-sweep', 'scythe-turn', 'scythe-hook', 'scythe-reap', 'scythe-throw',
+               'scythe-lean'],
+        # The idle is the same standing figure holding the scythe upright.  The sheet holds the
+        # scythe a little lower against the body, so the scale reference is hair top to sole.
+        reference=['scythe-ready'],
+        metric='hair',
+        hairTop=dict(idle=[470, 240, 900, 700], sheet={'scythe-ready': [200, 88, 340, 220]}),
+        # Sole line and shoe span (sheet px, [bottom, left, right)) where the blade rests in the foot
+        # band (sweep, reap) or the soles sit above the row's lowest sole (reap).
+        soles={'scythe-sweep': [417, 457, 729], 'scythe-reap': [856, 44, 255]},
+        airborne=[],
+        accents=[],
+        # The crimson scythe and coat lining must survive the key.
+        key='connected',
+        # The sweep, the reap and the throw reach a few px past the even column lines.
+        fitColumns=True,
+        # weekly-knave.lua keeps the body within x 82..878 and draws it at artHeight 112 for the 112 px
+        # idle grid; the blade held out in front must stay on screen from there.
+        reachFit=dict(minX=82, maxX=878, margin=2, drawPerLegacy=112 / 112),
+    ),
 }
 
 

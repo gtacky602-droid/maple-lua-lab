@@ -442,6 +442,49 @@ return function(C)
     rise*above+(-13*wind+19*swing-7*settle+18*stagger)*reaches*leverage
   end,stagger
  end
+ -- Single-scythe key poses from the order-34 sheet (evidence/knave-weekly-pose-audit.json). Each
+ -- sprite's legacy height is its height when the 112 px idle grid is drawn at 112 px (one 0.94 factor
+ -- keeps the blade held out in front on screen from x 82..878) and its pivot is the shoe line, so
+ -- h*legacy/112 keeps one scale and floor. All cells face right like the idle.
+ local function singleStep(id,t,c)
+  if id=='WK01' then
+   -- Sweep [60,66), turn the blade back [102,108).
+   return t<60 and 'scythe-ready' or t<102 and 'scythe-sweep' or 'scythe-turn'
+  elseif id=='WK02' then
+   -- Hook shown from the LOCK, long pull [90,96), step in from 108 and reap [150,156).
+   return t<48 and 'scythe-ready' or t<108 and 'scythe-hook' or 'scythe-reap'
+  elseif id=='WK03' then
+   -- Throwing stance until the blade leaves at t90 (spawn tick); THE_KNAVE.md: once it flies only the
+   -- flaming haft is left in hand, so the scythe-less lean is held until RECOVERY takes it back.
+   local throw=c.move.projectiles[1].spawn_ticks[1]
+   return t<throw and 'scythe-throw' or t<c.move.recovery and 'scythe-lean' or 'scythe-ready'
+  elseif id=='WK04' then
+   -- Low forward lean through the dash (72..96), then the end-point slash [96,108).
+   return t<96 and 'scythe-lean' or 'scythe-reap'
+  elseif id=='WK06' then
+   -- Slide (42..72), intercept line from 72 with the blade raised, single slash [120,126).
+   return t<42 and 'scythe-ready' or t<72 and 'scythe-sweep' or t<120 and 'scythe-turn' or 'scythe-sweep'
+  elseif id=='WK07' then
+   -- The open hand of the declaration from t60 (THE_KNAVE.md WK07).
+   return t<60 and 'scythe-ready' or t<c.move.recovery and 'scythe-throw' or 'scythe-ready'
+  elseif id=='WK10' then
+   -- Scythe stood up behind the back, then the open hand over the glyph until RECOVERY.
+   return t<60 and 'scythe-turn' or 'scythe-throw'
+  elseif id=='WK17' then
+   -- The interrupted feast: the knee drops and the scythe's arc breaks; low until the rise.
+   return t<c.move.recovery and 'scythe-lean' or 'scythe-ready'
+  end
+  return 'scythe-ready'
+ end
+ local holdAfter={WK01=true,WK02=true,WK04=true,WK06=true,WK10=true}
+ local function singlePose(c)
+  if not c then return 'scythe-ready' end
+  local id,t,recovery=c.key,c.t,c.move.recovery
+  -- Hold the last strike pose for 30 ticks of RECOVERY, then stand ready.
+  if holdAfter[id] and t>=recovery then return t-recovery<30 and singleStep(id,recovery-1,c) or 'scythe-ready' end
+  return singleStep(id,t,c)
+ end
+ controller.singlePose=singlePose
  function controller.observe(f,s,w,spec,mode,profile)
   local v,e,c=f.weeklyBoss,w.primary,w.cast
   v.label=labels[w.phase];v.phaseHp={{name='片鎌',hp=math.max(0,e.hp-spec.secondHp),max=spec.hp-spec.secondHp},
@@ -479,9 +522,20 @@ return function(C)
   v.knave=b
   local back={draws={},rectIndex=f.rectIndex,rectBatches=f.rectBatches}
   local double=w.form==2 or c and c.key=='WK11' and c.t>=96
-  local art=C.knaveWeeklyArt[double and 'double' or 'single']
-  local pose,stagger=scythePose(c,double,art.anchorX or .5)
-  local height=(double and 136 or spec.artHeight)-13*stagger
+  local art,pose,height
+  if double then
+   art=C.knaveWeeklyArt.double
+   local stagger
+   pose,stagger=scythePose(c,true,art.anchorX or .5)
+   height=136-13*stagger
+   b.pose='double'
+  else
+   -- The sheet pose carries the scythe and the stance; no warp or kneel shrink is added on top.
+   b.pose=singlePose(c)
+   art=C.knaveWeeklyArt[b.pose]
+   -- bodyHeight is the 112 px idle grid drawn at 112 px; artHeight is the opening ready pose.
+   height=(spec.bodyHeight or spec.artHeight)*art.profiles.legacy.height/112
+  end
   if c and c.key=='WK18' and c.t<420 then
    local radius=math.min(61,8+c.t*.59)
    for dy=-60,60,6 do
@@ -491,7 +545,7 @@ return function(C)
     end
    end
   end
-  C.drawTallerHumanArt(back,art,e.x-s.camera,e.y,height,mode,profile,e.dir<0,nil,w.clock/60,pose,5)
+  C.drawTallerHumanArt(back,art,e.x-s.camera,e.y,height,mode,profile,e.dir<0,nil,w.clock/60,pose,pose and 5 or nil)
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws);f.draws=back.draws
   local hazardLayer={}
   local function fillHazard(x,y,width,height)

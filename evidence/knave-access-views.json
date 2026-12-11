@@ -1,9 +1,9 @@
 {
-  "clearTicks": 3840,
-  "damage": 350704.0,
+  "clearTicks": 4430,
+  "damage": 350697.4,
   "entryLevel": 88,
   "level": 100,
-  "savedDamage": 350704,
+  "savedDamage": 350697,
   "views": {
     "court": {
       "behind": [],
@@ -43,7 +43,7 @@
           1
         ]
       ],
-      "height": 112,
+      "height": 104.0,
       "node": "knave-crimson-court",
       "platforms": [
         {
@@ -62,7 +62,7 @@
           "y": 357
         }
       ],
-      "pose": "single",
+      "pose": "scythe-ready",
       "tick": 0,
       "x": 480,
       "y": 480
@@ -337,7 +337,7 @@
         ],
         [
           227.0,
-          478,
+          482,
           140.0,
           3,
           "#ff6575",
@@ -347,7 +347,7 @@
           227.0,
           365,
           2,
-          115,
+          120,
           "#ff6575",
           0.62
         ],
@@ -355,7 +355,7 @@
           365.0,
           365,
           2,
-          115,
+          120,
           "#ff6575",
           0.62
         ]
@@ -380,7 +380,7 @@
         }
       ],
       "pose": "double",
-      "tick": 3543,
+      "tick": 4133,
       "x": 480.0,
       "y": 280
     }
