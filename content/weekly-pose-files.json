@@ -79,12 +79,15 @@
   "raidenWeeklyArt": {
     "armored": "raiden-boss-idle-sprites.json",
     "normal": "raiden-weekly-normal-sprites-v1.json",
+    "glaive-idle": "raiden-weekly-glaive-idle-sprites-v1.json",
     "glaive-ready": "raiden-weekly-glaive-ready-sprites-v1.json",
     "glaive-sweep": "raiden-weekly-glaive-sweep-sprites-v1.json",
     "glaive-turn": "raiden-weekly-glaive-turn-sprites-v1.json",
     "glaive-spin": "raiden-weekly-glaive-spin-sprites-v1.json",
     "glaive-final": "raiden-weekly-glaive-final-sprites-v1.json",
-    "glaive-lower": "raiden-weekly-glaive-lower-sprites-v1.json"
+    "glaive-lower": "raiden-weekly-glaive-lower-sprites-v1.json",
+    "glaive-break": "raiden-weekly-glaive-break-sprites-v1.json",
+    "glaive-rise": "raiden-weekly-glaive-rise-sprites-v1.json"
   },
   "shoukiWeeklyArt": {
     "full": "shouki-idle-sprites.json",
@@ -107,15 +110,24 @@
     "phantom-collapse": "narwhal-weekly-phantom-collapse-sprites-v1.json"
   },
   "knaveWeeklyArt": {
-    "single": "knave-weekly-single-sprites-v1.json",
-    "double": "knave-weekly-double-sprites-v1.json",
-    "scythe-ready": "knave-weekly-scythe-ready-sprites-v1.json",
-    "scythe-sweep": "knave-weekly-scythe-sweep-sprites-v1.json",
-    "scythe-turn": "knave-weekly-scythe-turn-sprites-v1.json",
-    "scythe-hook": "knave-weekly-scythe-hook-sprites-v1.json",
-    "scythe-reap": "knave-weekly-scythe-reap-sprites-v1.json",
-    "scythe-throw": "knave-weekly-scythe-throw-sprites-v1.json",
-    "scythe-lean": "knave-weekly-scythe-lean-sprites-v1.json"
+    "scythe-ready": "knave-weekly-scythe-ready-sprites-v2.json",
+    "scythe-sweep": "knave-weekly-scythe-sweep-sprites-v2.json",
+    "scythe-turn": "knave-weekly-scythe-turn-sprites-v2.json",
+    "scythe-hook": "knave-weekly-scythe-hook-sprites-v2.json",
+    "scythe-reap": "knave-weekly-scythe-reap-sprites-v2.json",
+    "scythe-throw": "knave-weekly-scythe-throw-sprites-v2.json",
+    "scythe-lean": "knave-weekly-scythe-lean-sprites-v2.json",
+    "scythe-declare": "knave-weekly-scythe-declare-sprites-v2.json",
+    "scythe-kneel": "knave-weekly-scythe-kneel-sprites-v2.json",
+    "feast-ready": "knave-double-weekly-feast-ready-sprites-v2.json",
+    "feast-sweep": "knave-double-weekly-feast-sweep-sprites-v2.json",
+    "feast-return": "knave-double-weekly-feast-return-sprites-v2.json",
+    "feast-spin": "knave-double-weekly-feast-spin-sprites-v2.json",
+    "feast-down": "knave-double-weekly-feast-down-sprites-v2.json",
+    "feast-open": "knave-double-weekly-feast-open-sprites-v2.json",
+    "feast-kick": "knave-double-weekly-feast-kick-sprites-v2.json",
+    "feast-raise": "knave-double-weekly-feast-raise-sprites-v2.json",
+    "feast-kneel": "knave-double-weekly-feast-kneel-sprites-v2.json"
   },
   "primalWeeklyArt": {
     "idle": "gosoythoth-idle-sprites.json",
@@ -145,6 +157,7 @@
     "float": "false-moon-weekly-float-sprites-v1.json",
     "lean": "false-moon-weekly-lean-sprites-v1.json",
     "drop": "false-moon-weekly-drop-sprites-v1.json",
+    "spread": "false-moon-weekly-spread-sprites-v1.json",
     "staff": "false-moon-weekly-staff-sprites-v1.json"
   },
   "hereticWeeklyArt": {
@@ -155,7 +168,6 @@
     "spread": "heretic-weekly-spread-sprites-v1.json",
     "throw": "heretic-weekly-throw-sprites-v1.json",
     "raise": "heretic-weekly-raise-sprites-v1.json",
-    "hold": "heretic-weekly-hold-sprites-v1.json",
     "collapse": "heretic-weekly-collapse-sprites-v1.json",
     "rise": "heretic-weekly-rise-sprites-v1.json"
   }

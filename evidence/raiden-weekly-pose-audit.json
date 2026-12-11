@@ -1,188 +1,285 @@
 {
- "sheet": "raiden-sheet.png",
- "sheetSha256": "7d4f5c4c7f01a5e8a9bddec2cdd25278ef9250f55d386234990d5f41b0b6c850",
+ "sheet": "雷電将軍 新頭身 待機＋8ポーズ（順43）.png",
+ "sheetSha256": "91a4b61dd5d0b30ec1d1e5572fc7737bd36f99e09fcef8dc8c2775c3bde75db5",
  "source": "raiden-weekly-poses-source-v1.png",
- "sourceSha256": "29d3e15021ced9ca6bf85da30c0e2b87d054985762d46c16c54e25a4fc028488",
+ "sourceSha256": "69c2f7550d56ab95c964708bdefe1b76b35ca3b46c2ee36335f4969aae5372c3",
  "key": {
   "backgroundMagenta": 48,
   "spillLimit": 12,
   "edgeWidth": 2,
-  "background": 1226117,
-  "despilledEdgePixels": 15754,
+  "background": 1285463,
+  "despilledEdgePixels": 36468,
   "edgePixelsAboveSpill": 0,
-  "opaquePixelsAboveBackground": 75661,
-  "droppedSpecks": 0,
+  "opaquePixelsAboveBackground": 58918,
+  "droppedSpecks": 30,
   "mode": "connected",
   "coreDistance": 40
  },
  "idle": {
-  "source": "raiden-weekly-normal-source-v1.png",
-  "box": [
-   216,
-   94,
-   704,
-   1125
-  ],
-  "bodyTop": 94,
-  "bodyBottom": 1219,
-  "bodySourcePx": 1125,
-  "displayPerSourcePx": 0.09955555555555555,
-  "bodyDisplayPx": 112.0,
-  "legacyHeight": 112,
-  "anchorX": 0.5667613636363636
+  "target": {
+   "drawPx": 116,
+   "drawPerLegacy": 1.0
+  },
+  "headTop": {
+   "glaive-idle": 18
+  },
+  "headSheetPx": [
+   362
+  ]
  },
  "floors": {
-  "0": 459,
-  "1": 968
+  "0": 380,
+  "1": 797,
+  "2": 1207
  },
  "referencePoses": [
-  "glaive-lower"
+  "glaive-idle"
  ],
- "referenceMetric": "height",
- "sheetBodyPx": 394.0,
+ "referenceMetric": "target",
+ "sheetBodyPx": 362.0,
  "fit": null,
  "reachFit": {
   "minX": 98,
   "maxX": 862,
   "margin": 2,
-  "drawPerLegacy": 1.125,
-  "farthestSheetPx": 323.0,
-  "matchedScale": 0.28426395939086296,
-  "factor": 0.9293822792274803
+  "drawPerLegacy": 1.0,
+  "farthestSheetPx": 246.0,
+  "matchedScale": 0.32044198895027626,
+  "factor": 1
  },
- "displayPerSheetPx": 0.26418988648090813,
+ "displayPerSheetPx": 0.32044198895027626,
  "poses": {
-  "glaive-ready": {
+  "glaive-idle": {
    "crop": [
-    0,
-    0,
-    512,
-    512
+    99,
+    16,
+    209,
+    366
    ],
    "pivot": [
-    294,
-    459
+    96,
+    364
    ],
-   "height": 87,
+   "height": 116,
    "sheetBox": [
-    31,
-    129,
-    410,
-    330
+    101,
+    18,
+    205,
+    362
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": -0.0021
+   "scaleError": 0.0
+  },
+  "glaive-ready": {
+   "crop": [
+    420,
+    69,
+    268,
+    313
+   ],
+   "pivot": [
+    170,
+    311
+   ],
+   "height": 99,
+   "sheetBox": [
+    422,
+    71,
+    264,
+    309
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00017
   },
   "glaive-sweep": {
    "crop": [
-    512,
-    0,
-    512,
-    512
+    839,
+    55,
+    393,
+    327
    ],
    "pivot": [
-    324,
-    459
-   ],
-   "height": 99,
-   "sheetBox": [
-    513,
-    83,
-    451,
-    376
-   ],
-   "liftSheetPx": 0,
-   "liftDisplayPx": 0.0,
-   "scaleError": -0.00338
-  },
-  "glaive-turn": {
-   "crop": [
-    1024,
-    0,
-    512,
-    512
-   ],
-   "pivot": [
-    297,
-    459
-   ],
-   "height": 99,
-   "sheetBox": [
-    1036,
-    83,
-    439,
-    376
-   ],
-   "liftSheetPx": 0,
-   "liftDisplayPx": 0.0,
-   "scaleError": -0.00338
-  },
-  "glaive-spin": {
-   "crop": [
-    0,
-    512,
-    512,
-    512
-   ],
-   "pivot": [
-    282,
-    456
-   ],
-   "height": 109,
-   "sheetBox": [
-    44,
-    556,
-    423,
-    412
-   ],
-   "liftSheetPx": 0,
-   "liftDisplayPx": 0.0,
-   "scaleError": 0.00141
-  },
-  "glaive-final": {
-   "crop": [
-    512,
-    512,
-    512,
-    512
-   ],
-   "pivot": [
-    286,
-    456
-   ],
-   "height": 98,
-   "sheetBox": [
-    518,
-    596,
-    431,
-    372
-   ],
-   "liftSheetPx": 0,
-   "liftDisplayPx": 0.0,
-   "scaleError": -0.00284
-  },
-  "glaive-lower": {
-   "crop": [
-    1024,
-    512,
-    512,
-    512
-   ],
-   "pivot": [
-    280,
-    456
+    164,
+    325
    ],
    "height": 104,
    "sheetBox": [
-    1049,
-    574,
+    841,
+    57,
     389,
-    394
+    323
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": -0.00087
+   "scaleError": 0.0048
+  },
+  "glaive-turn": {
+   "crop": [
+    83,
+    413,
+    168,
+    386
+   ],
+   "pivot": [
+    116,
+    384
+   ],
+   "height": 122,
+   "sheetBox": [
+    85,
+    415,
+    164,
+    382
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00334
+  },
+  "glaive-spin": {
+   "crop": [
+    421,
+    430,
+    312,
+    369
+   ],
+   "pivot": [
+    149,
+    367
+   ],
+   "height": 117,
+   "sheetBox": [
+    423,
+    432,
+    308,
+    365
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00033
+  },
+  "glaive-final": {
+   "crop": [
+    828,
+    457,
+    408,
+    342
+   ],
+   "pivot": [
+    160,
+    340
+   ],
+   "height": 108,
+   "sheetBox": [
+    830,
+    459,
+    404,
+    338
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00286
+  },
+  "glaive-lower": {
+   "crop": [
+    56,
+    838,
+    260,
+    371
+   ],
+   "pivot": [
+    107,
+    369
+   ],
+   "height": 118,
+   "sheetBox": [
+    58,
+    840,
+    256,
+    367
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00338
+  },
+  "glaive-break": {
+   "crop": [
+    427,
+    845,
+    234,
+    364
+   ],
+   "pivot": [
+    117,
+    362
+   ],
+   "height": 115,
+   "sheetBox": [
+    429,
+    847,
+    230,
+    360
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00311
+  },
+  "glaive-rise": {
+   "crop": [
+    858,
+    837,
+    206,
+    372
+   ],
+   "pivot": [
+    123,
+    370
+   ],
+   "height": 118,
+   "sheetBox": [
+    860,
+    839,
+    202,
+    368
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00066
+  }
+ },
+ "derived": {
+  "normal": {
+   "source": "raiden-weekly-sword-source-v1.png",
+   "sourceSha256": "335030719f06e32ef15640c7e370a3be1b6ca8391928bffefca3af8728867bf4",
+   "base": "glaive-idle",
+   "erase": [
+    [
+     226,
+     0,
+     330,
+     168
+    ]
+   ],
+   "erasedPixels": 2069,
+   "crop": [
+    0,
+    0,
+    209,
+    366
+   ],
+   "pivot": [
+    96,
+    364
+   ],
+   "height": 116,
+   "scaleError": 0.0,
+   "hand": [
+    240,
+    177
+   ],
+   "gripX": 0.1243,
+   "gripY": 0.5608
   }
  }
 }

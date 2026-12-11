@@ -41,7 +41,7 @@ const names={
  'perch-body':'着地・胴体','breath-body':'ブレス・胴体',ready:'待機',swipe:'前脚',tail:'尾',leap:'跳躍',run:'疾走',land:'着地',rise:'立ち上がり',howl:'遠吠え',
  meter:'計器',sight:'照準',pendulum:'振り子',swing:'振り',stand:'直立',reset:'復帰',closed:'閉鎖',open:'展開',shuttle:'杼',broken:'破損',
  human:'人型',foul:'魔王武装',idle:'待機',cryo:'氷形態',pyro:'炎形態',armored:'装甲形態',normal:'通常形態',full:'全身候補',upper:'本編・くびれから上',
- low:'低い待機',point:'指差し',palm:'開掌',float:'浮上',lean:'後傾',drop:'帰還後の低下',staff:'杖',direct:'前方指示',spread:'両腕を開く',raise:'剣を上げる',hold:'模型を抱える',collapse:'崩れる',shoulder:'肩を上げる',hip:'腰を横へ寄せる',coil:'後脚へ溜める',horn:'角を前へ',brow:'額を下げる',recoil:'首の反動','bow-ready':'弓を下げた待機','bow-raise':'弓を起こす','bow-draw':'引き切る','bow-loose':'弦を離す','bow-redraw':'再度引く','bow-lower':'弓を下げる','frost-ready':'氷・待機','frost-lift':'手を上げる','frost-turn':'掌を返す','frost-close':'指を閉じる','frost-pull':'手を体側へ引く','frost-point':'指で射出方向を示す','frost-send':'槍を送り出す','frost-lower':'腕を下げる','glaive-ready':'納刀の構え','glaive-sweep':'横薙ぎ','glaive-turn':'逆手へ返す','glaive-spin':'頭上で軸を回す','glaive-final':'最後の払い','glaive-lower':'刃先を下ろす','phantom-ready':'剣を立てた待機','phantom-vertical':'縦斬','phantom-horizontal':'横斬','phantom-spin':'回転','phantom-throw':'投擲（剣なし）','phantom-gather':'集気','phantom-collapse':'崩落','scythe-ready':'鎌を立てた待機','scythe-sweep':'横薙ぎ','scythe-turn':'切り返し','scythe-hook':'鉤を引く','scythe-reap':'踏み込んで刈る','scythe-throw':'投げる構え','scythe-lean':'低い前傾（鎌なし）',
+ low:'低い待機',point:'指差し',palm:'開掌',float:'浮上',lean:'後傾',drop:'帰還後の低下',staff:'杖',direct:'前方指示',spread:'両腕を開く',raise:'剣を上げる',hold:'模型を抱える',collapse:'崩れる',shoulder:'肩を上げる',hip:'腰を横へ寄せる',coil:'後脚へ溜める',horn:'角を前へ',brow:'額を下げる',recoil:'首の反動','bow-ready':'弓を下げた待機','bow-raise':'弓を起こす','bow-draw':'引き切る','bow-loose':'弦を離す','bow-redraw':'再度引く','bow-lower':'弓を下げる','frost-ready':'氷・待機','frost-lift':'手を上げる','frost-turn':'掌を返す','frost-close':'指を閉じる','frost-pull':'手を体側へ引く','frost-point':'指で射出方向を示す','frost-send':'槍を送り出す','frost-lower':'腕を下げる','glaive-idle':'待機（薙刀）','glaive-ready':'納刀の構え','glaive-sweep':'横薙ぎ','glaive-turn':'逆手へ返す','glaive-spin':'頭上で軸を回す','glaive-final':'最後の払い','glaive-lower':'刃先を下ろす','glaive-break':'体勢崩し','glaive-rise':'起き上がる','phantom-ready':'剣を立てた待機','phantom-vertical':'縦斬','phantom-horizontal':'横斬','phantom-spin':'回転','phantom-throw':'投擲（剣なし）','phantom-gather':'集気','phantom-collapse':'崩落','scythe-ready':'鎌を下げた待機','scythe-sweep':'横薙ぎ','scythe-turn':'切り返し','scythe-hook':'鉤を引く','scythe-reap':'踏み込んで刈る','scythe-throw':'投げる構え','scythe-lean':'低い前傾（鎌なし）','scythe-declare':'胸に手（宣告）','scythe-kneel':'片膝','feast-ready':'炎の翼と大鎌の待機','feast-sweep':'払い','feast-return':'返し','feast-spin':'回転','feast-down':'振り下ろし','feast-open':'投げた直後（手が空く）','feast-kick':'突進の蹴り（鎌なし）','feast-raise':'空中で大鎌を掲げる','feast-kneel':'片膝（第二形態）',
  dark:'暗色形態',prime:'後半形態',seed:'種子',whale:'鯨',shadow:'影',single:'片鎌',double:'凶月',king:'キング',queen:'クイーン'
 };
 function label(key){
@@ -57,7 +57,7 @@ const arenaViews={
  signora:{frost:['氷形態・炎心','frost-ready'],emerging:['焔蝶の羽化・繭から出る瞬間','pyro'],blaze:['炎形態・霜眼','pyro']},
  childe:{water:['黄金屋・第1形態','bow-ready'],delusion:['黄金屋・第2形態（邪眼）','human'],'legacy-form':['黄金屋・第3形態（魔王武装）','foul']},
  narwhal:{arrival:['星海・開幕','whale'],inside:['異界・幻影戦','shadow'],return:['星海・帰還後の衰弱','whale']},
- knave:{court:['開幕・片鎌','single'],frenzy:['形態移行・双鎌','double'],moon:['凶月と双鎌','double']}
+ knave:{court:['開幕・第一形態','scythe-ready'],frenzy:['形態移行・血の色の宴','feast-ready'],moon:['赤月と大鎌','feast-ready']}
 };
 function paintRects(ctx,rects=[]){
  ctx.save();
@@ -171,7 +171,9 @@ try{
   for(const c of canvases)c.hidden=true;
   result.textContent='読み込み中';
   try{
-   const [data,record]=await Promise.all([readPose(selected,path),forge&&read('evidence/primal-forge-access.json')]);
+   // A replayed scene draws the pose the fight drew at that tick (the Knave's card-stage poses).
+   const scenePose=scene&&(await read('evidence/'+controller+'-access-views.json')).views[sceneKey]?.pose;
+   const [data,record]=await Promise.all([readPose(selected,selected.poses[scenePose]?selected.poses[scenePose]:path),forge&&read('evidence/primal-forge-access.json')]);
    const view=record?.views?.[forge];
    let shot,frame,sceneryRenderer;
    if(scene){

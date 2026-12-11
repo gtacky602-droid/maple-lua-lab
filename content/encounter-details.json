@@ -877,9 +877,9 @@
     "boss-29091001": {
       "extra_evidence": ["docs/weekly-boss-v1/KNAVE_WEB.md", "evidence/knave-weekly-lua.json", "evidence/knave-weekly-browser.json"],
       "remaining": ["攻撃中と変身中の連続ドット作画", "装備差・同行編成・全回避経路の検証", "本番の3D配置・実機検証"],
-      "art_candidate": {"item":"knave-weekly-single","audit":"assets/knave-weekly-generation-v1.json","status":"Active single-scythe idle sprite"},
+      "art_candidate": {"item":"knave-weekly-single","audit":"evidence/knave-weekly-pose-audit.json","status":"Active first-form idle (order-48 redraw)"},
       "art_variants": [
-        {"item":"knave-weekly-double","audit":"assets/knave-weekly-generation-v1.json","status":"Active winged dual-scythe idle sprite"},
+        {"item":"knave-weekly-double","audit":"evidence/knave-double-weekly-pose-audit.json","status":"Active second-form idle with the great scythe and flame wings (order-49 redraw)"},
         {"item":"knave","audit":"evidence/knave-reference-audit.json","status":"Earlier dual-scythe outfit reference candidate"}
       ]
     },
@@ -967,15 +967,14 @@
     },
     "stygian-capitano": {
       "art_candidate": {
-        "item": "capitano-coat",
-        "audit": "evidence/capitano-coat-reference-audit.json",
-        "status": "directional coat-on entrance idle candidate"
+        "item": "capitano-idle",
+        "audit": "evidence/capitano-stygian-pose-audit.json",
+        "status": "directional six-heads idle from the order-46 ice-sword sheet (entrance, phase change and defeat use the same sheet)"
       },
       "art_variants": [
-        {"item":"capitano-battle","audit":"assets/capitano-stygian-generation-v1.json","status":"Directional base battle pose"},
-        {"item":"capitano-strike","audit":"assets/capitano-stygian-generation-v1.json","status":"Directional key pose for strike and dash"}
+        {"item":"capitano-cleave","audit":"evidence/capitano-stygian-pose-audit.json","status":"Directional order-46 key pose with the drawn ice sword"},
+        {"item":"capitano-level","audit":"evidence/capitano-stygian-pose-audit.json","status":"Directional order-46 key pose with the drawn ice sword"}
       ],
-      "art_components": [{"item":"capitano-ice-sword","audit":"assets/capitano-stygian-generation-v1.json","status":"Independent grip-pivot sword"}],
       "extra_evidence": ["docs/stygian-motion-v1/CAPITANO_WEB.md","evidence/stygian-capitano-lua.json","evidence/stygian-capitano-browser.json"],
       "remaining": ["連続キー作画・独自効果音","上位難度の実プレイ・バランス","マルチ・順位表・本番3D配置と幻境実機"],
       "review_note": "外套から氷剣へ切り替わる三段階の独自演武。スネージナヤに四難度と個人記録を実装。"
@@ -1007,8 +1006,8 @@
     "stygian-ronova": {
       "art_candidate": {
         "item": "ronova",
-        "audit": "evidence/ronova-idle-reference-audit.json",
-        "status": "directional hover idle with separate rear wing art"
+        "audit": "evidence/ronova-stygian-pose-audit.json",
+        "status": "directional six-heads hover idle from the order-47 sheet, red wings drawn on the back"
       },
       "extra_evidence": ["docs/stygian-motion-v1/RONOVA_WEB.md","evidence/stygian-ronova-lua.json","evidence/stygian-ronova-browser.json"],
       "remaining": ["本人の連続作画と効果音","難度ごとの通しプレイと調整","実マルチ、本番3D配置と幻境実機"],

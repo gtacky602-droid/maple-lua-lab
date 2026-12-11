@@ -1,0 +1,268 @@
+{
+ "sheet": "召使 第二形態 血の色の宴 待機＋8ポーズ（順49）.png",
+ "sheetSha256": "1022b56c0c989aa9413eb82c2cddb45e10c7f993afe7d0f9a5882a19bdb251cf",
+ "source": "knave-double-weekly-poses-source-v2.png",
+ "sourceSha256": "f164dc6ffaeb42f0cdf073a96bedab5f80a72eba6b281de4cc02c7752ac9ae40",
+ "key": {
+  "backgroundMagenta": 48,
+  "spillLimit": 12,
+  "edgeWidth": 2,
+  "background": 1193592,
+  "despilledEdgePixels": 38761,
+  "edgePixelsAboveSpill": 0,
+  "opaquePixelsAboveBackground": 1814,
+  "droppedSpecks": 26,
+  "mode": "connected",
+  "cellGap": 40
+ },
+ "soles": {
+  "feast-kneel": {
+   "sole": 1327,
+   "shoes": [
+    964,
+    1148
+   ],
+   "trimmedPixels": 0
+  }
+ },
+ "idle": {
+  "targetHairDisplayPx": 116.0,
+  "sheetHairTop": {
+   "feast-ready": 45
+  },
+  "matchHairOf": "knave"
+ },
+ "floors": {
+  "0": 401,
+  "1": 880,
+  "2": 1327
+ },
+ "referencePoses": [
+  "feast-ready"
+ ],
+ "referenceMetric": "hair",
+ "sheetBodyPx": 356.0,
+ "fit": null,
+ "reachFit": {
+  "minX": 82,
+  "maxX": 878,
+  "margin": 2,
+  "drawPerLegacy": 1,
+  "measureOnly": true,
+  "farthestSheetPx": 279.5,
+  "matchedScale": 0.3258426966292135,
+  "factor": 1,
+  "overflowDisplayPx": {
+   "feast-ready": 0.0,
+   "feast-sweep": 0.0,
+   "feast-return": 0.0,
+   "feast-spin": 0.0,
+   "feast-down": 0.0,
+   "feast-open": 0.0,
+   "feast-kick": 9.1,
+   "feast-raise": 0.0,
+   "feast-kneel": 0.0
+  }
+ },
+ "displayPerSheetPx": 0.3258426966292135,
+ "poses": {
+  "feast-ready": {
+   "crop": [
+    18,
+    13,
+    306,
+    390
+   ],
+   "pivot": [
+    194,
+    388
+   ],
+   "height": 126,
+   "sheetBox": [
+    20,
+    15,
+    302,
+    386
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00179
+  },
+  "feast-sweep": {
+   "crop": [
+    413,
+    28,
+    431,
+    374
+   ],
+   "pivot": [
+    213,
+    372
+   ],
+   "height": 121,
+   "sheetBox": [
+    415,
+    30,
+    427,
+    370
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00363
+  },
+  "feast-return": {
+   "crop": [
+    865,
+    46,
+    399,
+    356
+   ],
+   "pivot": [
+    188,
+    354
+   ],
+   "height": 115,
+   "sheetBox": [
+    867,
+    48,
+    395,
+    352
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00264
+  },
+  "feast-spin": {
+   "crop": [
+    22,
+    489,
+    365,
+    388
+   ],
+   "pivot": [
+    156,
+    386
+   ],
+   "height": 125,
+   "sheetBox": [
+    24,
+    491,
+    361,
+    384
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00099
+  },
+  "feast-down": {
+   "crop": [
+    442,
+    475,
+    301,
+    407
+   ],
+   "pivot": [
+    172,
+    405
+   ],
+   "height": 131,
+   "sheetBox": [
+    444,
+    477,
+    297,
+    403
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.0024
+  },
+  "feast-open": {
+   "crop": [
+    901,
+    502,
+    279,
+    373
+   ],
+   "pivot": [
+    162,
+    371
+   ],
+   "height": 120,
+   "sheetBox": [
+    903,
+    504,
+    275,
+    369
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00196
+  },
+  "feast-kick": {
+   "crop": [
+    25,
+    977,
+    340,
+    347
+   ],
+   "pivot": [
+    58,
+    345
+   ],
+   "height": 112,
+   "sheetBox": [
+    27,
+    979,
+    336,
+    343
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00211
+  },
+  "feast-raise": {
+   "crop": [
+    440,
+    924,
+    289,
+    468
+   ],
+   "pivot": [
+    174,
+    403
+   ],
+   "height": 131,
+   "sheetBox": [
+    442,
+    926,
+    285,
+    401
+   ],
+   "liftSheetPx": 9,
+   "liftDisplayPx": 2.933,
+   "scaleError": 0.00258
+  },
+  "feast-kneel": {
+   "crop": [
+    874,
+    996,
+    291,
+    333
+   ],
+   "pivot": [
+    182,
+    331
+   ],
+   "height": 107,
+   "sheetBox": [
+    876,
+    998,
+    287,
+    329
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00189
+  }
+ }
+}

@@ -71,7 +71,7 @@ def build():
             assert len(files) == 1, (match,files)
             file = files[0]
             name = (['奥の剣','ファルカ','手前の剣'][j] if match == 'farka' else
-                    ['ロノヴァの翼','ロノヴァ'][j] if match == 'ronova' else spec['name'].split('・')[0])
+                    'ロノヴァ' if match == 'ronova' else spec['name'].split('・')[0])
             key = 'stygian-'+match+'-'+str(j+1)
             species = 'boss-'+gallery[file]['id'] if file in gallery else 'opening-stygian-'+file.split('-sprites')[0]
             part = dict(id=key,name=name,species=species,x=d['x']+camera,y=ground['y'],hover=ground['y']-d['y'],

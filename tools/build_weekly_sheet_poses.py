@@ -30,28 +30,39 @@ BALANCE = 60
 
 BOSSES = {
     'false-moon': dict(
-        idle='false-moon-weekly-idle-sprites-v1.json',
-        grid=(4, 2),
-        poses=['low', 'point', 'palm', 'guard', 'float', 'lean', 'drop'],
-        # The idle draws its body and staff at 148 px; the body alone (hair top to sole) is the
-        # scale reference.  The upright point/palm cells carry the same body in the sheet.
-        reference=['point', 'palm'],
-        airborne=['float', 'lean'],
+        grid=(3, 3),
+        # Order-44 sheet (6-head redraw, 2026-12-12).  The first cell is the new idle and replaces the
+        # old idle; every cell faces right.  The staff stays the separate staff sprite cut from the old
+        # idle (false-moon-weekly-staff-*), drawn smaller and closer by weekly-false-moon.lua.
+        poses=['idle', 'low', 'point', 'palm', 'guard', 'float', 'lean', 'drop', 'spread'],
+        reference=['idle'],
+        # Hair top to sole of the idle is drawn at the Childe/Signora height (112 and 120 px): 116 px.
+        # weekly-false-moon.lua draws every pose at its legacy height.
+        metric='target',
+        target=dict(drawPx=116, drawPerLegacy=1),
+        airborne=['float'],
         accents=[],
-        # The idle carries the floating staff beside the body; lift it out so every pose keeps it
-        # at the same place relative to the feet.
-        staff=True,
+        # The blue coat tails and violet shading must survive the key.
+        key='connected',
+        fitCells=True,
     ),
     'heretic': dict(
-        idle='heretic-weekly-idle-sprites-v1.json',
         grid=(3, 3),
-        poses=['palm', 'direct', 'fist', 'spread', 'throw', 'raise', 'hold', 'collapse', 'rise'],
-        # The current idle is the open-palm pose of the same character.
-        reference=['palm'],
+        # Order-45 sheet (6-head redraw, 2026-12-12).  The first cell is the new idle and replaces the
+        # old idle; every cell faces right.  raise is one arm held high (掲げる) and replaces the old
+        # sword-raise and model-hold cells.
+        poses=['idle', 'palm', 'direct', 'fist', 'spread', 'throw', 'raise', 'collapse', 'rise'],
+        reference=['idle'],
+        # Hair top to sole of the idle is drawn at the Childe/Signora height (112 and 120 px): 116 px.
+        # weekly-heretic.lua draws every pose at its legacy height.
+        metric='target',
+        target=dict(drawPx=116, drawPerLegacy=1),
         airborne=['throw'],
         accents=[],
+        # The crimson and blue hair tips must survive the key.
         key='connected',
         airborneAnchor='bbox',
+        fitCells=True,
     ),
     'azhdaha': dict(
         idle='azhdaha-idle-sprites.json',
@@ -96,22 +107,33 @@ BOSSES = {
         key='connected',
     ),
     'raiden': dict(
-        idle='raiden-weekly-normal-sprites-v1.json',
-        grid=(3, 2),
-        # Order-33 sheet, normal form with the polearm drawn in.  turn and lower face right, the
-        # others left; weekly-raiden.lua mirrors per pose so the face always looks forward.
-        poses=['glaive-ready', 'glaive-sweep', 'glaive-turn', 'glaive-spin', 'glaive-final', 'glaive-lower'],
-        # The upright lowered-blade stance stands like the idle (hair top to sole, blade below).
-        reference=['glaive-lower'],
+        grid=(3, 3),
+        # Order-43 sheet (6-head redraw, 2026-12-12), normal form with the polearm drawn in.  The first
+        # cell is the new idle and replaces the old idle; every cell faces right.
+        poses=['glaive-idle', 'glaive-ready', 'glaive-sweep', 'glaive-turn', 'glaive-spin', 'glaive-final',
+               'glaive-lower', 'glaive-break', 'glaive-rise'],
+        reference=['glaive-idle'],
+        # Head top (hair ornament included) to sole of the idle, the blade above the head left out, is
+        # drawn at the Childe/Signora height (112 and 120 px): 116 px.  weekly-raiden.lua draws the
+        # normal form at bodyHeight 112 for the 112 px grid, so drawn px = legacy px.
+        metric='target',
+        target=dict(drawPx=116, drawPerLegacy=112 / 112),
+        headTop={'glaive-idle': [101, 0, 250, 418]},
         airborne=[],
         accents=[],
         key='connected',
         # The blade's violet shading lies within 90 of #FF00FF; the sheet background itself stays
-        # within 17, so a tighter core keeps the blade whole.
+        # within 25, so a tighter core keeps the blade whole.
         core=40,
-        # weekly-raiden.lua walks the normal form within x 98..862 and draws it at artHeight 126 for
-        # the 112 px idle grid; the horizontal blade of the sweep must stay on screen from there.
-        reachFit=dict(minX=98, maxX=862, margin=2, drawPerLegacy=126 / 112),
+        # The raised blades and the braids cross the even cell lines.
+        fitCells=True,
+        # weekly-raiden.lua walks the normal form within x 98..862; every blade tip must stay on screen.
+        reachFit=dict(minX=98, maxX=862, margin=2, drawPerLegacy=112 / 112),
+        # The sword form (WR03/04/06) draws the new idle without the polearm and the code sword in the
+        # right hand.  The blade and the shaft above the fist are cleared; the stub under the fist is
+        # left as the sword's grip end.
+        derived={'normal': dict(base='glaive-idle', erase=[[226, 0, 330, 168]], hand=[240, 177],
+                               source='raiden-weekly-sword-source-v1.png')},
     ),
     'narwhal': dict(
         idle='narwhal-phantom-idle-sprites-v1.json',
@@ -138,32 +160,65 @@ BOSSES = {
                'phantom-collapse': [862, 946, 1257]},
     ),
     'knave': dict(
-        idle='knave-weekly-single-sprites-v1.json',
-        grid=(4, 2),
-        # Order-34 sheet (redrawn with the blade in front), single-scythe form only (the double form
-        # keeps its idle).  Every cell faces right like the idle and every attack holds the blade on
-        # the facing side.  scythe-lean is drawn without the scythe (the thrown blade is in flight).
-        # The eighth cell (a spinning leap) is left out: the leaping cards WK05 and WK18 belong to the
-        # double form.
+        # Order-48 sheet (2026-12-12 redraw, new design and taller proportions): the first cell is the new
+        # idle and replaces the old 112 px idle everywhere.  Every cell faces right; every attack holds the
+        # blade on the facing side.  scythe-lean is drawn without the scythe (the thrown blade is in flight).
+        idle=None,
+        version=2,
+        grid=(3, 3),
         poses=['scythe-ready', 'scythe-sweep', 'scythe-turn', 'scythe-hook', 'scythe-reap', 'scythe-throw',
-               'scythe-lean'],
-        # The idle is the same standing figure holding the scythe upright.  The sheet holds the
-        # scythe a little lower against the body, so the scale reference is hair top to sole.
+               'scythe-lean', 'scythe-declare', 'scythe-kneel'],
         reference=['scythe-ready'],
         metric='hair',
-        hairTop=dict(idle=[470, 240, 900, 700], sheet={'scythe-ready': [200, 88, 340, 220]}),
-        # Sole line and shoe span (sheet px, [bottom, left, right)) where the blade rests in the foot
-        # band (sweep, reap) or the soles sit above the row's lowest sole (reap).
-        soles={'scythe-sweep': [417, 457, 729], 'scythe-reap': [856, 44, 255]},
+        hairTop=dict(sheet={'scythe-ready': [87, 20, 316, 140]}),
+        # No old idle sets the scale: head top to sole of the new idle is drawn at 116 px, the height of the
+        # other redrawn humanoids (Raiden, False Moon, Heretic 116; Capitano, Ronova 120; Childe 112;
+        # Signora 120).  No pose is shrunk on its own (see reachFit below).
+        targetHairDisplayPx=116,
+        # Each grounded pose stands on its own lowest pixel; the lean's front shoe is lifted 11 px and the
+        # kneel rests on its knee (x838) and shoe (to x1069), so both get the span of their supports.
+        ownFloor=True,
+        soles={'scythe-lean': [1248, 58, 224], 'scythe-kneel': [1248, 838, 1069]},
         airborne=[],
         accents=[],
         # The crimson scythe and coat lining must survive the key.
         key='connected',
-        # The sweep, the reap and the throw reach a few px past the even column lines.
+        # The reap reaches past the even column line.
         fitColumns=True,
-        # weekly-knave.lua keeps the body within x 82..878 and draws it at artHeight 112 for the 112 px
-        # idle grid; the blade held out in front must stay on screen from there.
-        reachFit=dict(minX=82, maxX=878, margin=2, drawPerLegacy=112 / 112),
+        # weekly-knave.lua keeps the body within x 82..878 and draws legacy height at bodyHeight 112 / 112,
+        # so legacy height is display px.  measureOnly: the reach past the screen edge from there is recorded
+        # (a blade tip may be cut by the edge) and nothing is shrunk, so every pose keeps the idle's scale.
+        reachFit=dict(minX=82, maxX=878, margin=2, drawPerLegacy=112 / 112, measureOnly=True),
+    ),
+    'knave-double': dict(
+        # Order-49 sheet, second form "血の色の宴" (WK11 from t96 and every P2 card): one great scythe and
+        # the flame wings in every cell, all facing right.  The first cell is the new idle.  feast-open has
+        # both hands empty (the code's blades are in flight); feast-kick carries no scythe; feast-raise is
+        # drawn in the air.
+        idle=None,
+        version=2,
+        grid=(3, 3),
+        poses=['feast-ready', 'feast-sweep', 'feast-return', 'feast-spin', 'feast-down', 'feast-open',
+               'feast-kick', 'feast-raise', 'feast-kneel'],
+        reference=['feast-ready'],
+        metric='hair',
+        hairTop=dict(sheet={'feast-ready': [100, 20, 300, 140]}),
+        # The same person as the first form: hair top to sole at the first form's display height, read from
+        # evidence/knave-weekly-pose-audit.json.
+        matchHairOf='knave',
+        ownFloor=True,
+        # The kneel rests on its knee (from x964), hand and shoe heel (to x1148).
+        soles={'feast-kneel': [1327, 964, 1148]},
+        # The sweep's blade (to x802) passes under the next cell's wing (from x787) and the raised scythe of
+        # feast-raise (from y846) over the row line: move the cells of the keyed sheet 40 px apart so every
+        # crop holds one pose (the soles above are measured after the move).
+        cellGap=40,
+        airborne=['feast-raise'],
+        accents=[],
+        key='connected',
+        fitColumns=True,
+        # The second form draws legacy height directly (weekly-knave.lua).
+        reachFit=dict(minX=82, maxX=878, margin=2, drawPerLegacy=1, measureOnly=True),
     ),
 }
 
@@ -249,10 +304,33 @@ def body_height(idle):
                 anchorX=art.get('anchorX', .5))
 
 
+def spread_cells(keyed, mask, grid, gap):
+    """Move every component gap px right per sheet column and gap px down per sheet row (by its middle),
+    so poses drawn past the even cell lines no longer share a crop rectangle with a neighbouring pose."""
+    rgba = np.asarray(keyed)
+    height, width = mask.shape
+    cols, rows = grid
+    labels, _ = ndimage.label(mask, structure=np.ones((3, 3)))
+    out = np.zeros((height + (rows - 1) * gap, width + (cols - 1) * gap, 4), np.uint8)
+    out_mask = np.zeros(out.shape[:2], bool)
+    for i, (sy, sx) in enumerate(ndimage.find_objects(labels)):
+        col = min(cols - 1, int((sx.start + sx.stop) / 2 // (width / cols)))
+        row = min(rows - 1, int((sy.start + sy.stop) / 2 // (height / rows)))
+        ys, xs = np.nonzero(labels[sy, sx] == i + 1)
+        ys, xs = ys + sy.start, xs + sx.start
+        out[ys + row * gap, xs + col * gap] = rgba[ys, xs]
+        out_mask[ys + row * gap, xs + col * gap] = True
+    return Image.fromarray(out, 'RGBA'), out_mask
+
+
 def measure(boss, sheet):
     cfg = BOSSES[boss]
     keyed, mask, stats = key_sheet(sheet, cfg.get('key', 'global'), cfg.get('speck'), cfg.get('core', CORE))
-    name = f'{boss}-weekly-poses-source-v1.png'
+    if cfg.get('cellGap'):
+        keyed, mask = spread_cells(keyed, mask, cfg['grid'], cfg['cellGap'])
+        stats['cellGap'] = cfg['cellGap']
+    version = cfg.get('version', 1)
+    name = f'{boss}-weekly-poses-source-v{version}.png'
     cols, rows = cfg['grid']
     height, width = mask.shape
     labels, _ = ndimage.label(mask, structure=np.ones((3, 3)))
@@ -262,7 +340,25 @@ def measure(boss, sheet):
         cx, cy = i % cols, i // cols
         x0, x1 = round(cx * width / cols), round((cx + 1) * width / cols)
         y0, y1 = round(cy * height / rows), round((cy + 1) * height / rows)
-        if cfg.get('fitColumns'):
+        if cfg.get('fitCells'):
+            # Redrawn 3x3 sheets: a raised blade or a long braid crosses the even row and column lines.
+            # Give the pose every component whose middle lies in its cell and fit the crop to them.
+            mine = [i + 1 for i, (sy, sx) in enumerate(objects)
+                    if y0 <= (sy.start + sy.stop) / 2 < y1 and x0 <= (sx.start + sx.stop) / 2 < x1]
+            if not mine:
+                raise ValueError(f'empty cell for {pose}')
+            lo = min(objects[i - 1][1].start for i in mine)
+            hi = max(objects[i - 1][1].stop for i in mine)
+            top = min(objects[i - 1][0].start for i in mine)
+            low = max(objects[i - 1][0].stop for i in mine)
+            for pad in (EDGE, 0):
+                x0, x1 = max(0, lo - pad), min(width, hi + pad)
+                y0, y1 = max(0, top - pad), min(height, low + pad)
+                if not set(np.unique(labels[y0:y1, x0:x1])) - {0} - set(mine):
+                    break
+            else:
+                raise ValueError(f'{pose} crop overlaps another pose')
+        elif cfg.get('fitColumns'):
             # Figures drawn slightly past the even column lines: give the pose every component whose
             # middle lies in its cell, and narrow or widen the crop to them (the row band is kept).
             mine = [i + 1 for i, (sy, sx) in enumerate(objects)
@@ -271,6 +367,12 @@ def measure(boss, sheet):
                 raise ValueError(f'empty cell for {pose}')
             lo = min(objects[i - 1][1].start for i in mine)
             hi = max(objects[i - 1][1].stop for i in mine)
+            if cfg.get('cellGap'):
+                # The spread sheet: the row band is narrowed to the pose's components as well (an airborne
+                # pose keeps the band below it, where its floor lies).
+                y0 = max(0, min(objects[i - 1][0].start for i in mine) - EDGE)
+                if pose not in cfg['airborne']:
+                    y1 = min(height, max(objects[i - 1][0].stop for i in mine) + EDGE)
             # Keep an EDGE px margin unless a neighbour's bounding box starts right there.
             for pad in (EDGE, 0):
                 x0, x1 = max(0, lo - pad), min(width, hi + pad)
@@ -314,8 +416,46 @@ def measure(boss, sheet):
         if r not in floors and any(c['row'] == r for c in cells.values()):
             # A row of airborne poses only: carry the first row's floor down by the cell pitch.
             floors[r] = floors[0] + round(r * height / rows)
-    idle = body_height(cfg['idle'])
-    if cfg.get('metric') == 'hair':
+    idle = body_height(cfg['idle']) if cfg.get('idle') else None
+
+    def floor_of(pose):
+        c = cells[pose]
+        if pose in soles:
+            return soles[pose][0]
+        return c['bottom'] if cfg.get('ownFloor') and pose not in cfg['airborne'] else floors[c['row']]
+
+    if cfg.get('matchHairOf'):
+        other = json.loads((ROOT / f"evidence/{cfg['matchHairOf']}-weekly-pose-audit.json").read_text(encoding='utf8'))
+        cfg = dict(cfg, targetHairDisplayPx=other['sheetBodyPx'] * other['displayPerSheetPx'])
+    if cfg.get('targetHairDisplayPx'):
+        # A redrawn idle: no old sprite sets the scale.  Hair top to sole of the reference poses is drawn at
+        # the target height.
+        hair = cfg['hairTop']
+        sheet_rgba = np.asarray(Image.open(ASSETS / name).convert('RGBA')).astype(int)
+        tops = {p: hair_top(sheet_rgba, hair['sheet'][p]) for p in cfg['reference']}
+        reference = [floor_of(p) - tops[p] for p in cfg['reference']]
+        sheet_body = sum(reference) / len(reference)
+        scale = cfg['targetHairDisplayPx'] / sheet_body
+        idle = dict(targetHairDisplayPx=cfg['targetHairDisplayPx'], sheetHairTop=tops,
+                    **({'matchHairOf': cfg['matchHairOf']} if cfg.get('matchHairOf') else {}))
+    elif cfg.get('metric') == 'target':
+        # Redrawn sheets replace the idle: the first cell is the new idle.  Scale it so its height
+        # (head top to sole, weapon left out) is drawn at target drawPx, the Childe/Signora height.
+        target = cfg['target']
+        tops = {}
+        for p in cfg['reference']:
+            box = cfg.get('headTop', {}).get(p)
+            if box:
+                bx0, by0, bx1, by1 = box
+                rows_ = np.flatnonzero(mask[by0:by1, bx0:bx1].any(1))
+                tops[p] = int(by0 + rows_[0])
+            else:
+                tops[p] = cells[p]['top']
+        reference = [floors[cells[p]['row']] - tops[p] for p in cfg['reference']]
+        sheet_body = sum(reference) / len(reference)
+        scale = target['drawPx'] / target['drawPerLegacy'] / sheet_body
+        idle = dict(target=target, headTop=tops, headSheetPx=reference)
+    elif cfg.get('metric') == 'hair':
         # The scythe held above the head is drawn at a slightly different height in the sheet, so
         # scale by hair top to sole: the first row with at least 3 light, neutral hair pixels.
         hair = cfg['hairTop']
@@ -372,11 +512,24 @@ def measure(boss, sheet):
         room = min(reach['minX'], 960 - reach['maxX']) - reach['margin']
         reach = dict(reach, farthestSheetPx=float(far), matchedScale=scale,
                      factor=min(1, room / (far * scale * reach['drawPerLegacy'])))
+        if reach.get('measureOnly'):
+            # Keep the matched scale; record how far each pose reaches past the screen edge when drawn at
+            # the walking range's ends facing outward (px of the 960 px view, 0 when it stays on screen).
+            reach['overflowDisplayPx'] = {
+                pose: round(max(0.0, max(c['right'] - c['cell'][0] - c['foot'], c['cell'][0] + c['foot'] - c['left'])
+                                * scale * reach['drawPerLegacy'] - min(reach['minX'], 960 - reach['maxX'])), 1)
+                for pose, c in cells.items()}
+            reach['factor'] = 1
         scale *= reach['factor']
     poses = {}
     for pose, c in cells.items():
-        floor = soles[pose][0] if pose in soles else floors[c['row']]
+        floor = floor_of(pose)
         x0, y0, w, h = c['cell']
+        if floor > y0 + h:
+            # A fitted crop of an airborne pose ends at its lowest pixel; reach down to the row floor.
+            if set(np.unique(labels[y0 + h:floor, x0:x0 + w])) - {0}:
+                raise ValueError(f'{pose} floor extension overlaps another pose')
+            h = floor - y0
         foot = c['foot']
         box_h = floor - c['top']
         target = box_h * scale
@@ -403,12 +556,52 @@ def measure(boss, sheet):
                  referencePoses=cfg['reference'], referenceMetric=cfg.get('metric', 'height'), sheetBodyPx=sheet_body,
                  fit=fit, **({'reachFit': reach} if reach else {}), displayPerSheetPx=scale,
                  poses=poses)
+    if cfg.get('derived'):
+        audit['derived'] = {name: derived_source(boss, name, spec, keyed, poses, scale)
+                            for name, spec in cfg['derived'].items()}
     if cfg.get('staff'):
         audit['staff'] = staff_source(boss)
     out = ROOT / f'evidence/{boss}-weekly-pose-audit.json'
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(audit, ensure_ascii=False, indent=1) + '\n', encoding='utf8')
     return audit
+
+
+def derived_source(boss, name, spec, keyed, poses, scale):
+    """Copy one pose's crop with the listed sheet rectangles cleared (a held weapon taken away)."""
+    base = poses[spec['base']]
+    x0, y0, w, h = base['crop']
+    rgba = np.asarray(keyed).copy()
+    cell = rgba[y0:y0 + h, x0:x0 + w].copy()
+    erased = 0
+    for ex0, ey0, ex1, ey1 in spec['erase']:
+        part = cell[max(0, ey0 - y0):max(0, ey1 - y0), max(0, ex0 - x0):max(0, ex1 - x0)]
+        erased += int((part[..., 3] > 0).sum())
+        part[...] = 0
+    # Drop specks the erasing cut loose from the weapon.
+    solid = cell[..., 3] >= 128
+    labels, count = ndimage.label(solid, structure=np.ones((3, 3)))
+    sizes = ndimage.sum(solid, labels, range(1, count + 1))
+    biggest = int(np.argmax(sizes)) + 1
+    loose = (labels > 0) & (labels != biggest)
+    erased += int(loose.sum())
+    cell[loose] = 0
+    out = spec.get('source', f'{boss}-weekly-{name}-source-v1.png')
+    Image.fromarray(cell, 'RGBA').save(ASSETS / out, optimize=True)
+    rows = np.flatnonzero((cell[..., 3] >= 128).any(1))
+    pivot = list(base['pivot'])
+    box_h = pivot[1] - int(rows[0])
+    legacy = round(box_h * scale)
+    row = dict(source=out, sourceSha256=sha(ASSETS / out), base=spec['base'], erase=spec['erase'],
+               erasedPixels=erased, crop=[0, 0, w, h], pivot=pivot, height=legacy,
+               scaleError=round(legacy / (box_h * scale) - 1, 5))
+    if spec.get('hand'):
+        # Where the code draws the held weapon, as fractions of the drawn height from the pivot.
+        hx, hy = spec['hand']
+        row['hand'] = spec['hand']
+        row['gripX'] = round((hx - x0 - pivot[0]) / box_h, 4)
+        row['gripY'] = round((y0 + pivot[1] - hy) / box_h, 4)
+    return row
 
 
 def staff_source(boss):
@@ -438,8 +631,15 @@ def compile_poses(boss):
     for pose, row in audit['poses'].items():
         accents = [a for c in cfg['accents'] for a in ('--accent-color', c)]
         subprocess.run([sys.executable, str(ROOT / 'compile_boss_assets.py'), '--source', audit['source'],
-                        '--output', f'{boss}-weekly-{pose}-sprites-v1.json', '--height', str(row['height']),
+                        '--output', f'{boss}-weekly-{pose}-sprites-v{cfg.get("version", 1)}.json', '--height', str(row['height']),
                         '--crop', *map(str, row['crop']), '--pivot', *map(str, row['pivot']), *accents],
+                       cwd=ROOT, check=True)
+    for name, row in audit.get('derived', {}).items():
+        if sha(ASSETS / row['source']) != row['sourceSha256']:
+            raise ValueError('Derived pose differs from audited input: ' + row['source'])
+        subprocess.run([sys.executable, str(ROOT / 'compile_boss_assets.py'), '--source', row['source'],
+                        '--output', f'{boss}-weekly-{name}-sprites-v1.json', '--height', str(row['height']),
+                        '--crop', *map(str, row['crop']), '--pivot', *map(str, row['pivot'])],
                        cwd=ROOT, check=True)
     if 'staff' in audit:
         row = audit['staff']

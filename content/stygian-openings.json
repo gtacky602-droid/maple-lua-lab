@@ -227,19 +227,19 @@
       {
         "id": "stygian-capitano-1",
         "name": "隊長",
-        "species": "opening-stygian-capitano-coat-left",
+        "species": "opening-stygian-capitano-idle-left",
         "x": 686,
         "y": 480,
         "hover": 0,
-        "h": 152,
-        "anchorX": 0.4391634980988593,
+        "h": 120,
+        "anchorX": 0.3228346456692913,
         "flip": false,
-        "file": "capitano-coat-left-sprites-v1.json",
+        "file": "capitano-idle-left-sprites-v1.json",
         "box": [
-          177,
-          63,
-          526,
-          796
+          2470,
+          46,
+          254,
+          381
         ]
       }
     ],
@@ -450,38 +450,20 @@
     "parts": [
       {
         "id": "stygian-ronova-1",
-        "name": "ロノヴァの翼",
-        "species": "opening-stygian-ronova-wings",
-        "x": 575,
-        "y": 480,
-        "hover": 115.60000000000002,
-        "h": 112,
-        "anchorX": 0.5,
-        "flip": false,
-        "file": "ronova-wings-sprites-v1.json",
-        "box": [
-          130,
-          62,
-          1052,
-          1088
-        ]
-      },
-      {
-        "id": "stygian-ronova-2",
         "name": "ロノヴァ",
         "species": "opening-stygian-ronova-idle-left",
         "x": 575,
         "y": 480,
         "hover": 17.600000000000023,
-        "h": 144,
-        "anchorX": 0.3679078014184397,
+        "h": 120,
+        "anchorX": 0.3444976076555024,
         "flip": false,
         "file": "ronova-idle-left-sprites-v1.json",
         "box": [
-          205,
-          145,
-          564,
-          710
+          1960,
+          19,
+          209,
+          395
         ]
       }
     ],

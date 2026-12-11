@@ -18,26 +18,19 @@
       "mapHover": 0
     },
     {
-      "id": "capitano-battle",
-      "name": "隊長・氷剣戦の構え",
-      "file": "capitano-battle-right-sprites-v1.json",
-      "leftFile": "capitano-battle-left-sprites-v1.json",
-      "height": 152,
+      "id": "capitano-cleave",
+      "name": "隊長・袈裟斬り（新頭身・順46）",
+      "file": "capitano-cleave-right-sprites-v1.json",
+      "leftFile": "capitano-cleave-left-sprites-v1.json",
+      "height": 106,
       "mapHover": 0
     },
     {
-      "id": "capitano-strike",
-      "name": "隊長・氷剣戦の踏み込み",
-      "file": "capitano-strike-right-sprites-v1.json",
-      "leftFile": "capitano-strike-left-sprites-v1.json",
-      "height": 145,
-      "mapHover": 0
-    },
-    {
-      "id": "capitano-ice-sword",
-      "name": "隊長・氷剣",
-      "file": "capitano-ice-sword-sprites-v1.json",
-      "height": 14,
+      "id": "capitano-level",
+      "name": "隊長・終式の一閃（新頭身・順46）",
+      "file": "capitano-level-right-sprites-v1.json",
+      "leftFile": "capitano-level-left-sprites-v1.json",
+      "height": 106,
       "mapHover": 0
     },
     {
@@ -100,14 +93,14 @@
       "id": "heretic-weekly",
       "name": "ドットーレ・左道の真諦者（再現戦）",
       "file": "heretic-weekly-idle-sprites-v1.json",
-      "height": 144,
+      "height": 116,
       "mapHover": 0
     },
     {
       "id": "false-moon-weekly",
       "name": "「博士」・偽月の異端者（再現戦）",
       "file": "false-moon-weekly-idle-sprites-v1.json",
-      "height": 148,
+      "height": 116,
       "mapHover": 15
     },
     {
@@ -245,16 +238,16 @@
     },
     {
       "id": "knave-weekly-single",
-      "name": "「召使」（片鎌・再現戦）",
-      "file": "knave-weekly-single-sprites-v1.json",
-      "height": 112,
+      "name": "「召使」（第一形態・再現戦）",
+      "file": "knave-weekly-scythe-ready-sprites-v2.json",
+      "height": 117,
       "mapHover": 0
     },
     {
       "id": "knave-weekly-double",
-      "name": "「召使」（凶月・再現戦）",
-      "file": "knave-weekly-double-sprites-v1.json",
-      "height": 136,
+      "name": "「召使」（血の色の宴・再現戦）",
+      "file": "knave-double-weekly-feast-ready-sprites-v2.json",
+      "height": 126,
       "mapHover": 0
     },
     {
@@ -574,11 +567,11 @@
       "mapHover": 0
     },
     {
-      "id": "capitano-coat",
-      "name": "隊長（外套あり・入場待機候補）",
-      "file": "capitano-coat-right-sprites-v1.json",
-      "leftFile": "capitano-coat-left-sprites-v1.json",
-      "height": 152,
+      "id": "capitano-idle",
+      "name": "隊長（新頭身・氷剣の待機・順46）",
+      "file": "capitano-idle-right-sprites-v1.json",
+      "leftFile": "capitano-idle-left-sprites-v1.json",
+      "height": 120,
       "mapHover": 0
     },
     {
@@ -599,16 +592,11 @@
     },
     {
       "id": "ronova",
-      "name": "ロノヴァ（浮遊待機候補）",
+      "name": "ロノヴァ（新頭身・浮遊待機・順47、翼は絵に含む）",
       "file": "ronova-idle-right-sprites-v1.json",
       "leftFile": "ronova-idle-left-sprites-v1.json",
-      "height": 144,
-      "mapHover": 17.6,
-      "rear": {
-        "file": "ronova-wings-sprites-v1.json",
-        "height": 112,
-        "bottom": -98
-      }
+      "height": 120,
+      "mapHover": 17.6
     },
     {
       "id": "anemo",

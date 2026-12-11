@@ -63,7 +63,7 @@ try{
   assert.match(await row.locator('.encounter-art').innerText(),/同行キャラの待機絵を共用/);
   await verifyPopup(row,'characters-art.html',id);
  }
- for(const [id,asset] of [['capitano','capitano-coat'],['xbalanque','xbalanque'],['rerir','rerir'],['ronova','ronova']]){
+ for(const [id,asset] of [['capitano','capitano-idle'],['xbalanque','xbalanque'],['rerir','rerir'],['ronova','ronova']]){
   const row=panel.locator(`[data-encounter="stygian-${id}"]`);
   assert(await row.getByRole('button',{name:'ゲーム内の地図で案内'}).isEnabled());
   await verifyPopup(row,'bosses-art.html',asset);

@@ -815,7 +815,7 @@
       ],
       "review_note": "スメールの征討領域「万有涅槃縛境」の挑戦。",
       "art_candidate": {
-        "source": "assets/heretic-weekly-idle-source-v1.png",
+        "source": "assets/heretic-weekly-poses-source-v1.png",
         "encoding": "assets/heretic-weekly-idle-sprites-v1.json",
         "audit": "assets/heretic-weekly-generation-v1.json",
         "status": "Web prototype idle sprite with a separate second-form halo"
@@ -1833,7 +1833,7 @@
       ],
       "review_note": "ナド・クライ「煙雲の山」の征討領域の挑戦。",
       "art_candidate": {
-        "source": "assets/false-moon-weekly-idle-source-v1.png",
+        "source": "assets/false-moon-weekly-poses-source-v1.png",
         "encoding": "assets/false-moon-weekly-idle-sprites-v1.json",
         "audit": "assets/false-moon-weekly-generation-v1.json",
         "status": "Active solo outer and shadow idle sprite"
@@ -1925,17 +1925,17 @@
       "weeklyNode": "knave-crimson-court",
       "weeklyEntrance": "凶月の再現戦（Lv88）",
       "art_candidate": {
-        "source": "assets/knave-weekly-single-source-v1.png",
-        "encoding": "assets/knave-weekly-single-sprites-v1.json",
-        "audit": "assets/knave-weekly-generation-v1.json",
-        "status": "Active single-scythe idle sprite"
+        "source": "assets/knave-weekly-poses-source-v2.png",
+        "encoding": "assets/knave-weekly-scythe-ready-sprites-v2.json",
+        "audit": "evidence/knave-weekly-pose-audit.json",
+        "status": "Active first-form idle (order-48 redraw)"
       },
       "art_variants": [
         {
-          "source": "assets/knave-weekly-double-source-v1.png",
-          "encoding": "assets/knave-weekly-double-sprites-v1.json",
-          "audit": "assets/knave-weekly-generation-v1.json",
-          "status": "Active winged dual-scythe idle sprite"
+          "source": "assets/knave-double-weekly-poses-source-v2.png",
+          "encoding": "assets/knave-double-weekly-feast-ready-sprites-v2.json",
+          "audit": "evidence/knave-double-weekly-pose-audit.json",
+          "status": "Active second-form idle with the great scythe and flame wings (order-49 redraw)"
         },
         {
           "source": "assets/knave-idle-source-v1.png",
@@ -2654,31 +2654,23 @@
       "stygianNode": "sne-stygian-frost-court",
       "stygianEntrance": "幽境・凍天の演武場（Lv144）",
       "art_candidate": {
-        "source": "assets/capitano-coat-right-source-v1.png",
-        "encoding": "assets/capitano-coat-right-sprites-v1.json",
-        "audit": "evidence/capitano-coat-reference-audit.json",
-        "status": "directional coat-on entrance idle candidate"
+        "source": "assets/capitano-poses-right-source-v1.png",
+        "encoding": "assets/capitano-idle-right-sprites-v1.json",
+        "audit": "evidence/capitano-stygian-pose-audit.json",
+        "status": "directional six-heads idle from the order-46 ice-sword sheet (entrance, phase change and defeat use the same sheet)"
       },
       "art_variants": [
         {
-          "source": "assets/capitano-battle-right-source-v1.png",
-          "encoding": "assets/capitano-battle-right-sprites-v1.json",
-          "audit": "assets/capitano-stygian-generation-v1.json",
-          "status": "Directional base battle pose"
+          "source": "assets/capitano-poses-right-source-v1.png",
+          "encoding": "assets/capitano-cleave-right-sprites-v1.json",
+          "audit": "evidence/capitano-stygian-pose-audit.json",
+          "status": "Directional order-46 key pose with the drawn ice sword"
         },
         {
-          "source": "assets/capitano-strike-right-source-v1.png",
-          "encoding": "assets/capitano-strike-right-sprites-v1.json",
-          "audit": "assets/capitano-stygian-generation-v1.json",
-          "status": "Directional key pose for strike and dash"
-        }
-      ],
-      "art_components": [
-        {
-          "source": "assets/capitano-ice-sword-source-v1.png",
-          "encoding": "assets/capitano-ice-sword-sprites-v1.json",
-          "audit": "assets/capitano-stygian-generation-v1.json",
-          "status": "Independent grip-pivot sword"
+          "source": "assets/capitano-poses-right-source-v1.png",
+          "encoding": "assets/capitano-level-right-sprites-v1.json",
+          "audit": "evidence/capitano-stygian-pose-audit.json",
+          "status": "Directional order-46 key pose with the drawn ice sword"
         }
       ],
       "review_note": "外套から氷剣へ切り替わる三段階の独自演武。スネージナヤに四難度と個人記録を実装。"
@@ -2777,10 +2769,10 @@
       "stygianNode": "sne-stygian-last-gate",
       "stygianEntrance": "幽境・最後の審問（Lv164）",
       "art_candidate": {
-        "source": "assets/ronova-idle-right-source-v1.png",
+        "source": "assets/ronova-poses-right-source-v1.png",
         "encoding": "assets/ronova-idle-right-sprites-v1.json",
-        "audit": "evidence/ronova-idle-reference-audit.json",
-        "status": "directional hover idle with separate rear wing art"
+        "audit": "evidence/ronova-stygian-pose-audit.json",
+        "status": "directional six-heads hover idle from the order-47 sheet, red wings drawn on the back"
       },
       "review_note": "四段階の一ゲージ戦。個別HPと共有Life、ペア全滅時の有限復活、回収と安全門、四難度の報酬と個人記録を試す。"
     }
