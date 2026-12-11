@@ -526,6 +526,29 @@ return function(C)
   end
  end
 
+ -- Key poses from the order-30 sheet (evidence/azhdaha-weekly-pose-audit.json). Each sprite's legacy
+ -- height is its height when the 220 px idle grid is drawn at 220 px (scale set by the planted-feet
+ -- span) and its floor pivot is the sheet's ground line, so legacy*height/220 keeps one scale and floor.
+ local function bodyPose(c)
+  if not c then return 'brace' end
+  local t,m,id=c.t,c.move,c.id
+  if t>=m.recovery then return 'brace' end
+  if id=='WZ01' then return t<60 and 'horn' or t<90 and 'brow' or 'recoil' end
+  if id=='WZ02' then return t<84 and 'shoulder' or 'brace' end
+  if id=='WZ03' then return 'hip' end
+  if id=='WZ04' then return t<102 and 'tail' or 'brace' end
+  if id=='WZ05' then return t<84 and 'tail' or 'hip' end
+  if id=='WZ06' then return t<54 and 'coil' or t<138 and 'horn' or 'brace' end
+  if id=='WZ07' then return t<132 and 'coil' or 'brace' end
+  if id=='WZ08' then return t<72 and 'brow' or 'recoil' end
+  if id=='WZ09' then return t<60 and 'coil' or t<330 and 'shoulder' or 'brace' end
+  if id=='WZ10' then return 'recoil' end
+  if id=='WZ11' then return t<90 and 'recoil' or 'horn' end
+  if id=='WZ12' then return t<90 and 'brow' or 'recoil' end
+  if id=='WZ14' then return t<90 and 'coil' or 'recoil' end
+  return 'brace'
+ end
+ boss.bodyPose=bodyPose
  function boss.observe(f,s,w,spec,mode,profile)
   local c,e=w.cast,w.primary
   local view=f.weeklyBoss
@@ -562,7 +585,8 @@ return function(C)
   if e.hp<=0 then
    local now=s.coop and s.coop.weeklySlot==w and s.coop.time or s.t
    if w.defeatAt and now-w.defeatAt<.65 then
-    C.drawFieldDisplayArt(f,C.azhdahaWeeklyArt.idle,e.x-s.camera,e.y,142*3.34,mode,profile,e.dir>0)
+    local brow=C.azhdahaWeeklyArt.brow
+    C.drawFieldDisplayArt(f,brow,e.x-s.camera,e.y,142*3.34*brow.profiles.legacy.height/220,mode,profile,e.dir>0)
    end
    return
   end
@@ -672,16 +696,20 @@ return function(C)
   elseif e.underground then
    rect(e.x-88,e.y-9,176,9,'#806859')
   else
+   -- Seams stay on the idle frame (same floor, anchor and scale), as before the key poses.
    local art=C.azhdahaWeeklyArt.idle
+   view.pose=bodyPose(c)
+   local body=C.azhdahaWeeklyArt[view.pose]
    local flip=e.dir>0
    local breath=not c and math.floor(2*math.sin(w.clock/20)+.5) or 0
    local height=e.drawHeight*3.34+breath
+   local bodyHeight=height*body.profiles.legacy.height/220
    local layer={draws=f.draws,rectBatches=f.rectBatches,clipToViewport=spec.openingPose.clipToViewport}
    local pose=absorptionPose(c) or strikePose(c) or stompPose(c)
    if pose then
-    C.drawBossPose(layer,art,e.x-s.camera,e.y,height,mode,profile,pose,nil,6,flip)
+    C.drawBossPose(layer,body,e.x-s.camera,e.y,bodyHeight,mode,profile,pose,nil,6,flip)
    else
-    C.drawFieldDisplayArt(layer,art,e.x-s.camera,e.y,height,mode,profile,flip)
+    C.drawFieldDisplayArt(layer,body,e.x-s.camera,e.y,bodyHeight,mode,profile,flip)
    end
    local width=height*art.box[3]/art.box[4]
    local anchor=art.anchorX or .5

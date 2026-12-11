@@ -1,0 +1,224 @@
+{
+ "sheet": "若陀龍王 キー8姿勢（順30）.png",
+ "sheetSha256": "b4587ee975879a4b24e46a26ca5c9d1ab7ae66022b1d4dec280fe32b37ad84f8",
+ "source": "azhdaha-weekly-poses-source-v1.png",
+ "sourceSha256": "feeb856f0b5ab8631acf838505f1bd3f4da410babee38657088cf611dbb9e6fe",
+ "key": {
+  "backgroundMagenta": 48,
+  "spillLimit": 12,
+  "edgeWidth": 2,
+  "background": 937580,
+  "despilledEdgePixels": 18407,
+  "edgePixelsAboveSpill": 0,
+  "opaquePixelsAboveBackground": 0,
+  "droppedSpecks": 7,
+  "mode": "global"
+ },
+ "idle": {
+  "source": "azhdaha-idle-source-v1.png",
+  "box": [
+   48,
+   7,
+   1399,
+   1059
+  ],
+  "bodyTop": 7,
+  "bodyBottom": 1066,
+  "bodySourcePx": 1059,
+  "displayPerSourcePx": 0.2077431539187913,
+  "bodyDisplayPx": 220.0,
+  "legacyHeight": 220,
+  "anchorX": 0.45961401000714797,
+  "feetSourcePx": 1286,
+  "feetDisplayPx": 267.1576959395656
+ },
+ "floors": {
+  "0": 403,
+  "1": 845
+ },
+ "referencePoses": [
+  "horn",
+  "brace"
+ ],
+ "referenceMetric": "feet",
+ "sheetBodyPx": 382.5,
+ "displayPerSheetPx": 0.6984514926524591,
+ "poses": {
+  "shoulder": {
+   "crop": [
+    0,
+    0,
+    444,
+    444
+   ],
+   "pivot": [
+    211,
+    403
+   ],
+   "height": 230,
+   "sheetBox": [
+    28,
+    74,
+    393,
+    329
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00091
+  },
+  "hip": {
+   "crop": [
+    444,
+    0,
+    443,
+    444
+   ],
+   "pivot": [
+    210,
+    403
+   ],
+   "height": 224,
+   "sheetBox": [
+    469,
+    82,
+    412,
+    321
+   ],
+   "liftSheetPx": 1,
+   "liftDisplayPx": 0.698,
+   "scaleError": -0.00091
+  },
+  "coil": {
+   "crop": [
+    887,
+    0,
+    443,
+    444
+   ],
+   "pivot": [
+    224,
+    403
+   ],
+   "height": 236,
+   "sheetBox": [
+    930,
+    65,
+    387,
+    338
+   ],
+   "liftSheetPx": 2,
+   "liftDisplayPx": 1.397,
+   "scaleError": -0.00032
+  },
+  "tail": {
+   "crop": [
+    1330,
+    0,
+    444,
+    444
+   ],
+   "pivot": [
+    210,
+    403
+   ],
+   "height": 271,
+   "sheetBox": [
+    1346,
+    15,
+    412,
+    388
+   ],
+   "liftSheetPx": 1,
+   "liftDisplayPx": 0.698,
+   "scaleError": 0.0
+  },
+  "horn": {
+   "crop": [
+    0,
+    444,
+    444,
+    443
+   ],
+   "pivot": [
+    218,
+    401
+   ],
+   "height": 240,
+   "sheetBox": [
+    15,
+    502,
+    410,
+    343
+   ],
+   "liftSheetPx": 1,
+   "liftDisplayPx": 0.698,
+   "scaleError": 0.0018
+  },
+  "brow": {
+   "crop": [
+    444,
+    444,
+    443,
+    443
+   ],
+   "pivot": [
+    214,
+    401
+   ],
+   "height": 239,
+   "sheetBox": [
+    465,
+    503,
+    405,
+    342
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00054
+  },
+  "recoil": {
+   "crop": [
+    887,
+    444,
+    443,
+    443
+   ],
+   "pivot": [
+    213,
+    401
+   ],
+   "height": 240,
+   "sheetBox": [
+    917,
+    502,
+    391,
+    343
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.0018
+  },
+  "brace": {
+   "crop": [
+    1330,
+    444,
+    444,
+    443
+   ],
+   "pivot": [
+    209,
+    401
+   ],
+   "height": 240,
+   "sheetBox": [
+    1346,
+    502,
+    415,
+    343
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.0018
+  }
+ }
+}

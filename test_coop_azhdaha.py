@@ -151,10 +151,10 @@ def test_lua(lua,core):
         snapshot=validate_save(native(core.checkpoint(state)))
         assert snapshot['weeklyBosses'][BOSS]['hp']==0 and snapshot['weeklyBosses'][BOSS]['waitTicks']==3600
         assert snapshot['endgame']['bosses'][BOSS]['clears']==1
-    assert all(any(d.source=='azhdaha-idle-source-v1.png' for d in core.frame(s).draws.values())
+    assert all(any(d.source=='azhdaha-weekly-poses-source-v1.png' for d in core.frame(s).draws.values())
                for s in states[:2])
     run(step,40)
-    assert all(not any(d.source=='azhdaha-idle-source-v1.png' for d in core.frame(s).draws.values())
+    assert all(not any(d.source=='azhdaha-weekly-poses-source-v1.png' for d in core.frame(s).draws.values())
                for s in states[:2])
     room.time=slot.waitUntil-TICK
     step()
