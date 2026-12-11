@@ -160,11 +160,10 @@ BOSSES = {
         reference=['scythe-ready'],
         metric='hair',
         hairTop=dict(sheet={'scythe-ready': [87, 20, 316, 140]}),
-        # No old idle sets the scale: hair top to sole of the new idle is drawn at Childe's height.  Childe's
-        # bow-ready is drawn at drawHeight 112 for its 470 sheet px (ahoge tip y17 to sole y487); the top of
-        # his hair proper (first row with 10+ orange hair px) is y38, so hair top to sole is
-        # 112*(487-38)/470 = 107.0 display px.  (Signora's hair under the mask: 120*(428-68)/419 = 103.1.)
-        targetHairDisplayPx=112 * (487 - 38) / 470,
+        # No old idle sets the scale: head top to sole of the new idle is drawn at 116 px, the height of the
+        # other redrawn humanoids (Raiden, False Moon, Heretic 116; Capitano, Ronova 120; Childe 112;
+        # Signora 120).  No pose is shrunk on its own (see reachFit below).
+        targetHairDisplayPx=116,
         # Each grounded pose stands on its own lowest pixel; the lean's front shoe is lifted 11 px and the
         # kneel rests on its knee (x838) and shoe (to x1069), so both get the span of their supports.
         ownFloor=True,
@@ -176,8 +175,9 @@ BOSSES = {
         # The reap reaches past the even column line.
         fitColumns=True,
         # weekly-knave.lua keeps the body within x 82..878 and draws legacy height at bodyHeight 112 / 112,
-        # so legacy height is display px; the blade held out in front must stay on screen from there.
-        reachFit=dict(minX=82, maxX=878, margin=2, drawPerLegacy=112 / 112),
+        # so legacy height is display px.  measureOnly: the reach past the screen edge from there is recorded
+        # (a blade tip may be cut by the edge) and nothing is shrunk, so every pose keeps the idle's scale.
+        reachFit=dict(minX=82, maxX=878, margin=2, drawPerLegacy=112 / 112, measureOnly=True),
     ),
     'knave-double': dict(
         # Order-49 sheet, second form "血の色の宴" (WK11 from t96 and every P2 card): one great scythe and
@@ -192,8 +192,8 @@ BOSSES = {
         reference=['feast-ready'],
         metric='hair',
         hairTop=dict(sheet={'feast-ready': [100, 20, 300, 140]}),
-        # The same person as the first form: hair top to sole at the first form's final display height
-        # (after its reach shrink), read from evidence/knave-weekly-pose-audit.json.
+        # The same person as the first form: hair top to sole at the first form's display height, read from
+        # evidence/knave-weekly-pose-audit.json.
         matchHairOf='knave',
         ownFloor=True,
         # The kneel rests on its knee (from x964), hand and shoe heel (to x1148).
@@ -207,7 +207,7 @@ BOSSES = {
         key='connected',
         fitColumns=True,
         # The second form draws legacy height directly (weekly-knave.lua).
-        reachFit=dict(minX=82, maxX=878, margin=2, drawPerLegacy=1),
+        reachFit=dict(minX=82, maxX=878, margin=2, drawPerLegacy=1, measureOnly=True),
     ),
 }
 
@@ -501,6 +501,14 @@ def measure(boss, sheet):
         room = min(reach['minX'], 960 - reach['maxX']) - reach['margin']
         reach = dict(reach, farthestSheetPx=float(far), matchedScale=scale,
                      factor=min(1, room / (far * scale * reach['drawPerLegacy'])))
+        if reach.get('measureOnly'):
+            # Keep the matched scale; record how far each pose reaches past the screen edge when drawn at
+            # the walking range's ends facing outward (px of the 960 px view, 0 when it stays on screen).
+            reach['overflowDisplayPx'] = {
+                pose: round(max(0.0, max(c['right'] - c['cell'][0] - c['foot'], c['cell'][0] + c['foot'] - c['left'])
+                                * scale * reach['drawPerLegacy'] - min(reach['minX'], 960 - reach['maxX'])), 1)
+                for pose, c in cells.items()}
+            reach['factor'] = 1
         scale *= reach['factor']
     poses = {}
     for pose, c in cells.items():

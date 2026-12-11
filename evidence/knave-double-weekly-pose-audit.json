@@ -26,7 +26,7 @@
   }
  },
  "idle": {
-  "targetHairDisplayPx": 97.4140752864157,
+  "targetHairDisplayPx": 116.0,
   "sheetHairTop": {
    "feast-ready": 45
   },
@@ -48,11 +48,23 @@
   "maxX": 878,
   "margin": 2,
   "drawPerLegacy": 1,
+  "measureOnly": true,
   "farthestSheetPx": 279.5,
-  "matchedScale": 0.2736350429393699,
-  "factor": 1
+  "matchedScale": 0.3258426966292135,
+  "factor": 1,
+  "overflowDisplayPx": {
+   "feast-ready": 0.0,
+   "feast-sweep": 0.0,
+   "feast-return": 0.0,
+   "feast-spin": 0.0,
+   "feast-down": 0.0,
+   "feast-open": 0.0,
+   "feast-kick": 9.1,
+   "feast-raise": 0.0,
+   "feast-kneel": 0.0
+  }
  },
- "displayPerSheetPx": 0.2736350429393699,
+ "displayPerSheetPx": 0.3258426966292135,
  "poses": {
   "feast-ready": {
    "crop": [
@@ -65,7 +77,7 @@
     194,
     388
    ],
-   "height": 106,
+   "height": 126,
    "sheetBox": [
     20,
     15,
@@ -74,7 +86,7 @@
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": 0.00357
+   "scaleError": 0.00179
   },
   "feast-sweep": {
    "crop": [
@@ -87,7 +99,7 @@
     213,
     372
    ],
-   "height": 101,
+   "height": 121,
    "sheetBox": [
     415,
     30,
@@ -96,7 +108,7 @@
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": -0.00242
+   "scaleError": 0.00363
   },
   "feast-return": {
    "crop": [
@@ -109,7 +121,7 @@
     188,
     354
    ],
-   "height": 96,
+   "height": 115,
    "sheetBox": [
     867,
     48,
@@ -118,7 +130,7 @@
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": -0.00332
+   "scaleError": 0.00264
   },
   "feast-spin": {
    "crop": [
@@ -131,7 +143,7 @@
     156,
     386
    ],
-   "height": 105,
+   "height": 125,
    "sheetBox": [
     24,
     491,
@@ -140,7 +152,7 @@
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": -0.00072
+   "scaleError": -0.00099
   },
   "feast-down": {
    "crop": [
@@ -153,7 +165,7 @@
     172,
     405
    ],
-   "height": 110,
+   "height": 131,
    "sheetBox": [
     444,
     477,
@@ -162,7 +174,7 @@
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": -0.00249
+   "scaleError": -0.0024
   },
   "feast-open": {
    "crop": [
@@ -175,7 +187,7 @@
     162,
     371
    ],
-   "height": 101,
+   "height": 120,
    "sheetBox": [
     903,
     504,
@@ -184,7 +196,7 @@
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": 0.00028
+   "scaleError": -0.00196
   },
   "feast-kick": {
    "crop": [
@@ -197,7 +209,7 @@
     58,
     345
    ],
-   "height": 94,
+   "height": 112,
    "sheetBox": [
     27,
     979,
@@ -206,7 +218,7 @@
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": 0.00153
+   "scaleError": 0.00211
   },
   "feast-raise": {
    "crop": [
@@ -219,7 +231,7 @@
     174,
     403
    ],
-   "height": 110,
+   "height": 131,
    "sheetBox": [
     442,
     926,
@@ -227,8 +239,8 @@
     401
    ],
    "liftSheetPx": 9,
-   "liftDisplayPx": 2.463,
-   "scaleError": 0.00248
+   "liftDisplayPx": 2.933,
+   "scaleError": 0.00258
   },
   "feast-kneel": {
    "crop": [
@@ -241,7 +253,7 @@
     182,
     331
    ],
-   "height": 90,
+   "height": 107,
    "sheetBox": [
     876,
     998,
@@ -250,7 +262,7 @@
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": -0.00029
+   "scaleError": -0.00189
   }
  }
 }

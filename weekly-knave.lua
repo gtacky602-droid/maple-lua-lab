@@ -478,9 +478,9 @@ return function(C)
  end
  controller.doublePose=doublePose
  -- First-form key poses from the order-48 sheet (evidence/knave-weekly-pose-audit.json). Each sprite's
- -- legacy height is its drawn height at bodyHeight 112 (hair top to sole of the idle at Childe's height,
- -- times one 0.91 factor that keeps the blade held out in front on screen from x 82..878) and its pivot
- -- is the shoe line, so h*legacy/112 keeps one scale and floor. All cells face right like the idle.
+ -- legacy height is its drawn height at bodyHeight 112 (head top to sole of the idle at 116 px, like the
+ -- other redrawn humanoids; no pose is shrunk on its own) and its pivot is the shoe line, so
+ -- h*legacy/112 keeps one scale and floor. All cells face right like the idle.
  local function singleStep(id,t,c)
   if id=='WK01' then
    -- Sweep [60,66), turn the blade back [102,108).
