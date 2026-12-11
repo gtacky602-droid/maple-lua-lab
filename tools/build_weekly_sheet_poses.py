@@ -57,9 +57,16 @@ BOSSES = {
         idle='azhdaha-idle-sprites.json',
         grid=(4, 2),
         poses=['shoulder', 'hip', 'coil', 'tail', 'horn', 'brow', 'recoil', 'brace'],
-        reference=['shoulder'],
+        # The idle is a different, longer-tailed drawing of the same dragon: no sheet pose shares
+        # its height, so scale by the span of the planted feet of the two neutral stances instead.
+        reference=['horn', 'brace'],
+        metric='feet',
+        liftedFoot=['coil'],
+        # Drawn at legacy*(176*3.34)/220 above floorY 480 in a 540 px view (weekly-azhdaha.lua).
+        fit=dict(floorY=480, margin=2, drawPerLegacy=176 * 3.34 / 220),
         airborne=[],
         accents=[],
+        speck=16,
     ),
 }
 
@@ -68,13 +75,13 @@ def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def key_sheet(sheet, mode='global'):
+def key_sheet(sheet, mode='global', speck=None):
     rgb = np.asarray(Image.open(sheet).convert('RGB')).astype(int)
     r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
     magenta = np.minimum(r, b) - g
     if mode == 'global':
         fg = magenta <= BACKGROUND
-        speck = 64
+        speck = speck or 64
     else:
         # The art itself has crimson and violet (min(R,B)-G above 48).  Only pixels close to the
         # sheet's own background colour are background, plus the blended rim right next to them
@@ -84,7 +91,7 @@ def key_sheet(sheet, mode='global'):
         core = np.sqrt(((rgb - bg) ** 2).sum(-1)) < CORE
         rim = ndimage.binary_dilation(core, structure=np.ones((3, 3)), iterations=EDGE) & ~core
         fg = ~(core | (rim & (magenta > BACKGROUND) & (np.abs(r - b) < BALANCE)))
-        speck = 16
+        speck = speck or 16
     labels, count = ndimage.label(fg, structure=np.ones((3, 3)))
     sizes = ndimage.sum(fg, labels, range(1, count + 1))
     keep = np.isin(labels, [i + 1 for i, s in enumerate(sizes) if s >= speck])
@@ -111,6 +118,14 @@ def key_sheet(sheet, mode='global'):
     return Image.fromarray(rgba, 'RGBA'), keep, stats
 
 
+def feet_span(solid):
+    """Width of the opaque pixels in the lowest 3.5 percent of a figure (front claw to rear foot)."""
+    ys, _ = np.nonzero(solid)
+    band = max(2, round((ys.max() + 1 - ys.min()) * .035))
+    xs = np.nonzero(solid[ys.max() + 1 - band:ys.max() + 1].any(0))[0]
+    return int(xs.max() + 1 - xs.min())
+
+
 def body_height(idle):
     """Measure the idle body (largest component) in its source and in display pixels."""
     art = json.loads((ASSETS / idle).read_bytes())
@@ -130,7 +145,7 @@ def body_height(idle):
 
 def measure(boss, sheet):
     cfg = BOSSES[boss]
-    keyed, mask, stats = key_sheet(sheet, cfg.get('key', 'global'))
+    keyed, mask, stats = key_sheet(sheet, cfg.get('key', 'global'), cfg.get('speck'))
     name = f'{boss}-weekly-poses-source-v1.png'
     keyed.save(ASSETS / name, optimize=True)
     cols, rows = cfg['grid']
@@ -163,9 +178,27 @@ def measure(boss, sheet):
             # A row of airborne poses only: carry the first row's floor down by the cell pitch.
             floors[r] = floors[0] + round(r * height / rows)
     idle = body_height(cfg['idle'])
-    reference = [floors[cells[p]['row']] - cells[p]['top'] for p in cfg['reference']]
-    sheet_body = sum(reference) / len(reference)
-    scale = idle['bodyDisplayPx'] / sheet_body
+    if cfg.get('metric') == 'feet':
+        idle['feetSourcePx'] = feet_span(np.asarray(Image.open(ASSETS / idle['source']).convert('RGBA'))[..., 3] >= 128)
+        idle['feetDisplayPx'] = idle['feetSourcePx'] * idle['displayPerSourcePx']
+        reference = []
+        for p in cfg['reference']:
+            x0, y0, w, h = cells[p]['cell']
+            reference.append(feet_span(mask[y0:y0 + h, x0:x0 + w]))
+        sheet_body = sum(reference) / len(reference)
+        scale = idle['feetDisplayPx'] / sheet_body
+    else:
+        reference = [floors[cells[p]['row']] - cells[p]['top'] for p in cfg['reference']]
+        sheet_body = sum(reference) / len(reference)
+        scale = idle['bodyDisplayPx'] / sheet_body
+    fit = cfg.get('fit')
+    if fit:
+        # The arena draws legacy*drawPerLegacy px above floorY.  Shrink every pose by one factor so the
+        # tallest one (leaf tips included) stays margin px inside the top of the 540 px view.
+        tallest = max(floors[c['row']] - c['top'] for c in cells.values())
+        room = (fit['floorY'] - fit['margin']) / fit['drawPerLegacy']
+        fit = dict(fit, matchedScale=scale, factor=min(1, room / (tallest * scale)))
+        scale *= fit['factor']
     poses = {}
     for pose, c in cells.items():
         floor = floors[c['row']]
@@ -177,6 +210,7 @@ def measure(boss, sheet):
         if pose in cfg['airborne'] and cfg.get('airborneAnchor') == 'bbox':
             # A lone trailing foot is not a support point; keep the figure's middle over the anchor.
             foot = (c['left'] + c['right']) / 2 - x0
+        c['foot'] = foot
         box_h = floor - c['top']
         target = box_h * scale
         legacy = round(target)
@@ -184,10 +218,21 @@ def measure(boss, sheet):
                            sheetBox=[c['left'], c['top'], c['right'] - c['left'], box_h],
                            liftSheetPx=int(floor - c['bottom']), liftDisplayPx=round((floor - c['bottom']) * scale, 3),
                            scaleError=round(legacy / target - 1, 5))
+    lifted = cfg.get('liftedFoot', [])
+    if lifted:
+        # A raised forefoot leaves only the rear feet in the floor band.  Put the figure's middle
+        # where the other poses have it: their median distance from figure middle to foot middle.
+        offsets = sorted((c['left'] + c['right']) / 2 - c['cell'][0] - c['foot']
+                         for p, c in cells.items() if p not in lifted)
+        shift = offsets[len(offsets) // 2]
+        for pose in lifted:
+            c = cells[pose]
+            poses[pose]['pivot'][0] = int(round((c['left'] + c['right']) / 2 - c['cell'][0] - shift))
     audit = dict(sheet=Path(sheet).name, sheetSha256=sha(sheet), source=name, sourceSha256=sha(ASSETS / name),
                  key=dict(backgroundMagenta=BACKGROUND, spillLimit=SPILL, edgeWidth=EDGE, **stats),
                  idle=idle, floors={str(k): v for k, v in sorted(floors.items())},
-                 referencePoses=cfg['reference'], sheetBodyPx=sheet_body, displayPerSheetPx=scale,
+                 referencePoses=cfg['reference'], referenceMetric=cfg.get('metric', 'height'), sheetBodyPx=sheet_body,
+                 fit=fit, displayPerSheetPx=scale,
                  poses=poses)
     if cfg.get('staff'):
         audit['staff'] = staff_source(boss)
