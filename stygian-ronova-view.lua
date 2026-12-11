@@ -256,6 +256,57 @@ return function(C,G,M)
    end
   end
  end
+-- Key pose for each card stage (docs/stygian-motion-v1/RONOVA.md P-keys; order-37 sheet).
+ -- Early recoveries (RN03/RN06/RN12) move c.recover, so the closing hand is timed from it.
+ local function shotAt(c,t,length)
+  for _,w in ipairs(c.data.active_windows) do
+   if t>=w[1] and t<w[1]+length then return true end
+  end
+ end
+ local function keyPose(r,c)
+  if not c or r.status=='clear' then return 'idle' end
+  local t,k,back=c.t,c.key,c.recover
+  if k=='RN01' then
+   if t<48 then return 'close' end
+   if t<162 then return shotAt(c,t,12) and 'palm-down' or 'sweep' end
+  elseif k=='RN02' then
+   return t<24 and 'palm-down' or t<66 and 'sweep' or t<162 and 'floor-cut' or 'idle'
+  elseif k=='RN03' then
+   if t<66 then return 'close' end
+   if t<78 then return 'open' end
+   if t>=back-6 and t<back then return 'close' end
+  elseif k=='RN04' then
+   return t>=66 and t<96 and 'sweep' or t>=96 and t<114 and 'palm-down' or 'idle'
+  elseif k=='RN05' then
+   return t>=36 and t<132 and 'point' or t>=132 and t<144 and 'close' or 'idle'
+  elseif k=='RN06' then
+   if t<back then return t<math.min(708,back-24) and 'open' or 'close' end
+  elseif k=='RN07' then
+   return t<72 and 'open' or t<252 and 'close' or t<270 and 'open' or 'idle'
+  elseif k=='RN08' then
+   if t<60 then return 'idle' end
+   if t<120 then return 'sweep' end
+   if t<240 then return 'palm-down' end
+   if t<840 then return 'open' end
+   return t<1104 and 'close' or 'idle'
+  elseif k=='RN09' then
+   return t<168 and 'close' or 'idle'
+  elseif k=='RN10' then
+   return t<54 and 'point' or t<114 and 'sweep' or t<150 and 'palm-down' or t<216 and 'close' or 'idle'
+  elseif k=='RN11' then
+   if t<72 then return 'palm-down' end
+   if t<120 then return shotAt(c,t,12) and 'floor-cut' or 'palm-down' end
+  elseif k=='RN12' then
+   if t<back-30 then return 'open' end
+   if t<back then return 'close' end
+   return t<back+168 and 'float' or 'idle'
+  end
+  return 'idle'
+ end
+ -- Face (wing root) offset of each pose from the retained idle, display px for the right facing
+ -- (evidence/ronova-stygian-pose-audit.json wingShift).
+ local wingShift={idle={0,0},['palm-down']={-1,-1},sweep={-1,-1},['floor-cut']={-1,-1},point={-2,-1},
+  open={-2,-1},close={-1,-1},float={2,-15}}
  return function(f,s,r,spec,mode,profile)
   local v,b,c=f.endgameRun,r.boss,r.cast
   local p=c and M.progress(s,c)
@@ -301,8 +352,12 @@ return function(C,G,M)
   local y=b.y-spec.arena.unit*hover+math.sin(r.age/15)*3*(1-down)
   local art=C.stygianRonovaArt
   local direction=b.dir<0 and 'left' or 'right'
+  local kind=keyPose(r,c)
+  v.bodyPose=kind
+  local shift=wingShift[kind]
+  local wingX,wingY=b.x-s.camera+b.dir*shift[1],y+shift[2]
   if r.age==0 and not c and down==0 then
-   C.drawFieldDisplayArt(back,art.wings,b.x-s.camera,y-98,112,mode,profile,false)
+   C.drawFieldDisplayArt(back,art.wings,wingX,wingY-98,112,mode,profile,false)
   else
    local fold=.66*down+.38*wingSettle
    local function wingPose(u,v)
@@ -312,12 +367,17 @@ return function(C,G,M)
     return side*tip*(14*wind+25*wingHit-16*fold+4*beat),
            tip*(12*wind-13*wingHit+16*fold)+side*tip*(wingHit*5-beat*2)
    end
-   C.drawBossPose(back,art.wings,b.x-s.camera,y-98+16*down,112-16*down,
+   C.drawBossPose(back,art.wings,wingX,wingY-98+16*down,112-16*down,
                   mode,profile,wingPose,1-.32*down,3)
   end
   local lean=b.dir*(-11*wind+9*hit+11*settle+9*down)
   local dip=8*wind+7*hit+8*settle+16*down
-  C.drawBracedBoss(back,art[direction],b.x-s.camera,y,144,mode,profile,lean,dip)
+  if kind~='idle' then
+   -- The drawn key pose carries the gesture; only the RN09 settle still sinks the body.
+   lean,dip=b.dir*9*down,16*down
+  end
+  local body=art[kind][direction]
+  C.drawBracedBoss(back,body,b.x-s.camera,y,body.profiles.legacy.height,mode,profile,lean,dip)
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws)
   f.draws=back.draws
   rect=painter(f,s.camera)
