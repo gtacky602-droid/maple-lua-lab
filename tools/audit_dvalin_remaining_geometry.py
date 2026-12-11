@@ -1,8 +1,10 @@
-"""Replay Dvalin WD01, WD02, WD04-WD08 at 60 Hz and compare real hits with attack drawings.
+"""Replay Dvalin WD01-WD08 at 60 Hz and compare real hits with attack drawings.
 
 Zones use the common audit's body-overlap convention (a 20x50 body touching the zone is hit).
 The inline bolt test is probed with feet positions and eroded by the body box to get its zone.
 The floor hazard tests the feet only, so it is compared in feet space above the floor (y<480).
+Omen and afterglow drawings (dragon.vfxInks) are not attack drawings; their frames are listed
+per case with the cast tick so their lengths can be compared with DVALIN.md.
 """
 import argparse
 import gzip
@@ -25,7 +27,7 @@ SIDES = {'L': 132.0, 'R': 828.0, 'L-mid': 435.6}
 
 
 def cases():
-    for move in ('WD01', 'WD02', 'WD04', 'WD06', 'WD07'):
+    for move in ('WD01', 'WD02', 'WD03', 'WD04', 'WD06', 'WD07'):
         for side in SIDES:
             yield f'{move}-{side}', dict(order=[move], x=SIDES[side], frames='total')
     # Mirror of L-mid: both bolts of a pair travel right.
@@ -95,6 +97,7 @@ def run(lua, start, spec, name, case, out, tolerance):
     total = spec.moves[case['order'][0]].total if case['frames'] == 'total' else case['frames']
     rows, failed, periods = [], [], {'attack': [], 'hazard': []}
     warning, hazard_cue = [], []
+    vfx = {'omen': [], 'fade': []}
     sprite_outside = 0
     worst = ((-1, -1), None)
     for n in range(1, total + 1):
@@ -117,6 +120,13 @@ def run(lua, start, spec, name, case, out, tolerance):
                 hazard_cue[-1][1] = n
             else:
                 hazard_cue.append([n, n])
+        for kind in vfx:
+            if len(f[kind]):
+                spans = vfx[kind]
+                if spans and spans[-1]['end'] == n - 1 and spans[-1]['move'] == f.move:
+                    spans[-1]['end'], spans[-1]['endTick'] = n, f.tick
+                else:
+                    spans.append({'start': n, 'end': n, 'move': f.move, 'startTick': f.tick, 'endTick': f.tick})
         if len(f.pale):
             if warning and warning[-1][1] == n - 1:
                 warning[-1][1] = n
@@ -170,7 +180,8 @@ def run(lua, start, spec, name, case, out, tolerance):
     timing = sum(1 for r in rows for c in ('attack', 'hazard') if c in r and r[c]['hit'] != r[c]['active_drawing'])
     return {
         'frames': total, 'failedTicks': failed, 'hitPeriods': periods, 'paleCueFrames': warning,
-        'hazardCueFrames': hazard_cue, 'maxOrbOutsideAreaPx': sprite_outside,
+        'hazardCueFrames': hazard_cue, 'omenFrames': vfx['omen'], 'fadeFrames': vfx['fade'],
+        'maxOrbOutsideAreaPx': sprite_outside,
         'timingErrorFrames': timing,
         'maxInvisiblePx': worst_of('invisible_max_distance_px'),
         'maxVisualOnlyPx': worst_of('visual_only_max_distance_px'),
@@ -203,7 +214,8 @@ def main():
         results[name] = r
         print(name, 'PASS' if not r['failedTicks'] else f'FAIL {len(r["failedTicks"])} frames',
               'timing', r['timingErrorFrames'], 'invisible', r['maxInvisiblePx'], 'visual_only', r['maxVisualOnlyPx'],
-              {k: [(q['start'], q['end']) for q in v] for k, v in r['hitPeriods'].items() if v})
+              {k: [(q['start'], q['end']) for q in v] for k, v in r['hitPeriods'].items() if v},
+              {k: [(q['start'], q['end']) for q in v] for k, v in (('omen', r['omenFrames']), ('fade', r['fadeFrames'])) if v})
     if args.only:
         return 0 if all(not r['failedTicks'] for r in results.values()) else 1
     commit = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()

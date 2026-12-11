@@ -24,6 +24,12 @@ return function(C)
  local function expose(w)
   return w.cast and w.cast.move.kind=='exposure' and w.cast.tick>=crystalOpen and w.cast.tick<crystalClose
  end
+ -- A floor that stops being dangerous keeps an 18-tick fading crack (drawing only).
+ local hazardFade=18
+ local function endHazard(w)
+  if w.hazard then w.hazardFade={zone=w.hazard.zone,ticks=hazardFade} end
+  w.hazard=nil
+ end
  local function removeParts(s)
   for i=#s.enemies,1,-1 do if s.enemies[i].weeklyPart then table.remove(s.enemies,i) end end
  end
@@ -84,7 +90,7 @@ return function(C)
   platforms(s,w,spec)
  end
  function dragon.cleanup(s,w,spec)
-  removeParts(s);w.projectiles={};w.hazard=nil;w.cast=nil;w.breakTail=nil
+  removeParts(s);w.projectiles={};w.hazard=nil;w.hazardFade=nil;w.cast=nil;w.breakTail=nil
   for _,part in ipairs(w.parts)do part.underground=true end
   w.crossings=setmetatable({},{__mode='k'});w.stage=w.primary.hp<=0 and 'defeated' or 'flight'
   -- Story enter already installed the destination's platforms before calling cleanup.
@@ -143,7 +149,7 @@ return function(C)
    c.points={}
    for n,offset in ipairs({-64,0,64}) do c.points[n]=clamp((a and a.x or c.center)+offset,p.x+28,p.x+p.w-28) end
   elseif c.move.kind=='floor' then
-   w.hazard=nil -- One hazard at a time, with a fresh warning before replacement.
+   endHazard(w) -- One hazard at a time, with a fresh warning before replacement.
   end
  end
  local function updateParts(w,spec)
@@ -210,13 +216,15 @@ return function(C)
   p.x,p.y=nx,ny;if t>=impact then p.ended=true end
  end
  local function hazards(s,w,spec)
+  local fade=w.hazardFade
+  if fade then fade.ticks=fade.ticks-1;if fade.ticks<=0 then w.hazardFade=nil end end
   local h=w.hazard
   if not h then return end
   -- live: the floor was tested on this tick. The drawing turns solid only then.
   h.live=false
   if w.cast and w.cast.move.kind=='exposure' then return end
   if h.warning>0 then h.warning=h.warning-1;return end
-  if h.remaining<=0 then w.hazard=nil;return end
+  if h.remaining<=0 then endHazard(w);return end
   h.remaining=h.remaining-1;h.live=true
   local p=spec.platforms[h.zone]
   for _,a in ipairs(s.actors) do
@@ -352,6 +360,28 @@ return function(C)
    draw(f,sign<0 and edge or edge-14,476,14,4,'#82e7b4')
   end
  end
+ -- Sheet 12 breath art begin
+ local breathArt={
+  rise={
+   start={'0000100022210000','0023321231000000','3210123322101110','1322223202321001','0022322332100000'},
+   narrow={'000000000011110001222210000000000000111000001223322100000','000000233333100122221000000000000122210001233333210000000','000002333320001232110001100000001221010133333320000013321','001233333333333310013333332100000012202333333310000122221','023210012333331012333333331000012331122212233333322223300','100000123333201333333333333333333201000000123333333331000','000000221100233210000123333333320000000001233333322100000','000000000001000000000000011110000000000123332210000000000'},
+  },
+  emit={
+   start={'0000112113332100','0013331233200000','1231233333210100','3200023321232221','0333333223320000','0002223332222000'},
+   narrow={'00000012222012221100001221002333332000','00013333300122210000133200233333100010','00233333333320112222100013333330002331','03322333333113333333101233333333322232','11233333321333333333333322123333333310','11001121013332223333332100013333332000','00000121232101133333332000133322101100','00012333332000001222100023333212221000'},
+   fall={'0000110121000000','0000022013310000','0000002311331000','0000000330333100','0000000133333310','0021000133333330','0230000133333332','0331000233333333','2332112333333333','2333333333333333','1333333333333333','0233333333333333','0023333333212332','0013333332000330','0003333330000210','0003333331000000','0023333332000000','0032023332000000','0010033321020000','0000133301120000','1101333212320000','2223333213320000','2233333100200000','2233333000000000','0233330000000000','0013320000000000','0003311100000000','0002311320000000','0000321330000000','0000021130000000'},
+  },
+  decay={
+   start={'0001110022110000','0133321221000000','3210123321001221','1322222101210000','0022212222100000'},
+   narrow={'000000000001111000000011111000000000000111000012222222100000000000','000000122222211000012332233221000000122210012223333220000000000001','000012233322000001211122233311000001111002332222233232000000000120','012222222332000001100000123300000000001221100000012333322111223100','121000000123322221000000002320000000001010000000123333323322221000','000000012333222100000001122332211111222100000000001122222222100000','000000000000000000000000123333323333220000000000000000000000000000','000000000000000000000000000122222221000000000000000000000000000000'},
+  },
+  mark={
+   omen={'00000000000000012211000000000000000000','00000000122210122000000000012210000000','00000012222000210001222210122222100000','00000110120000000000012222210000000000','00000101100000000000000121000000000200','01100000000000000002000000000000000120','12000000000000000013200000000000000122','22000011100000000122210000000000000222','22001222000000000002000000000000111222','11112221000000000001000000010001212212','00012221000000000000000000220022222010','00012222001210000000000112200112221000','00001201210222210000000000000022200000','00000000000012221000000000001221000000','00000000000012222211100000111000000000'},
+   active={'00000000002333321000000002222100000000','00000000233332000012221000333321000000','00000002101321001333331012333320000000','00011000023322112111123332211222001100','00230000131000000000002332100000000320','03310001100000000002000000000000000231','23320132000000000023100000000000000333','33311330000000000233210000110000120333','33313330022100000013000000030001313333','22223331230000000001000000230013333312','01033333330001000000000002311333333000','00023323332102321000001333333323331000','00003311233333333321000111033123310000','00000121000112332000000001210232000000','00000000000001233332110000001000000000'},
+   fade={'00000000122100000000000001221000000000','00000012320000221100000000222210000000','00000011200001100000000001231000000000','00000002000000000000012222112000000000','00000000000000000000001210000000000100','01100000000000000011000000000000000020','12000000000000000022000000000000000022','23000000000000000222200000000000000022','22100002000000000012000000010000010021','10000002000000000001000000021000120100','00000103200000000000000001220012310000','00000222322110000000000000000122210000','00000123311100000000000000000002200000','00000001110000001100000000000010000000','00000000000000012322100000000000000000'},
+  },
+ }
+ -- Sheet 12 breath art end
  local function breathCue(f,c,t,mouthX,mouthY,draw)
   if not c.left or t>=234 then return end
   local x=c.beamX or (c.dir<0 and c.right or c.left)
@@ -385,6 +415,164 @@ return function(C)
  local function rect(f,x,y,w,h,color)f.draws[#f.draws+1]={kind='rect',x=x,y=y,w=w,h=h,color=color}end
  local function text(f,x,y,label,color,size)f.draws[#f.draws+1]={kind='text',x=x,y=y,text=label,color=color,size=size or 12}end
  local hurt,warn=teal..'44',pale..'22'
+ -- Omens come before the lock or the tell and stay faint; afterglows follow the last hit tick
+ -- and fade out. Neither is drawn in the attack colour, and neither changes any hit.
+ local omenInk,fadeTeal,fadePurple=pale..'59','#8ee8e4','#dcaaf6'
+ local breathInk={rise={'#c9f7e2','#9bf0cb','#5fe3b0'},emit={'#b5fbd9','#4fe8ae','#12c98d'}}
+ local decayInk={'#c4f5df','#8de9c4','#58d6a8'}
+ local breathFade,boltFade,giantFade,rainFade=18,12,18,18
+ local function faded(base,q) return base..string.format('%02x',clamp(math.floor(200*q+.5),1,200)) end
+ dragon.vfxInks={omen={[omenInk]=true,['#82e7b4']=true},fade={[fadeTeal]=true,[fadePurple]=true}}
+ for _,ink in ipairs(breathInk.rise) do dragon.vfxInks.omen[ink]=true end
+ for _,ink in ipairs(decayInk) do dragon.vfxInks.fade[ink]=true end
+ -- Paints sheet rows on a 2 px grid; flip mirrors them, clipLeft/clipRight cut a repeated tile.
+ local function paintRows(f,rows,left,top,inks,flip,clipLeft,clipRight)
+  local n=#rows[1]
+  for iy,row in ipairs(rows) do
+   local ix=1
+   while ix<=n do
+    local ink=row:sub(ix,ix);local last=ix+1
+    while last<=n and row:sub(last,last)==ink do last=last+1 end
+    if ink~='0' then
+     local a,b=ix-1,last-1
+     if flip then a,b=n-b,n-a end
+     local x0,x1=left+a*2,left+b*2
+     if clipLeft then x0=math.max(x0,clipLeft) end
+     if clipRight then x1=math.min(x1,clipRight) end
+     if x1>x0 then rect(f,x0,top+(iy-1)*2,x1-x0,2,inks[tonumber(ink)]) end
+    end
+    ix=last
+   end
+  end
+ end
+ -- WD03 from sheet 12. Tell [48,90): the mouth lights and a faint mark sits at the locked landing;
+ -- the breath rises from t84. Active [90,234): mouth, a 16 px breath to the box, the falling column
+ -- and the dense mark; the whole floor end stays inside the 76 x 90 hit box.
+ -- Afterglow [234,252): the breath is drawn back toward the mouth and fades.
+ local function drawBreathArt(f,c,t,mouthX,mouthY)
+  if not c.left or t<c.move.lock or t>=234+breathFade then return end
+  local x=c.beamX or (c.dir<0 and c.right or c.left)
+  local art,inks,mark,reach
+  if t<90 then art,inks,mark,reach=breathArt.rise,breathInk.rise,'omen',clamp((t-83)/6,0,1)
+  elseif t<234 then art,inks,mark,reach=breathArt.emit,breathInk.emit,'active',1
+  else
+   local q=(234+breathFade-t)/breathFade
+   art,mark,reach=breathArt.decay,'fade',q
+   inks={faded(decayInk[1],q),faded(decayInk[2],q),faded(decayInk[3],q)}
+  end
+  paintRows(f,breathArt.mark[mark],x-38,450,inks)
+  if art.fall then paintRows(f,art.fall,x-16,390,inks) end
+  local left=x<mouthX
+  local start=art.start;local sw=#start[1]*2
+  paintRows(f,start,left and mouthX-sw or mouthX,mouthY-#start,inks,left)
+  -- The repeated breath runs from the end of the mouth piece to the near side of the box.
+  local from=mouthX+(left and -sw or sw)
+  local edge=x+(left and 38 or -38)
+  local to=from+(edge-from)*reach
+  if left and to<from or not left and to>from then
+   local tile=art.narrow;local tw=#tile[1]*2
+   local lo,hi=math.min(from,to),math.max(from,to)
+   for k=0,math.ceil((hi-lo)/tw)-1 do
+    local tl=left and from-(k+1)*tw or from+k*tw
+    paintRows(f,tile,tl,mouthY-8,inks,left,lo,hi)
+   end
+  end
+ end
+ local function forecastFloor(s,spec)
+  local a=s.actors[s.active]
+  if not a or a.hp<=0 then
+   a=nil
+   for _,b in ipairs(s.actors) do if b.hp>0 then a=b;break end end
+  end
+  local x=a and a.x or spec.center
+  local _,p=zone(s,x)
+  return x,p
+ end
+ -- WD04-WD07 omens and afterglows (DVALIN.md WD04-WD07).
+ local function moveVfx(layer,s,w,spec,c,mode,profile)
+  local m,t=c.move,c.tick
+  if m.kind=='bolts' then
+   -- Two lights gather at the chest until their pair leaves (t72, t108). Before the lock (t54)
+   -- faint dotted lines follow the paths the lock would choose.
+   if t<108 then
+    local r=math.floor(3+6*clamp(t/m.lock,0,1)+.5)
+    for _,dx in ipairs({-20,20}) do rect(layer,480+dx-r,210-r,r*2,r*2,omenInk) end
+   end
+   if t<m.lock then
+    local x,p=forecastFloor(s,spec)
+    for i,dx in ipairs({-20,20}) do
+     local goal=clamp(x+(i==1 and -38 or 38),p.x+20,p.x+p.w-20)
+     for n=2,10,2 do local q=n/10;rect(layer,480+dx+(goal-480-dx)*q-1,210+240*q-1,2,2,omenInk) end
+    end
+   end
+   -- Each pair's landing fades for 12 ticks after its last hit tick (132, 168): gone at t180.
+   if c.targets then
+    for _,impact in ipairs({132,168}) do
+     local age=t-impact
+     if age>=1 and age<=boltFade then
+      local q=(boltFade+1-age)/boltFade;local ink=faded(fadeTeal,q)
+      for _,x in ipairs(c.targets) do
+       local r=math.floor(10+10*(1-q)+.5)
+       rect(layer,x-r,474,r*2,4,ink);rect(layer,x-3,462-math.floor(8*(1-q)+.5),6,6,ink)
+      end
+     end
+    end
+   end
+  elseif m.kind=='floor' and t<m.lock then
+   -- Rising before the floor is chosen: wind rings widen above the body, over no floor.
+   for i=0,2 do
+    local k=((t+i*20)%60)/60;local half=math.floor(30+70*k+.5)
+    rect(layer,spec.center-half,math.floor(270-60*k+.5),half*2,2,omenInk)
+   end
+  elseif m.kind=='giant' then
+   if t<120 then
+    -- The light grows in front of the mouth to the 90 px orb thrown at t120, drifting over the
+    -- locked platform after t60; from the lock two edges spread from its centre to its ends.
+    local gx=spec.center
+    if c.center then gx=gx+(c.center-gx)*clamp((t-m.lock)/(120-m.lock),0,1) end
+    local size=math.floor(90*clamp(t/120,0,1)+.5)
+    local l,top,side=gx-size/2-4,206-size,size+8
+    rect(layer,l,top,side,2,omenInk);rect(layer,l,top+side-2,side,2,omenInk)
+    rect(layer,l,top+2,2,side-4,omenInk);rect(layer,l+side-2,top+2,2,side-4,omenInk)
+    if size>=12 then C.drawDvalinWeeklyArt(layer,gx,210,"orb",size,mode,profile,false) end
+    if c.left and t>=m.lock then
+     local k=clamp((t-m.lock)/(120-m.lock),0,1)
+     for _,edge in ipairs({c.left,c.right}) do rect(layer,c.center+(edge-c.center)*k-1,390,2,90,omenInk) end
+    end
+   elseif c.left and t>=192 and t<192+giantFade then
+    -- The outer ring unravels outward for 18 ticks (t192-210).
+    local q=(192+giantFade-t)/giantFade;local ink=faded(fadeTeal,q)
+    local half=(c.right-c.left)/2
+    for i=-3,3 do
+     local x=c.center+i*half/3*(1+.35*(1-q))
+     rect(layer,x-8,474-math.floor(10*(1-q)*math.abs(i)/3+.5),16,3,ink)
+    end
+   end
+  elseif m.kind=='rain' then
+   if t<m.lock then
+    -- A vortex overhead and three thin lines toward the points the lock would choose.
+    local x,p=forecastFloor(s,spec)
+    for i=0,2 do
+     local half=24+14*i;local dx=math.floor(6*math.sin(t/8+i*2)+.5)
+     rect(layer,spec.center-half+dx,150+6*i,half*2,2,omenInk)
+    end
+    for _,off in ipairs({-64,0,64}) do
+     local goal=clamp(x+off,p.x+28,p.x+p.w-28)
+     for n=1,11 do local q=n/12;rect(layer,spec.center+(goal-spec.center)*q-1,168+300*q-1,2,2,omenInk) end
+    end
+   elseif c.points then
+    -- Each drop leaves an 18-tick afterglow after its 12 hit ticks.
+    for i,x in ipairs(c.points) do
+     local age=t-(90+i*30+12)
+     if age>=0 and age<rainFade then
+      local q=(rainFade-age)/rainFade;local ink=faded(fadeTeal,q)
+      local half=math.floor(25-12*(1-q)+.5)
+      rect(layer,x-half,474,half*2,4,ink);rect(layer,x-2,474-math.floor(30*q+.5),4,math.floor(30*q+.5),ink)
+     end
+    end
+   end
+  end
+ end
  -- Pixels whose centre lies inside the capsule tested by C.hitFieldCapsule
  -- (segment left..right at height y). Equal neighbouring rows share a rectangle.
  local function capsuleFill(f,left,right,y,radius,color)
@@ -562,6 +750,7 @@ return function(C)
     end
     C.drawDvalinWeeklyArt(layer,headX,headY,'head',115,mode,profile,flip)
     if m.kind=='breath' then
+     drawBreathArt(foreground,c,t,headX+(flip and 38 or -38),headY-41)
      breathForecast(foreground,c,t,s,spec.center,rect)
      breathCue(foreground,c,t,headX+(flip and 38 or -38),headY-41,rect)
     end
@@ -621,6 +810,7 @@ return function(C)
      end
     end
    end
+   moveVfx(layer,s,w,spec,c,mode,profile)
    for _,ball in pairs(c.bolts)do if ball.lastTick==t then
     -- The area hit on this tick, with the orb (18 px, facing its travel) centred inside it.
     boltFill(layer,ball.fromX,ball.fromY,ball.x,ball.y,hurt)
@@ -640,6 +830,12 @@ return function(C)
    if w.hazard.live then rect(layer,floor.x,476,floor.w,4,purple)
    else for x=floor.x+4,floor.x+floor.w-8,20 do rect(layer,x,476,12,4,purple..'66')end end
    text(layer,floor.x+floor.w/2,464,w.hazard.live and '危険な床' or '亀裂・再予告',purple)
+  end
+  if w.hazardFade and not(c and c.move.kind=='exposure')then
+   -- The crack closes from both ends over 18 ticks after the floor's last tested tick.
+   local floor=spec.platforms[w.hazardFade.zone];local q=w.hazardFade.ticks/hazardFade
+   local inset=math.floor(floor.w/2*(1-q)+.5)
+   for x=floor.x+4+inset,floor.x+floor.w-8-inset,20 do rect(layer,x,476,12,4,faded(fadePurple,q))end
   end
   local draws={};local prefix=#(f.storyPortals or {})*4
   for i=1,prefix do draws[#draws+1]=f.draws[i] end
