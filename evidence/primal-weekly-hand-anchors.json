@@ -1,0 +1,467 @@
+{
+ "source": "assets/primal-weekly-poses-source-v1.png",
+ "cell": 362,
+ "pivot": [
+  196,
+  334
+ ],
+ "note": "sigil orb centres in cell px (orange=left hand, violet=right hand); swords are held at these points. distance = drawn orb centre (raster, Lua legacy rect frames of all 17 cards) to sword grip, px, median/max per pose",
+ "anchors": {
+  "ready": {
+   "number": 1,
+   "orange": [
+    70.6,
+    125.8
+   ],
+   "violet": [
+    249.4,
+    201.3
+   ]
+  },
+  "swing": {
+   "number": 2,
+   "orange": [
+    52.9,
+    184.7
+   ],
+   "violet": [
+    299.5,
+    176.5
+   ]
+  },
+  "raise": {
+   "number": 3,
+   "orange": [
+    77.8,
+    95.3
+   ],
+   "violet": [
+    285.5,
+    131.5
+   ]
+  },
+  "thrust": {
+   "number": 4,
+   "orange": [
+    29.3,
+    170.8
+   ],
+   "violet": [
+    302.4,
+    180.8
+   ]
+  },
+  "spread": {
+   "number": 5,
+   "orange": [
+    57.6,
+    159.4
+   ],
+   "violet": [
+    305.5,
+    161.4
+   ]
+  },
+  "cross": {
+   "number": 6,
+   "orange": [
+    100.8,
+    156.2
+   ],
+   "violet": [
+    188.5,
+    171.2
+   ]
+  },
+  "wings": {
+   "number": 7,
+   "orange": [
+    41.4,
+    165.5
+   ],
+   "violet": [
+    320.3,
+    166.4
+   ]
+  },
+  "mist": {
+   "number": 8,
+   "orange": [
+    80.6,
+    158.7
+   ],
+   "violet": [
+    275.6,
+    166.4
+   ]
+  },
+  "join": {
+   "number": 9,
+   "orange": [
+    136.3,
+    168.0
+   ],
+   "violet": [
+    180.9,
+    169.3
+   ]
+  },
+  "swallow": {
+   "number": 10,
+   "orange": [
+    71.3,
+    130.8
+   ],
+   "violet": [
+    273.6,
+    181.0
+   ]
+  },
+  "collapse": {
+   "number": 11,
+   "orange": [
+    45.5,
+    282.9
+   ],
+   "violet": [
+    223.1,
+    276.8
+   ]
+  },
+  "rise": {
+   "number": 12,
+   "orange": [
+    75.4,
+    161.4
+   ],
+   "violet": [
+    274.6,
+    182.4
+   ]
+  }
+ },
+ "before": {
+  "ready": {
+   "orange": {
+    "n": 153,
+    "median": 87.6,
+    "max": 88.5
+   },
+   "violet": {
+    "n": 52,
+    "median": 23.9,
+    "max": 23.9
+   },
+   "samples": 153,
+   "detectMax": 3.4
+  },
+  "swing": {
+   "orange": {
+    "n": 59,
+    "median": 61.7,
+    "max": 63.6
+   },
+   "violet": {
+    "n": 38,
+    "median": 72.9,
+    "max": 73.7
+   },
+   "samples": 59,
+   "detectMax": 3.0
+  },
+  "raise": {
+   "orange": {
+    "n": 50,
+    "median": 114.4,
+    "max": 115.5
+   },
+   "violet": {
+    "n": 19,
+    "median": 102.7,
+    "max": 102.9
+   },
+   "samples": 50,
+   "detectMax": 3.6
+  },
+  "thrust": {
+   "orange": {
+    "n": 102,
+    "median": 89.6,
+    "max": 93.9
+   },
+   "violet": {
+    "n": 11,
+    "median": 72.6,
+    "max": 72.9
+   },
+   "samples": 102,
+   "detectMax": 1.1
+  },
+  "spread": {
+   "orange": {
+    "n": 64,
+    "median": 71.8,
+    "max": 76.9
+   },
+   "violet": {
+    "n": 30,
+    "median": 88.3,
+    "max": 88.5
+   },
+   "samples": 64,
+   "detectMax": 1.7
+  },
+  "cross": {
+   "orange": {
+    "n": 5,
+    "median": 51.6,
+    "max": 55.0
+   },
+   "violet": {
+    "n": 5,
+    "median": 73.7,
+    "max": 81.9
+   },
+   "samples": 5,
+   "detectMax": 2.0
+  },
+  "wings": {
+   "orange": {
+    "n": 110,
+    "median": 80.9,
+    "max": 83.1
+   },
+   "violet": {
+    "n": 110,
+    "median": 96.4,
+    "max": 96.9
+   },
+   "samples": 110,
+   "detectMax": 2.6
+  },
+  "mist": {
+   "orange": {
+    "n": 24,
+    "median": 57.5,
+    "max": 58.4
+   },
+   "violet": {
+    "n": 18,
+    "median": 67.0,
+    "max": 67.2
+   },
+   "samples": 24,
+   "detectMax": 2.5
+  },
+  "join": {
+   "orange": {
+    "n": 16,
+    "median": 45.3,
+    "max": 46.3
+   },
+   "violet": {
+    "n": 8,
+    "median": 84.4,
+    "max": 84.4
+   },
+   "samples": 16,
+   "detectMax": 3.4
+  },
+  "swallow": {
+   "orange": {
+    "n": 65,
+    "median": 81.7,
+    "max": 81.7
+   },
+   "violet": {
+    "n": 65,
+    "median": 53.1,
+    "max": 53.1
+   },
+   "samples": 65,
+   "detectMax": 4.3
+  },
+  "collapse": {
+   "orange": {
+    "n": 45,
+    "median": 79.0,
+    "max": 99.7
+   },
+   "violet": null,
+   "samples": 45,
+   "detectMax": 1.7
+  },
+  "rise": {
+   "orange": {
+    "n": 5,
+    "median": 75.7,
+    "max": 87.0
+   },
+   "violet": null,
+   "samples": 5,
+   "detectMax": 4.0
+  }
+ },
+ "after": {
+  "ready": {
+   "orange": {
+    "n": 153,
+    "median": 3.0,
+    "max": 3.4
+   },
+   "violet": {
+    "n": 52,
+    "median": 0.6,
+    "max": 0.8
+   },
+   "samples": 153,
+   "detectMax": 3.4
+  },
+  "swing": {
+   "orange": {
+    "n": 59,
+    "median": 1.2,
+    "max": 3.0
+   },
+   "violet": {
+    "n": 38,
+    "median": 1.2,
+    "max": 1.6
+   },
+   "samples": 59,
+   "detectMax": 3.0
+  },
+  "raise": {
+   "orange": {
+    "n": 50,
+    "median": 1.9,
+    "max": 3.6
+   },
+   "violet": {
+    "n": 19,
+    "median": 2.4,
+    "max": 2.7
+   },
+   "samples": 50,
+   "detectMax": 3.6
+  },
+  "thrust": {
+   "orange": {
+    "n": 102,
+    "median": 0.4,
+    "max": 0.8
+   },
+   "violet": {
+    "n": 11,
+    "median": 0.3,
+    "max": 0.5
+   },
+   "samples": 102,
+   "detectMax": 1.1
+  },
+  "spread": {
+   "orange": {
+    "n": 64,
+    "median": 1.1,
+    "max": 1.7
+   },
+   "violet": {
+    "n": 30,
+    "median": 1.3,
+    "max": 1.5
+   },
+   "samples": 64,
+   "detectMax": 1.7
+  },
+  "cross": {
+   "orange": {
+    "n": 5,
+    "median": 0.8,
+    "max": 1.0
+   },
+   "violet": {
+    "n": 5,
+    "median": 1.6,
+    "max": 2.0
+   },
+   "samples": 5,
+   "detectMax": 2.0
+  },
+  "wings": {
+   "orange": {
+    "n": 110,
+    "median": 0.6,
+    "max": 2.6
+   },
+   "violet": {
+    "n": 110,
+    "median": 1.8,
+    "max": 1.9
+   },
+   "samples": 110,
+   "detectMax": 2.6
+  },
+  "mist": {
+   "orange": {
+    "n": 24,
+    "median": 2.5,
+    "max": 2.5
+   },
+   "violet": {
+    "n": 18,
+    "median": 2.0,
+    "max": 2.0
+   },
+   "samples": 24,
+   "detectMax": 2.5
+  },
+  "join": {
+   "orange": {
+    "n": 16,
+    "median": 0.5,
+    "max": 2.8
+   },
+   "violet": {
+    "n": 8,
+    "median": 3.1,
+    "max": 3.1
+   },
+   "samples": 16,
+   "detectMax": 3.4
+  },
+  "swallow": {
+   "orange": {
+    "n": 65,
+    "median": 4.3,
+    "max": 4.3
+   },
+   "violet": {
+    "n": 65,
+    "median": 1.1,
+    "max": 1.1
+   },
+   "samples": 65,
+   "detectMax": 4.3
+  },
+  "collapse": {
+   "orange": {
+    "n": 45,
+    "median": 0.4,
+    "max": 0.6
+   },
+   "violet": null,
+   "samples": 45,
+   "detectMax": 1.7
+  },
+  "rise": {
+   "orange": {
+    "n": 5,
+    "median": 3.4,
+    "max": 4.0
+   },
+   "violet": null,
+   "samples": 5,
+   "detectMax": 4.0
+  }
+ }
+}
