@@ -68,6 +68,19 @@ BOSSES = {
         accents=[],
         speck=16,
     ),
+    'childe': dict(
+        idle='childe-idle-sprites.json',
+        grid=(3, 2),
+        # Order-31 sheet: the water bow is part of every cell.  P1 (human form) only; P2 keeps the
+        # weaponless idle and P3 the foul legacy body.
+        poses=['bow-ready', 'bow-raise', 'bow-draw', 'bow-loose', 'bow-redraw', 'bow-lower'],
+        # The idle is the same standing figure without the bow; the bow hangs below the hair line.
+        reference=['bow-ready'],
+        airborne=[],
+        accents=[],
+        # The red scarf and its crimson tips must survive the key.
+        key='connected',
+    ),
 }
 
 
