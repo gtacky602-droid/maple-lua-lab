@@ -47,15 +47,22 @@ BOSSES = {
         fitCells=True,
     ),
     'heretic': dict(
-        idle='heretic-weekly-idle-sprites-v1.json',
         grid=(3, 3),
-        poses=['palm', 'direct', 'fist', 'spread', 'throw', 'raise', 'hold', 'collapse', 'rise'],
-        # The current idle is the open-palm pose of the same character.
-        reference=['palm'],
+        # Order-45 sheet (6-head redraw, 2026-12-12).  The first cell is the new idle and replaces the
+        # old idle; every cell faces right.  raise is one arm held high (掲げる) and replaces the old
+        # sword-raise and model-hold cells.
+        poses=['idle', 'palm', 'direct', 'fist', 'spread', 'throw', 'raise', 'collapse', 'rise'],
+        reference=['idle'],
+        # Hair top to sole of the idle is drawn at the Childe/Signora height (112 and 120 px): 116 px.
+        # weekly-heretic.lua draws every pose at its legacy height.
+        metric='target',
+        target=dict(drawPx=116, drawPerLegacy=1),
         airborne=['throw'],
         accents=[],
+        # The crimson and blue hair tips must survive the key.
         key='connected',
         airborneAnchor='bbox',
+        fitCells=True,
     ),
     'azhdaha': dict(
         idle='azhdaha-idle-sprites.json',
