@@ -592,16 +592,11 @@
     },
     {
       "id": "ronova",
-      "name": "ロノヴァ（浮遊待機候補）",
+      "name": "ロノヴァ（新頭身・浮遊待機・順47、翼は絵に含む）",
       "file": "ronova-idle-right-sprites-v1.json",
       "leftFile": "ronova-idle-left-sprites-v1.json",
-      "height": 144,
-      "mapHover": 17.6,
-      "rear": {
-        "file": "ronova-wings-sprites-v1.json",
-        "height": 112,
-        "bottom": -98
-      }
+      "height": 120,
+      "mapHover": 17.6
     },
     {
       "id": "anemo",

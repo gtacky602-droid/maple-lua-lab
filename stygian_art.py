@@ -23,10 +23,10 @@ def stygian_parts(root):
         # Idle plus the seven order-36 key poses (tools/build_stygian_rerir_poses.py).
         'Rerir': {kind:facings(f'rerir-{kind}-{{side}}-sprites-v1.json')
                   for kind in ('idle','claw-raise','claw-strike','kick','lunge','spear','slam','orb')},
-        # Idle plus the seven order-37 key poses (tools/build_stygian_ronova_poses.py); the wings stay one layer.
+        # The nine order-47 drawings of the redrawn Ronova (tools/build_stygian_ronova_poses.py): the idle is
+        # the reference and the red wings are drawn on her back, so no separate wing layer is loaded.
         'Ronova': {kind:facings(f'ronova-{kind}-{{side}}-sprites-v1.json')
-                   for kind in ('idle','palm-down','sweep','floor-cut','point','open','close','float')}
-                  | {'wings':'ronova-wings-sprites-v1.json'},
+                   for kind in ('idle','palm-down','sweep','floor-cut','point','open','close','float','kneel')},
         'Farka': {side:layer['body'] for side,layer in farka['facings'].items()} | {'sword':farka['sword']['file']},
     }
 

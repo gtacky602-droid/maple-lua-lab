@@ -13,7 +13,7 @@ const cases={
  'xbalanque-guard':{prefix:'xbalanque-guard',height:84,node:'natlan-solar-court',background:'xbalanque-court-background-v1.png'},
  'xbalanque-punch':{prefix:'xbalanque-punch',height:84,node:'natlan-solar-court',background:'xbalanque-court-background-v1.png'},
  rerir:{prefix:'rerir-idle',height:144,node:'nod-field',background:'nodkrai-background-v1.png'},
- ronova:{prefix:'ronova-idle',height:144,node:'snezhnaya-field',background:'snezhnaya-background-v1.png',hover:17.6},
+ ronova:{prefix:'ronova-idle',sheet:'ronova-poses',height:120,node:'snezhnaya-field',background:'snezhnaya-background-v1.png',hover:17.6},
 };
 const ids=process.argv.slice(2);
 const selected=ids.length?Object.entries(cases).filter(([id])=>ids.includes(id)):Object.entries(cases);
@@ -27,7 +27,8 @@ try{
   await page.goto(new URL(`bosses-art.html?q=${id}`,base).href);
   await page.waitForFunction(()=>window.charactersGallery?.ready);
   assert.equal(await page.evaluate(()=>window.charactersGallery.visibleCount),1);
-  const wing=id==='ronova'&&JSON.parse(await fs.readFile('assets/ronova-wings-sprites-v1.json','utf8'));
+  // The redrawn Ronova (order-47) carries her wings in the drawing: no separate rear wing layer.
+  const wing=false;
   const directions=[];
   for(const side of ['right','left']){
    const encoding=JSON.parse(await fs.readFile(`assets/${prefix}-${side}-sprites-v1.json`,'utf8'));
@@ -36,6 +37,7 @@ try{
     await page.selectOption('#profile',profile);
     const sprite=await page.evaluate(id=>window.charactersGallery.dimensions.find(d=>d.id===id),id);
     assert.equal(sprite.source,image(side));
+    if(id==='ronova')assert.equal(sprite.rearSource,undefined);
     assert.equal(sprite.h,displayHeight);
     assert(Math.abs(sprite.w/sprite.h-sprite.ratio)<1e-9);
     const {height,colors,runs}=encoding.profiles[profile];

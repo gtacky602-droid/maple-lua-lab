@@ -256,15 +256,18 @@ return function(C,G,M)
    end
   end
  end
--- Key pose for each card stage (docs/stygian-motion-v1/RONOVA.md P-keys; order-37 sheet).
+-- Key pose for each card stage (docs/stygian-motion-v1/RONOVA.md P-keys; order-47 sheet, the redrawn
+ -- six-heads-tall Ronova with the wings drawn on her back).
  -- Early recoveries (RN03/RN06/RN12) move c.recover, so the closing hand is timed from it.
  local function shotAt(c,t,length)
   for _,w in ipairs(c.data.active_windows) do
    if t>=w[1] and t<w[1]+length then return true end
   end
  end
- local function keyPose(r,c)
-  if not c or r.status=='clear' then return 'idle' end
+ local function keyPose(r,c,down)
+  -- One knee down for the defeat and the RN09 settle after the final verdict; RN12 floats instead.
+  if r.status=='clear' or c and c.key=='RN08' and down>=.5 then return 'kneel' end
+  if not c then return 'idle' end
   local t,k,back=c.t,c.key,c.recover
   if k=='RN01' then
    if t<48 then return 'close' end
@@ -303,10 +306,6 @@ return function(C,G,M)
   end
   return 'idle'
  end
- -- Face (wing root) offset of each pose from the retained idle, display px for the right facing
- -- (evidence/ronova-stygian-pose-audit.json wingShift).
- local wingShift={idle={0,0},['palm-down']={-1,-1},sweep={-1,-1},['floor-cut']={-1,-1},point={-2,-1},
-  open={-2,-1},close={-1,-1},float={2,-15}}
  return function(f,s,r,spec,mode,profile)
   local v,b,c=f.endgameRun,r.boss,r.cast
   local p=c and M.progress(s,c)
@@ -334,7 +333,6 @@ return function(C,G,M)
   local rect=painter(back,s.camera)
   local inFinale=c and c.key=='RN08'
   local wind,hit,settle=C.stygianBeat(c and c.t,c and c.data.active_windows,c and c.recover)
-  local _,wingHit,wingSettle=C.stygianBeat(c and math.max(0,c.t-5),c and c.data.active_windows,c and c.recover)
   local ease=C.stygianEase
   local down=0
   if v.pose then
@@ -352,27 +350,16 @@ return function(C,G,M)
   local y=b.y-spec.arena.unit*hover+math.sin(r.age/15)*3*(1-down)
   local art=C.stygianRonovaArt
   local direction=b.dir<0 and 'left' or 'right'
-  local kind=keyPose(r,c)
+  local kind=keyPose(r,c,down)
   v.bodyPose=kind
-  local shift=wingShift[kind]
-  local wingX,wingY=b.x-s.camera+b.dir*shift[1],y+shift[2]
-  if r.age==0 and not c and down==0 then
-   C.drawFieldDisplayArt(back,art.wings,wingX,wingY-98,112,mode,profile,false)
-  else
-   local fold=.66*down+.38*wingSettle
-   local function wingPose(u,v)
-    local side=(u-.5)*2
-    local tip=math.abs(side)^1.3
-    local beat=math.sin(r.age/12+v*1.9)
-    return side*tip*(14*wind+25*wingHit-16*fold+4*beat),
-           tip*(12*wind-13*wingHit+16*fold)+side*tip*(wingHit*5-beat*2)
-   end
-   C.drawBossPose(back,art.wings,wingX,wingY-98+16*down,112-16*down,
-                  mode,profile,wingPose,1-.32*down,3)
-  end
+  -- The order-47 drawings carry the red wings on her back, so the separate wing layer
+  -- (ronova-wings-sprites-v1.json) is not drawn: the drawn wings are the only wings.
   local lean=b.dir*(-11*wind+9*hit+11*settle+9*down)
   local dip=8*wind+7*hit+8*settle+16*down
-  if kind~='idle' then
+  if kind=='kneel' then
+   -- The kneel is drawn low; no extra sink or lean.
+   lean,dip=0,0
+  elseif kind~='idle' then
    -- The drawn key pose carries the gesture; only the RN09 settle still sinks the body.
    lean,dip=b.dir*9*down,16*down
   end
