@@ -18,6 +18,60 @@ return function(C,G,M)
    rect(x+math.cos(angle)*rx,y+math.sin(angle)*ry,5,i%5==0 and 6 or 3,color,alpha)
   end
  end
+ -- Key pose for each card stage (docs/stygian-motion-v1/RERIR.md P-keys; order-36 sheet).
+ local function strikeAt(c,t,length,from,to)
+  for _,w in ipairs(c.windows) do
+   if not w.shot and w.sequence>=(from or 1) and w.sequence<=(to or 99) and t>=w.first and t<w.first+length then return true end
+  end
+ end
+ local function keyPose(c,clear)
+  if clear or not c or c.lamp then return 'idle' end
+  local t,k=c.t,c.key
+  if k=='RR01' then
+   if t<18 then return 'idle' end
+   if t<84 then return 'claw-raise' end
+   if t<138 then return strikeAt(c,t,12,1,3) and 'claw-strike' or 'claw-raise' end
+   return t<198 and 'kick' or 'idle'
+  elseif k=='RR02' then
+   return t<54 and 'claw-raise' or t<96 and 'lunge' or 'idle'
+  elseif k=='RR03' then
+   if t<24 then return 'idle' end
+   if t<192 then
+    for _,w in ipairs(c.windows) do if t>=w.first and t<w.first+12 then return 'claw-strike' end end
+    return 'orb'
+   end
+   return 'idle'
+  elseif k=='RR04' then
+   return t<24 and 'idle' or t<66 and 'claw-raise' or t<84 and 'slam' or t<228 and 'orb' or 'idle'
+  elseif k=='RR05' then
+   return t<84 and 'idle' or t<132 and 'claw-raise' or t<144 and 'kick' or 'idle'
+  elseif k=='RR06' then
+   return t>=24 and t<156 and 'spear' or 'idle'
+  elseif k=='RR07' then
+   return t>=30 and t<120 and 'spear' or 'idle'
+  elseif k=='RR08' and c.variant=='B' then
+   if t<60 then return 'orb' end
+   if t<72 then return 'claw-strike' end
+   if t<132 then return 'orb' end
+   if t<258 then return strikeAt(c,t,24) and 'slam' or 'claw-raise' end
+   return 'idle'
+  elseif k=='RR08' then
+   return t<174 and 'orb' or t<210 and 'claw-raise' or t<240 and 'lunge' or 'idle'
+  elseif c.path then
+   -- The falling bands use fixed columns on either side, so no forward strike while hovering.
+   if t<960 then return 'orb' end
+   return t<1050 and 'spear' or t<1080 and 'slam' or 'idle'
+  elseif k=='RR10' then
+   return t<108 and 'idle' or t<150 and 'claw-raise' or t<162 and 'slam' or 'idle'
+  elseif k=='RR11' then
+   if t<24 then return 'idle' end
+   if t<216 then return t>=60 and strikeAt(c,t,36) and 'slam' or 'claw-raise' end
+   return c.variant=='first_after_fog' and t<288 and 'orb' or 'idle'
+  elseif k=='RR12' then
+   return t<36 and 'orb' or 'idle'
+  end
+  return 'idle'
+ end
  local function actionPose(rect,b,c,stage)
   local armed=stage==2
   local active=false
@@ -324,6 +378,11 @@ return function(C,G,M)
   local lunge=run.stage==1 and 24 or 18
   local lean=b.dir*(-15*wind+lunge*hit+12*settle+5*(index%2)*hit)
   local dip=wind*(stalking and 23 or 13)+11*hit+20*settle+(clear and 13 or 0)
+  local kind=keyPose(c,clear)
+  if kind~='idle' then
+   -- The drawn key pose carries the lean and the crouch; only the cloak keeps moving.
+   lean,dip=0,0
+  end
   local function huntPose(u,v)
    local upper=(1-v)^1.25
    local side=(u-.5)*2
@@ -331,13 +390,16 @@ return function(C,G,M)
    return lean*upper+b.dir*hem*(cloak*5-18*hit-12*settle),
           dip*math.min(1,(1-v)/.66)-hem*(cloak*3+8*hit)
   end
-  local art=C.stygianRerirArt[side]
+  local art=C.stygianRerirArt[kind][side]
+  local height=art.profiles.legacy.height
+  v.pose=kind
   if run.age==0 and not c and not clear then
-   C.drawFieldDisplayArt(back,art,b.x-s.camera,b.y,144,mode,profile,false,nil,nil,opacity)
+   C.drawFieldDisplayArt(back,art,b.x-s.camera,b.y,height,mode,profile,false,nil,nil,opacity)
   else
-   C.drawBossPose(back,art,b.x-s.camera,b.y,144,mode,profile,huntPose,opacity,3)
+   C.drawBossPose(back,art,b.x-s.camera,b.y,height,mode,profile,huntPose,opacity,3)
   end
-  if not clear then actionPose(rect,b,c,run.stage) end
+  -- The line claws and spear stand in for the idle drawing only; key poses draw their own.
+  if not clear and kind=='idle' then actionPose(rect,b,c,run.stage) end
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws)
   f.draws=back.draws
   if c then
