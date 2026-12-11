@@ -3,8 +3,7 @@ import {poseChunks,editModule,replaceOnce} from './weekly-pose-sheet.mjs';
 
 // Key poses of Azhdaha (#542) and the narwhal's phantom (#548) for the packed stage. Each pose
 // function is copied from main unchanged; only the body draw of the packed module is replaced.
-// h48c32 only (h32c16 points at it): the native view draws these bodies from h48c32, and the
-// packed Azhdaha's warped casts resample whatever grid they get to 128 px. The packed Azhdaha has
+// The phantom stores h48c32 only (h32c16 points at it); Azhdaha stores both (see below). The packed Azhdaha has
 // no element seams, so main's per-pose seam table is not needed. Hit timing, zones and damage are
 // not touched.
 
@@ -25,7 +24,9 @@ const reference=(source,anchor,table,poses)=>{
 
 // ---- Azhdaha (MapleLogic010, modules["weekly-azhdaha"]): P=controller, drawBody(x,y,h,...) ----
 export const AZHDAHA_POSES=['shoulder','hip','coil','tail','horn','brow','recoil','brace'];
-export const azhdahaPoseChunks=lab=>poseChunks(lab,'azhdahaWeeklyPoseArt',files('azhdaha-weekly',AZHDAHA_POSES),-44701,{h32:false});
+// Azhdaha keeps h32c16: the packed warped casts (castArt) resample the h32c16 grid, 16 colours like
+// the idle's; resampling the 32-colour h48c32 instead raised WZ02's foreground past one grid step.
+export const azhdahaPoseChunks=lab=>poseChunks(lab,'azhdahaWeeklyPoseArt',files('azhdaha-weekly',AZHDAHA_POSES),-44701);
 export const installAzhdahaPoseReference=source=>reference(source,'refs[507]={["idle"]=art[771]}\n','azhdahaWeeklyPoseArt',AZHDAHA_POSES);
 export function installAzhdahaPoseController(source,canonical){
   const helper=cut(canonical,' local function bodyPose(c)\n',' boss.bodyPose=bodyPose\n');
