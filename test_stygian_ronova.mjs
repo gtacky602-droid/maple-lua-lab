@@ -77,7 +77,8 @@ try{
     }
     priorTick=v.tick;
     d.lifeMin=Math.min(d.lifeMin,v.life);d.lifeMax=Math.max(d.lifeMax,v.life);
-    d.wing||=f.draws.some(p=>p.source==='ronova-wings-source-v1.png');
+    // The order-47 drawings carry the wings: the body comes from the pose atlas and no rear wing layer is drawn.
+    d.wing||=f.draws.some(p=>p.source?.startsWith('ronova-poses-'))&&!f.draws.some(p=>p.source==='ronova-wings-source-v1.png');
     for(const e of Object.values(f.events||{})){
      if(marked.has(e.seq))continue;
      marked.add(e.seq);
@@ -150,8 +151,8 @@ try{
  const original=await frame(),png=await capture('gate');
  assert.equal(original.endgameRun.card,'RN08');
  assert.equal(original.endgameRun.gate.inside,!spendLamp);
- assert.ok(original.draws.some(d=>d.source?.startsWith('ronova-idle-')));
- assert.ok(original.draws.filter(d=>d.source==='ronova-wings-source-v1.png').length>1);
+ assert.ok(original.draws.some(d=>d.source?.startsWith('ronova-poses-')));
+ assert.ok(!original.draws.some(d=>d.source==='ronova-wings-source-v1.png'));
  await page.locator('#renderMode').selectOption('rect');
  await page.locator('#packRectArt').uncheck();
  await wait(n=>window.lab.frame.commands>n*5,original.commands);
