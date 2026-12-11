@@ -62,6 +62,8 @@ BOSSES = {
         reference=['horn', 'brace'],
         metric='feet',
         liftedFoot=['coil'],
+        # Drawn at legacy*(176*3.34)/220 above floorY 480 in a 540 px view (weekly-azhdaha.lua).
+        fit=dict(floorY=480, margin=2, drawPerLegacy=176 * 3.34 / 220),
         airborne=[],
         accents=[],
         speck=16,
@@ -189,6 +191,14 @@ def measure(boss, sheet):
         reference = [floors[cells[p]['row']] - cells[p]['top'] for p in cfg['reference']]
         sheet_body = sum(reference) / len(reference)
         scale = idle['bodyDisplayPx'] / sheet_body
+    fit = cfg.get('fit')
+    if fit:
+        # The arena draws legacy*drawPerLegacy px above floorY.  Shrink every pose by one factor so the
+        # tallest one (leaf tips included) stays margin px inside the top of the 540 px view.
+        tallest = max(floors[c['row']] - c['top'] for c in cells.values())
+        room = (fit['floorY'] - fit['margin']) / fit['drawPerLegacy']
+        fit = dict(fit, matchedScale=scale, factor=min(1, room / (tallest * scale)))
+        scale *= fit['factor']
     poses = {}
     for pose, c in cells.items():
         floor = floors[c['row']]
@@ -221,7 +231,8 @@ def measure(boss, sheet):
     audit = dict(sheet=Path(sheet).name, sheetSha256=sha(sheet), source=name, sourceSha256=sha(ASSETS / name),
                  key=dict(backgroundMagenta=BACKGROUND, spillLimit=SPILL, edgeWidth=EDGE, **stats),
                  idle=idle, floors={str(k): v for k, v in sorted(floors.items())},
-                 referencePoses=cfg['reference'], referenceMetric=cfg.get('metric', 'height'), sheetBodyPx=sheet_body, displayPerSheetPx=scale,
+                 referencePoses=cfg['reference'], referenceMetric=cfg.get('metric', 'height'), sheetBodyPx=sheet_body,
+                 fit=fit, displayPerSheetPx=scale,
                  poses=poses)
     if cfg.get('staff'):
         audit['staff'] = staff_source(boss)

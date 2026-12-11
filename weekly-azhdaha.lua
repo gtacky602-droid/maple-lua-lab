@@ -10,10 +10,21 @@ return function(C)
   electro={{3,0,2},{2,1,2},{1,2,3},{2,3,2},{1,4,2},{0,5,2}},
   cryo={{2,0,1},{1,1,3},{0,2,5},{1,3,3},{2,4,1},{2,5,1}},
  }
- local bodySeams={
-  {{.49,.57,3},{.60,.52,3},{.69,.58,2.5}}, -- Back plates
-  {{.84,.31,3},{.86,.47,3},{.81,.63,2.5}}, -- Tail trunk
+ -- Element seams per key pose: {back ridge, tail trunk}, each {u,v,size} on the pose's box.
+ -- Points were read off the order-30 sheet at the same places as the idle's old seams.
+ local poseSeams={
+  shoulder={{{0.463,0.520,3},{0.590,0.489,3},{0.692,0.550,2.5}},{{0.824,0.109,3},{0.863,0.383,3},{0.896,0.626,2.5}}},
+  hip={{{0.379,0.555,3},{0.512,0.477,3},{0.621,0.539,2.5}},{{0.820,0.056,3},{0.852,0.336,3},{0.876,0.617,2.5}}},
+  coil={{{0.457,0.503,3},{0.587,0.429,3},{0.703,0.488,2.5}},{{0.806,0.178,3},{0.845,0.399,3},{0.884,0.636,2.5}}},
+  tail={{{0.400,0.631,3},{0.546,0.567,3},{0.667,0.606,2.5}},{{0.825,0.271,3},{0.886,0.451,3},{0.874,0.631,2.5}}},
+  horn={{{0.512,0.618,3},{0.646,0.516,3},{0.756,0.560,2.5}},{{0.841,0.297,3},{0.902,0.531,3},{0.927,0.735,2.5}}},
+  brow={{{0.506,0.617,3},{0.642,0.515,3},{0.765,0.558,2.5}},{{0.840,0.295,3},{0.901,0.529,3},{0.938,0.734,2.5}}},
+  recoil={{{0.460,0.531,3},{0.614,0.472,3},{0.729,0.531,2.5}},{{0.844,0.297,3},{0.908,0.516,3},{0.946,0.706,2.5}}},
+  brace={{{0.482,0.618,3},{0.614,0.531,3},{0.747,0.560,2.5}},{{0.831,0.297,3},{0.916,0.501,3},{0.940,0.706,2.5}}},
  }
+ -- The key poses are drawn at 0.66 of the idle's scale so the raised tree stays on screen
+ -- (evidence/azhdaha-weekly-pose-audit.json fit.factor); the seam icons shrink with them.
+ local seamScale=.66
  local options={{'pyro','cryo'},{'pyro','electro'},{'hydro','cryo'},{'hydro','electro'}}
  local firstMoves={WZ01=true,WZ02=true,WZ07=true,WZ10=true}
  local secondMoves={WZ03=true,WZ04=true,WZ05=true,WZ06=true,WZ11=true,WZ12=true,WZ14=true}
@@ -527,8 +538,9 @@ return function(C)
  end
 
  -- Key poses from the order-30 sheet (evidence/azhdaha-weekly-pose-audit.json). Each sprite's legacy
- -- height is its height when the 220 px idle grid is drawn at 220 px (scale set by the planted-feet
- -- span) and its floor pivot is the sheet's ground line, so legacy*height/220 keeps one scale and floor.
+ -- height is its height when the 220 px idle grid is drawn at 220 px (planted-feet span of the idle,
+ -- then one 0.66 factor for every pose so the raised tree fits under the top of the view) and its
+ -- floor pivot is the sheet's ground line, so legacy*height/220 keeps one scale and floor.
  local function bodyPose(c)
   if not c then return 'brace' end
   local t,m,id=c.t,c.move,c.id
@@ -696,8 +708,6 @@ return function(C)
   elseif e.underground then
    rect(e.x-88,e.y-9,176,9,'#806859')
   else
-   -- Seams stay on the idle frame (same floor, anchor and scale), as before the key poses.
-   local art=C.azhdahaWeeklyArt.idle
    view.pose=bodyPose(c)
    local body=C.azhdahaWeeklyArt[view.pose]
    local flip=e.dir>0
@@ -711,11 +721,12 @@ return function(C)
    else
     C.drawFieldDisplayArt(layer,body,e.x-s.camera,e.y,bodyHeight,mode,profile,flip)
    end
-   local width=height*art.box[3]/art.box[4]
-   local anchor=art.anchorX or .5
+   -- Each pose carries its own back-ridge and tail-trunk seam points, on the drawn pose box.
+   local width=bodyHeight*body.box[3]/body.box[4]
+   local anchor=body.anchorX or .5
    local left=e.x-width*(flip and (1-anchor) or anchor)
-   local top=e.y-height
-   for i,spots in ipairs(bodySeams) do
+   local top=e.y-bodyHeight
+   for i,spots in ipairs(poseSeams[view.pose]) do
     local element=w.pair[i]
     local charging=c and c.infusion==element and i>=w.form
     if i<w.form or charging then
@@ -724,7 +735,7 @@ return function(C)
       local dx,dy=0,0
       if pose then dx,dy=pose(spot[1],spot[2]) end
       local x=left+(flip and (1-spot[1]) or spot[1])*width+(flip and -dx or dx)
-      seam(x,top+spot[2]*height+dy,spot[3]*height/176,element,opacity)
+      seam(x,top+spot[2]*bodyHeight+dy,spot[3]*height/176*seamScale,element,opacity)
      end
     end
    end
