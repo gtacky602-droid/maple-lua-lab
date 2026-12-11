@@ -2,118 +2,163 @@
   {
     "camera": 0,
     "profile": "legacy",
-    "visible": 3061,
+    "visible": 20833,
+    "colors": 32,
+    "plain": {
+      "json": 2624578,
+      "gzip": 307895
+    },
     "before": {
-      "json": 453727,
-      "gzip": 65280
+      "json": 566473,
+      "gzip": 183491
     },
     "after": {
-      "json": 148431,
-      "gzip": 48587
+      "json": 414593,
+      "gzip": 170988
     }
   },
   {
     "camera": 0,
     "profile": "h48c32",
-    "visible": 1851,
+    "visible": 12511,
+    "colors": 32,
+    "plain": {
+      "json": 1604412,
+      "gzip": 196174
+    },
     "before": {
-      "json": 275888,
-      "gzip": 37714
+      "json": 336907,
+      "gzip": 109347
     },
     "after": {
-      "json": 88166,
-      "gzip": 28894
+      "json": 245800,
+      "gzip": 102032
     }
   },
   {
     "camera": 0,
     "profile": "h32c16",
-    "visible": 1458,
+    "visible": 5676,
+    "colors": 16,
+    "plain": {
+      "json": 716722,
+      "gzip": 82402
+    },
     "before": {
-      "json": 200541,
-      "gzip": 28305
+      "json": 148861,
+      "gzip": 48008
     },
     "after": {
-      "json": 56744,
-      "gzip": 18888
+      "json": 105771,
+      "gzip": 44779
     }
   },
   {
     "camera": 80,
     "profile": "legacy",
-    "visible": 3012,
+    "visible": 20833,
+    "colors": 32,
+    "plain": {
+      "json": 2627533,
+      "gzip": 309061
+    },
     "before": {
-      "json": 447962,
-      "gzip": 64891
+      "json": 566471,
+      "gzip": 183489
     },
     "after": {
-      "json": 147508,
-      "gzip": 48214
+      "json": 414591,
+      "gzip": 170992
     }
   },
   {
     "camera": 80,
     "profile": "h48c32",
-    "visible": 1833,
+    "visible": 12511,
+    "colors": 32,
+    "plain": {
+      "json": 1605812,
+      "gzip": 196745
+    },
     "before": {
-      "json": 273555,
-      "gzip": 37622
+      "json": 336905,
+      "gzip": 109347
     },
     "after": {
-      "json": 87874,
-      "gzip": 28770
+      "json": 245798,
+      "gzip": 102012
     }
   },
   {
     "camera": 80,
     "profile": "h32c16",
-    "visible": 1466,
+    "visible": 5676,
+    "colors": 16,
+    "plain": {
+      "json": 717370,
+      "gzip": 82741
+    },
     "before": {
-      "json": 201432,
-      "gzip": 28326
+      "json": 148859,
+      "gzip": 48001
     },
     "after": {
-      "json": 57010,
-      "gzip": 18958
+      "json": 105769,
+      "gzip": 44772
     }
   },
   {
     "camera": 173,
     "profile": "legacy",
-    "visible": 2981,
+    "visible": 20660,
+    "colors": 32,
+    "plain": {
+      "json": 2608205,
+      "gzip": 305856
+    },
     "before": {
-      "json": 444213,
-      "gzip": 64014
+      "json": 562636,
+      "gzip": 182444
     },
     "after": {
-      "json": 146931,
-      "gzip": 47969
+      "json": 412024,
+      "gzip": 170027
     }
   },
   {
     "camera": 173,
     "profile": "h48c32",
-    "visible": 1818,
+    "visible": 12417,
+    "colors": 32,
+    "plain": {
+      "json": 1595081,
+      "gzip": 195756
+    },
     "before": {
-      "json": 271879,
-      "gzip": 37446
+      "json": 334919,
+      "gzip": 108801
     },
     "after": {
-      "json": 87616,
-      "gzip": 28668
+      "json": 244505,
+      "gzip": 101518
     }
   },
   {
     "camera": 173,
     "profile": "h32c16",
-    "visible": 1449,
+    "visible": 5629,
+    "colors": 16,
+    "plain": {
+      "json": 712267,
+      "gzip": 82050
+    },
     "before": {
-      "json": 199341,
-      "gzip": 27751
+      "json": 147880,
+      "gzip": 47750
     },
     "after": {
-      "json": 56599,
-      "gzip": 18828
+      "json": 105151,
+      "gzip": 44588
     }
   }
 ]

@@ -17,22 +17,22 @@
   "paired_electro_six_seconds": true,
   "only_manual_actor_collects": true,
   "art_heights": {
-    "upper": 1160,
-    "armored": 1160,
-    "trial": 1160,
-    "collapse": 1160
+    "upper": 475.311,
+    "armored": 298.180476,
+    "trial": 294.99138,
+    "collapse": 266.289516
   },
-  "upper_width": 1392.6417704011064,
-  "upper_extends_past_edges": true,
+  "upper_width": 663.8309746835442,
+  "upper_extends_past_edges": false,
   "machine_behind_party": true,
-  "upper_torso_ends_at_source_row": 737,
+  "upper_cut_at_source_row": 244,
   "upper_waist_y": 480,
   "floor_y": 480,
   "waist_clearance": 0,
   "waist_aligned_in_all_profiles": true,
   "armoredCore": {
-    "y": 298.69986168741355,
     "x": 480,
+    "y": 298.69986168741355,
     "exposed": true
   },
   "armoredOutline": [

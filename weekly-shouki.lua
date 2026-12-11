@@ -420,8 +420,9 @@ return function(C)
   return false,'condition_unmet'
  end
  local function aimPoint(w,spec,option)
-  local box=C.shoukiWeeklyArt.upper.box
-  local x,y=w.primary.x,spec.floorY-spec.artHeight*(box[2]+box[4]-spec.openingPose.chestSourceY)/box[4]
+  -- The terminal aim point (core ring, WN14 lock and shot) is a fixed height above the floor; the
+  -- robot art of both phases puts its chest core here (evidence/shouki-weekly-pose-audit.json).
+  local x,y=w.primary.x,spec.floorY-spec.coreLift
   if option=='left' then return x-170,y end
   if option=='right' then return x+170,y end
   return x,y
@@ -647,6 +648,59 @@ return function(C)
    return (u<.5 and 1 or -1)*side[1]*arm,side[2]*arm
   end
  end
+ -- P2 key poses from the order-52 robot sheet (evidence/shouki-weekly-pose-audit.json), drawn from
+ -- WN08 t90 on and through P2; P1 and the overload draw the same robot's upper body. Every cell faces
+ -- the viewer; the second value mirrors the pose. The pivot is the chest core's column on the pose's
+ -- lowest pixel, and every pose shares spec.fullScale.
+ local fullHold={WN09=true,WN10=true,WN11=true,WN12=true,WN13=true}
+ local function fullStep(w,c,spec,t)
+  local id=c.id
+  if id=='WN09' then
+   -- Knee up from t42, steps [102,114) at target-75 and [192,204) at target+75. The raised leg and
+   -- the planted stamping foot are drawn on the left: mirror them toward each landing.
+   local i=t<150 and 1 or 2
+   local b=castShape(spec,c,i)
+   local mirror=(b.lo+b.hi)/2>w.primary.x
+   if t<42 then return 'robot-hover' elseif t<102 then return 'robot-lift',mirror elseif t<150 then return 'robot-stomp',mirror
+   elseif t<192 then return 'robot-lift',mirror end
+   return 'robot-stomp',mirror
+  elseif id=='WN10' then
+   -- Five orbs gathered at the chest and sent from the rings.
+   return t<48 and 'robot-hover' or 'robot-palms'
+  elseif id=='WN11' or id=='WN13' then
+   -- Arms spread over the three marks / the two sweeping bands.
+   return t<60 and 'robot-hover' or 'robot-spread'
+  elseif id=='WN12' then
+   -- t0-48 the giant arm is raised behind (drawn on the left), then the whole body leans and the arm
+   -- reaches forward along c.dir (drawn reaching right).
+   return t<48 and 'robot-raise' or 'robot-slam',c.dir<0
+  end
+  return 'robot-hover'
+ end
+ local function fullPose(w,c,spec)
+  local name,t=w.stage,w.stageTick
+  if name=='p1' or name=='overload' then return end
+  if name=='rise' then
+   -- WN08: the upper body draws back until t90, the legs extend and land toe first at t180 (the one
+   -- shake), then both palms close the shield ring on the chest.
+   if t<90 then return end
+   return t<150 and 'robot-rise' or t<180 and 'robot-lift' or t<204 and 'robot-stomp' or 'robot-palms'
+  elseif name=='trial' then return 'robot-palms'
+  elseif name=='failure' then return t<spec.moves.WN16.recovery and 'robot-spread' or 'robot-hover'
+  elseif name=='collapse' then
+   -- WN17: the core ring breaks, then the knee and one hand drop; rise from RECOVERY.
+   local m=spec.moves.WN17
+   return t<m.recovery and 'robot-kneel' or 'robot-rise'
+  end
+  if not c then return 'robot-hover' end
+  -- Hold the last pose for 30 ticks of RECOVERY, then hover.
+  if fullHold[c.id] and c.t>=c.move.recovery then
+   if c.t-c.move.recovery<30 then return fullStep(w,c,spec,c.move.recovery-1) end
+   return 'robot-hover'
+  end
+  return fullStep(w,c,spec,c.t)
+ end
+ controller.fullPose=fullPose
  local function drawGiantArms(frame,s,w,c,spec,profile,shapeFor,suppressed)
   if not c or not c.dir or (c.id~='WN01' and c.id~='WN02') then return end
   local parts=C.shoukiGiantArmSheetArt
@@ -792,7 +846,9 @@ return function(C)
   local card={rise='WN08',overload='WN07',trial='WN15',failure='WN16',collapse='WN17'}
   local armored=armorPhase(w)
   b.x,b.y,b.shoukiStage=e.x,e.y,name
-  b.formName=armored and '上半身・装甲起動後' or '上半身'
+  local full,mirror=fullPose(w,c,spec)
+  b.fullPose=full
+  b.formName=full and '全身・装甲起動後' or armored and '上半身・装甲起動後' or '上半身'
   b.label=c and c.move.title or label[name] or '構え'
   b.move=c and c.id or card[name];b.moveTick=c and c.t or w.stageTick
   b.damageable=e.hp>0 and not e.invulnerable and not (name=='p2' and w.shield>0)
@@ -838,8 +894,11 @@ return function(C)
   -- Put the oversized machine behind the party and its combat cues.
   local bodyFrame={draws={},clipToViewport=spec.openingPose.clipToViewport,rectBatches=f.rectBatches}
   local art=C.shoukiWeeklyArt.upper
-  local pose=machinePose(w,c,spec)
-  if pose then
+  local pose=not full and machinePose(w,c,spec)
+  if full then
+   art=C.shoukiWeeklyArt[full]
+   C.drawFieldDisplayArt(bodyFrame,art,e.x-s.camera,y,art.box[4]*spec.fullScale,mode,profile,mirror or false)
+  elseif pose then
    C.drawBossPose(bodyFrame,art,e.x-s.camera,y,spec.artHeight,mode,profile,pose,nil,8)
   else
    C.drawFieldDisplayArt(bodyFrame,art,e.x-s.camera,y,spec.artHeight,mode,profile,false)

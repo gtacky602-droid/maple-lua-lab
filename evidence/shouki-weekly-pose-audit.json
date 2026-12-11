@@ -1,0 +1,423 @@
+{
+ "sheet": "正機の神 ロボット形態 待機＋8ポーズ（順52）.png",
+ "sheetSha256": "506696c665db0fd57adc0afedf7d864248ff62d0cc665b8eba453ea7e0d88f32",
+ "source": "shouki-weekly-robot-source-v1.png",
+ "sourceSha256": "812a611d0b70ede7c9e3587ba681dba977e2237ad3f9ef53c8e67f075492b17f",
+ "grid": [
+  3,
+  3
+ ],
+ "key": {
+  "background": [
+   251.0,
+   4.0,
+   251.0
+  ],
+  "loose": 60,
+  "tight": 34,
+  "holeMin": 60,
+  "speck": 24,
+  "spillLimit": 12,
+  "edgeWidth": 2,
+  "borderBackground": 1130140,
+  "enclosedGaps": 54324,
+  "droppedSpecks": 13,
+  "despilledEdgePixels": 57517,
+  "edgePixelsAboveSpill": 0
+ },
+ "coreLift": 181.30013831258645,
+ "floorY": 480,
+ "fullScale": 0.7972741350597469,
+ "upper": {
+  "crop": [
+   51,
+   5,
+   335,
+   239
+  ],
+  "pivot": [
+   168,
+   239
+  ],
+  "cutRow": 244,
+  "targetScale": 2.0,
+  "scale": 2.0055325034578146,
+  "sourceHeight": 237,
+  "artHeight": 475.311,
+  "legacyHeight": 237,
+  "chestSourceY": 154,
+  "hiddenBelowFloorRows": 137,
+  "screen": {
+   "top": 4.7,
+   "left": 147.1,
+   "right": 810.9,
+   "core": [
+    480.0,
+    298.7
+   ],
+   "coreAim": [
+    480,
+    298.7
+   ],
+   "upperHands": [
+    [
+     195.7,
+     265.4
+    ],
+    [
+     767.2,
+     265.4
+    ]
+   ],
+   "giantArmShoulders": [
+    [
+     195,
+     210
+    ],
+    [
+     765,
+     210
+    ]
+   ],
+   "lowerHands": [
+    [
+     225.7,
+     462.0
+    ],
+    [
+     733.1,
+     462.0
+    ]
+   ],
+   "handTargets": [
+    [
+     347,
+     367,
+     480
+    ],
+    [
+     613,
+     367,
+     480
+    ]
+   ]
+  }
+ },
+ "poses": {
+  "robot-hover": {
+   "crop": [
+    51,
+    5,
+    335,
+    378
+   ],
+   "pivot": [
+    168,
+    376
+   ],
+   "sourceHeight": 374,
+   "height": 298,
+   "drawHeight": 298.181,
+   "core": [
+    218.78,
+    153.6
+   ],
+   "corePixels": 110,
+   "parts": 1,
+   "screen": {
+    "top": 181.8,
+    "left": 347.7,
+    "right": 611.6,
+    "core": [
+     479.8,
+     298.7
+    ],
+    "coreFromAim": [
+     -0.2,
+     0.0
+    ]
+   }
+  },
+  "robot-lift": {
+   "crop": [
+    484,
+    5,
+    344,
+    378
+   ],
+   "pivot": [
+    175,
+    376
+   ],
+   "sourceHeight": 374,
+   "height": 298,
+   "drawHeight": 298.181,
+   "core": [
+    658.96,
+    147.39
+   ],
+   "corePixels": 125,
+   "parts": 1,
+   "screen": {
+    "top": 181.8,
+    "left": 342.1,
+    "right": 613.1,
+    "core": [
+     480.0,
+     293.7
+    ],
+    "coreFromAim": [
+     -0.0,
+     -5.0
+    ]
+   }
+  },
+  "robot-stomp": {
+   "crop": [
+    916,
+    49,
+    352,
+    332
+   ],
+   "pivot": [
+    174,
+    330
+   ],
+   "sourceHeight": 328,
+   "height": 262,
+   "drawHeight": 261.506,
+   "core": [
+    1089.58,
+    235.24
+   ],
+   "corePixels": 92,
+   "parts": 2,
+   "screen": {
+    "top": 218.5,
+    "left": 342.9,
+    "right": 620.3,
+    "core": [
+     479.7,
+     365.4
+    ],
+    "coreFromAim": [
+     -0.3,
+     66.7
+    ]
+   }
+  },
+  "robot-palms": {
+   "crop": [
+    64,
+    410,
+    310,
+    374
+   ],
+   "pivot": [
+    157,
+    372
+   ],
+   "sourceHeight": 370,
+   "height": 295,
+   "drawHeight": 294.991,
+   "core": [
+    220.96,
+    554.81
+   ],
+   "corePixels": 98,
+   "parts": 1,
+   "screen": {
+    "top": 185.0,
+    "left": 356.4,
+    "right": 600.4,
+    "core": [
+     480.0,
+     298.9
+    ],
+    "coreFromAim": [
+     -0.0,
+     0.2
+    ]
+   }
+  },
+  "robot-raise": {
+   "crop": [
+    480,
+    403,
+    339,
+    381
+   ],
+   "pivot": [
+    180,
+    379
+   ],
+   "sourceHeight": 377,
+   "height": 301,
+   "drawHeight": 300.572,
+   "core": [
+    659.5,
+    554.36
+   ],
+   "corePixels": 76,
+   "parts": 5,
+   "screen": {
+    "top": 179.4,
+    "left": 338.1,
+    "right": 605.2,
+    "core": [
+     479.6,
+     298.5
+    ],
+    "coreFromAim": [
+     -0.4,
+     -0.2
+    ]
+   }
+  },
+  "robot-slam": {
+   "crop": [
+    909,
+    429,
+    378,
+    354
+   ],
+   "pivot": [
+    213,
+    352
+   ],
+   "sourceHeight": 350,
+   "height": 279,
+   "drawHeight": 279.046,
+   "core": [
+    1095.81,
+    619.06
+   ],
+   "corePixels": 109,
+   "parts": 2,
+   "screen": {
+    "top": 201.0,
+    "left": 311.8,
+    "right": 610.0,
+    "core": [
+     459.1,
+     350.9
+    ],
+    "coreFromAim": [
+     -20.9,
+     52.2
+    ]
+   },
+   "reach": {
+    "minX": 132,
+    "maxX": 828,
+    "margin": 2,
+    "pivotAheadOfCoreSheetPx": 26,
+    "reachEdgeAtMaxX": 958.0,
+    "backEdgeStartingAtMaxXFacingLeft": 996.2,
+    "backPastScreen": 36.2
+   }
+  },
+  "robot-spread": {
+   "crop": [
+    23,
+    797,
+    393,
+    385
+   ],
+   "pivot": [
+    197,
+    383
+   ],
+   "sourceHeight": 381,
+   "height": 304,
+   "drawHeight": 303.761,
+   "core": [
+    219.56,
+    939.42
+   ],
+   "corePixels": 85,
+   "parts": 1,
+   "screen": {
+    "top": 176.2,
+    "left": 324.5,
+    "right": 634.7,
+    "core": [
+     479.6,
+     288.2
+    ],
+    "coreFromAim": [
+     -0.4,
+     -10.5
+    ]
+   }
+  },
+  "robot-kneel": {
+   "crop": [
+    480,
+    839,
+    352,
+    338
+   ],
+   "pivot": [
+    176,
+    336
+   ],
+   "sourceHeight": 334,
+   "height": 266,
+   "drawHeight": 266.29,
+   "core": [
+    656.33,
+    1044.55
+   ],
+   "corePixels": 94,
+   "parts": 1,
+   "screen": {
+    "top": 213.7,
+    "left": 341.3,
+    "right": 618.7,
+    "core": [
+     480.3,
+     376.0
+    ],
+    "coreFromAim": [
+     0.3,
+     77.3
+    ]
+   }
+  },
+  "robot-rise": {
+   "crop": [
+    919,
+    839,
+    347,
+    339
+   ],
+   "pivot": [
+    174,
+    337
+   ],
+   "sourceHeight": 335,
+   "height": 267,
+   "drawHeight": 267.087,
+   "core": [
+    1092.75,
+    1021.01
+   ],
+   "corePixels": 113,
+   "parts": 2,
+   "screen": {
+    "top": 212.9,
+    "left": 342.9,
+    "right": 616.3,
+    "core": [
+     479.8,
+     356.4
+    ],
+    "coreFromAim": [
+     -0.2,
+     57.7
+    ]
+   }
+  }
+ }
+}

@@ -136,8 +136,8 @@ try{
   return sceneryStatus(window.lab.frame);
  });
  assert.deepEqual([scene.key,scene.state],['godmakingHall','ready']);
- const upper=(await frame(a)).draws.find(d=>d.source==='shouki-idle-source-v1.png');
- assert.deepEqual([upper.y,upper.h],[480,1160]);
+ const upper=(await frame(a)).draws.find(d=>d.source==='shouki-weekly-robot-source-v1.png');
+ assert.deepEqual([upper.y,upper.h],[480,475.311]);
  await a.locator('#game').screenshot({path:'evidence/coop-shouki-upper.png'});
  await Promise.all([play(a,-1),play(b,1)]);
  const canAim=page=>page.waitForFunction(()=>window.lab.frame.weeklyBoss?.shouki.canAim);

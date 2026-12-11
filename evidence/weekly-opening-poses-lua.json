@@ -245,34 +245,34 @@
     ],
     "png": {
       "x": 480,
-      "w": 1392.6417704011064,
+      "w": 663.8309746835442,
       "flip": false,
-      "source": "shouki-idle-source-v1.png",
+      "source": "shouki-weekly-robot-source-v1.png",
       "box": [
-        87,
-        14,
-        868,
-        723
+        53,
+        7,
+        331,
+        237
       ],
       "kind": "boss_sprite",
       "y": 480,
-      "anchorX": 0.5,
-      "h": 1160
+      "anchorX": 0.5015105740181269,
+      "h": 475.311
     },
     "behindRects": [],
     "heldRects": [],
     "profiles": {
       "legacy": {
-        "sourceRuns": 6224,
-        "drawnRuns": 3061
+        "sourceRuns": 20833,
+        "drawnRuns": 20833
       },
       "h48c32": {
-        "sourceRuns": 3741,
-        "drawnRuns": 1851
+        "sourceRuns": 12511,
+        "drawnRuns": 12511
       },
       "h32c16": {
-        "sourceRuns": 2287,
-        "drawnRuns": 1458
+        "sourceRuns": 5676,
+        "drawnRuns": 5676
       }
     }
   },
