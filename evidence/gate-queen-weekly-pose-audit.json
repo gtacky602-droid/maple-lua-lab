@@ -1,0 +1,243 @@
+{
+ "sheet": "対局のクイーン 8ポーズ（順41）.png",
+ "sheetSha256": "3e1dfd17e95b22cd55935b0bd6f40ccb8d988810b90f7bddecb312f434731b21",
+ "source": "gate-queen-weekly-poses-source-v1.png",
+ "sourceSha256": "1ce94a6e6566ffdd798f5b470e22f1394af9b550e6ee2fee1ebd6bb1adc411aa",
+ "key": {
+  "backgroundMagenta": 48,
+  "spillLimit": 12,
+  "edgeWidth": 2,
+  "background": 1184692,
+  "despilledEdgePixels": 8680,
+  "edgePixelsAboveSpill": 0,
+  "opaquePixelsAboveBackground": 2745,
+  "droppedSpecks": 0,
+  "mode": "connected",
+  "coreDistance": 40
+ },
+ "erased": [
+  {
+   "box": [
+    592,
+    0,
+    650,
+    25
+   ],
+   "pixels": 525
+  },
+  {
+   "box": [
+    622,
+    25,
+    650,
+    28
+   ],
+   "pixels": 14
+  }
+ ],
+ "idle": {
+  "source": "gate-weekly-queen-source-v1.png",
+  "box": [
+   171,
+   291,
+   739,
+   988
+  ],
+  "bodyTop": 291,
+  "bodyBottom": 1279,
+  "bodySourcePx": 988,
+  "displayPerSourcePx": 0.15991902834008098,
+  "bodyDisplayPx": 158.0,
+  "legacyHeight": 158,
+  "anchorX": 0.5081190798376184
+ },
+ "floors": {
+  "0": 410,
+  "1": 846
+ },
+ "referencePoses": [
+  "ready"
+ ],
+ "referenceMetric": "height",
+ "sheetBodyPx": 373.0,
+ "fit": null,
+ "displayPerSheetPx": 0.42359249329758714,
+ "poses": {
+  "ready": {
+   "crop": [
+    85,
+    0,
+    271,
+    444
+   ],
+   "pivot": [
+    135,
+    410
+   ],
+   "height": 158,
+   "sheetBox": [
+    87,
+    37,
+    267,
+    373
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.0
+  },
+  "raise": {
+   "crop": [
+    490,
+    0,
+    308,
+    444
+   ],
+   "pivot": [
+    174,
+    410
+   ],
+   "height": 169,
+   "sheetBox": [
+    492,
+    10,
+    304,
+    400
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00258
+  },
+  "throw": {
+   "crop": [
+    927,
+    0,
+    315,
+    444
+   ],
+   "pivot": [
+    191,
+    410
+   ],
+   "height": 144,
+   "sheetBox": [
+    929,
+    71,
+    311,
+    339
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.0028
+  },
+  "thrust": {
+   "crop": [
+    1326,
+    0,
+    391,
+    444
+   ],
+   "pivot": [
+    266,
+    410
+   ],
+   "height": 145,
+   "sheetBox": [
+    1328,
+    67,
+    387,
+    343
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00201
+  },
+  "ground": {
+   "crop": [
+    38,
+    444,
+    362,
+    443
+   ],
+   "pivot": [
+    182,
+    402
+   ],
+   "height": 135,
+   "sheetBox": [
+    40,
+    528,
+    358,
+    318
+   ],
+   "liftSheetPx": 3,
+   "liftDisplayPx": 1.271,
+   "scaleError": 0.00221
+  },
+  "spread": {
+   "crop": [
+    495,
+    444,
+    336,
+    443
+   ],
+   "pivot": [
+    184,
+    402
+   ],
+   "height": 152,
+   "sheetBox": [
+    497,
+    486,
+    332,
+    360
+   ],
+   "liftSheetPx": 3,
+   "liftDisplayPx": 1.271,
+   "scaleError": -0.00323
+  },
+  "collapse": {
+   "crop": [
+    956,
+    444,
+    310,
+    443
+   ],
+   "pivot": [
+    178,
+    402
+   ],
+   "height": 135,
+   "sheetBox": [
+    958,
+    528,
+    306,
+    318
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00221
+  },
+  "recover": {
+   "crop": [
+    1399,
+    444,
+    266,
+    443
+   ],
+   "pivot": [
+    164,
+    402
+   ],
+   "height": 141,
+   "sheetBox": [
+    1401,
+    514,
+    262,
+    332
+   ],
+   "liftSheetPx": 3,
+   "liftDisplayPx": 1.271,
+   "scaleError": 0.00261
+  }
+ }
+}

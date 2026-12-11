@@ -193,6 +193,44 @@ BOSSES = {
         # height; the blades held out in front must stay on screen from there.
         reachFit=dict(minX=82, maxX=878, margin=2, drawPerLegacy=136 / 136),
     ),
+    'gate-king': dict(
+        idle='gate-weekly-king-sprites-v1.json',
+        grid=(4, 2),
+        # Order-40 sheet, the royal king of WT09..WT19 (the board pieces keep their rectangles).  Every
+        # cell faces right like the idle; weekly-gate.lua mirrors the king when he faces left.
+        poses=['ready', 'shoulder', 'slam', 'tackle', 'spin', 'leap', 'kneel', 'raise'],
+        # The idle is the same standing figure (crown tips to sole, sword held upright beside him).
+        reference=['ready'],
+        # The reverse-grip leap is drawn off the ground; it keeps its height above the row's floor.
+        airborne=['leap'],
+        accents=[],
+        # The crimson cape and its red lining must survive the key.
+        key='connected',
+        # The sheet background stays within 32 of its median; the crimson shading lies closer than 90.
+        core=40,
+        # The shoulder pose's blade and the spin's cape reach past the even column lines, and the leap's
+        # crown rises above the even row line.
+        fitColumns=True,
+        fitRows=True,
+    ),
+    'gate-queen': dict(
+        idle='gate-weekly-queen-sprites-v1.json',
+        grid=(4, 2),
+        # Order-41 sheet, the royal queen.  Every cell faces left like the idle; weekly-gate.lua mirrors
+        # the queen when she faces right.
+        poses=['ready', 'raise', 'throw', 'thrust', 'ground', 'spread', 'collapse', 'recover'],
+        reference=['ready'],
+        airborne=[],
+        accents=[],
+        key='connected',
+        # The violet gloves and crimson dress lie within 90 of #FF00FF; the background stays within 32.
+        core=40,
+        # The raised staff of 'raise' carries a small pink spark on its tip and a dark trail running off
+        # the top edge (sheet px [x0, y0, x1, y1)).  Neither is part of the staff: clear them.
+        erase=[[592, 0, 650, 25], [622, 25, 650, 28]],
+        # The thrown hand and the thrust staff reach past the even column lines.
+        fitColumns=True,
+    ),
 }
 
 
@@ -280,6 +318,25 @@ def body_height(idle):
 def measure(boss, sheet):
     cfg = BOSSES[boss]
     keyed, mask, stats = key_sheet(sheet, cfg.get('key', 'global'), cfg.get('speck'), cfg.get('core', CORE))
+    erased = []
+    if cfg.get('erase'):
+        # Effects drawn into a cell (not part of the figure) are made transparent before measuring.
+        pixels = np.asarray(keyed).copy()
+        for x0, y0, x1, y1 in cfg['erase']:
+            erased.append(dict(box=[x0, y0, x1, y1], pixels=int(mask[y0:y1, x0:x1].sum())))
+            mask[y0:y1, x0:x1] = False
+            pixels[y0:y1, x0:x1, 3] = 0
+        keyed = Image.fromarray(pixels, 'RGBA')
+        # A speck left over from a cleared trail would otherwise count as part of the pose.
+        labels, count = ndimage.label(mask, structure=np.ones((3, 3)))
+        sizes = ndimage.sum(mask, labels, range(1, count + 1))
+        small = np.isin(labels, [i + 1 for i, s in enumerate(sizes) if s < (cfg.get('speck') or 16)])
+        if small.any():
+            erased.append(dict(specks=int(small.sum())))
+            mask &= ~small
+            pixels = np.asarray(keyed).copy()
+            pixels[small, 3] = 0
+            keyed = Image.fromarray(pixels, 'RGBA')
     name = f'{boss}-weekly-poses-source-v1.png'
     cols, rows = cfg['grid']
     height, width = mask.shape
@@ -299,9 +356,16 @@ def measure(boss, sheet):
                 raise ValueError(f'empty cell for {pose}')
             lo = min(objects[i - 1][1].start for i in mine)
             hi = max(objects[i - 1][1].stop for i in mine)
+            if cfg.get('fitRows'):
+                # A figure also drawn past the even row line (a raised crown or blade): fit the row
+                # band to the pose's components as well.
+                top = min(objects[i - 1][0].start for i in mine)
+                low = max(objects[i - 1][0].stop for i in mine)
             # Keep an EDGE px margin unless a neighbour's bounding box starts right there.
             for pad in (EDGE, 0):
                 x0, x1 = max(0, lo - pad), min(width, hi + pad)
+                if cfg.get('fitRows'):
+                    y0, y1 = max(0, top - pad), min(height, low + pad)
                 if not set(np.unique(labels[y0:y1, x0:x1])) - {0} - set(mine):
                     break
             else:
@@ -405,6 +469,12 @@ def measure(boss, sheet):
     for pose, c in cells.items():
         floor = soles[pose][0] if pose in soles else floors[c['row']]
         x0, y0, w, h = c['cell']
+        if floor - y0 > h:
+            # A crop fitted to its figure (fitRows) ends at the figure; reach down to the row's floor
+            # so the pivot lies inside it.  Those rows hold no other pose.
+            if set(np.unique(labels[y0 + h:floor, x0:x0 + w])) - {0}:
+                raise ValueError(f'{pose} floor extension overlaps another pose')
+            h = floor - y0
         foot = c['foot']
         box_h = floor - c['top']
         target = box_h * scale
@@ -425,6 +495,7 @@ def measure(boss, sheet):
             poses[pose]['pivot'][0] = int(round((c['left'] + c['right']) / 2 - c['cell'][0] - shift))
     audit = dict(sheet=Path(sheet).name, sheetSha256=sha(sheet), source=name, sourceSha256=sha(ASSETS / name),
                  key=dict(backgroundMagenta=BACKGROUND, spillLimit=SPILL, edgeWidth=EDGE, **stats),
+                 **({'erased': erased} if erased else {}),
                  **({'soles': {p: dict(sole=v[0], shoes=v[1:], trimmedPixels=trimmed[p]) for p, v in soles.items()}}
                     if soles else {}),
                  idle=idle, floors={str(k): v for k, v in sorted(floors.items())},

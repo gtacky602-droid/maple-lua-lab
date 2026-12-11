@@ -638,37 +638,117 @@ return function(C,M)
   end
   return e.x,e.y,0
  end
- local function royalStance(w,c,e,kind,eSplit)
+ -- Royal key poses from the order-40 (king) and order-41 (queen) sheets
+ -- (evidence/gate-king-weekly-pose-audit.json, evidence/gate-queen-weekly-pose-audit.json). Each
+ -- sprite's legacy height is its height at the idle's display scale (king 150 px, queen 158 px) and its
+ -- pivot is the sole line, so drawing at that height keeps one scale and floor. The king's cells face
+ -- right and the queen's face left, like their idles. GAME_BEFORE_THE_GATE.md WT09..WT19.
+ local function side(from,to,fallback)
+  return to>from and 1 or to<from and -1 or fallback
+ end
+ local function kingStep(w,c,t)
+  local key=c.key
+  if key=='WT10' then
+   -- Sword to the shoulder while the direction locks, slam [84,90), tackle [144,150), spin [210,222).
+   return t<84 and 'shoulder' or t<144 and 'slam' or t<210 and 'tackle' or 'spin'
+  elseif key=='WT11' then
+   -- Shoulder the sword to the landing lock, leap t72..120, the blade meets the floor [120,132), draw the
+   -- sword back up from the lane warning (t150), then point it down the lane as the rooks fly (t210, 246).
+   return t<72 and 'shoulder' or t<120 and 'leap' or t<150 and 'slam' or t<210 and 'raise' or 'spin'
+  elseif key=='WT14' then
+   -- Wait while the queen sets the whirl, shoulder from the band lock (t180), the flame sweep [228,288).
+   return t<180 and 'ready' or t<228 and 'shoulder' or 'spin'
+  elseif key=='WT15' then
+   -- Crouched in the cannon, flight from the launch burst [150,162), landing [228,240) braced on the
+   -- sword, rising with it raised from RECOVERY.
+   return t<150 and 'kneel' or t<228 and 'leap' or t<c.move.recovery and 'kneel' or 'raise'
+  elseif key=='WT16' then
+   -- The sword stands raised over the F ring; the deadline blast [720,726) brings it down.
+   return t<c.move.failure_window[1] and 'raise' or 'slam'
+  elseif key=='WT17' then
+   -- Shoulder the sword once the charge line locks (s+210), charge through s+[258,294).
+   local run=c.run
+   if run and run.goal and not run.hit then
+    local age=t-run.start
+    return age<c.move.charge_window_offset[1] and 'shoulder' or 'tackle'
+   end
+   return 'ready'
+  end
+  return 'ready'
+ end
+ local function queenStep(w,c,t)
+  local key=c.key
+  if key=='WT12' then
+   -- Four points on the raised staff, the spears thrown [90,102), the staff aimed at the water horse
+   -- from its warning (t114) through [186,198).
+   return t<90 and 'raise' or t<114 and 'throw' or 'thrust'
+  elseif key=='WT13' then
+   -- Raise the staff, set it on the floor for the inner ring [108,120), open both arms for the two outer
+   -- bands [198,210).
+   return t<108 and 'raise' or t<198 and 'ground' or 'spread'
+  elseif key=='WT14' then
+   -- Raise the staff to the whirl lock (t48), keep it on the floor while the whirl runs [96,300).
+   return t<48 and 'raise' or t<c.move.control_regions[1].active[2] and 'ground' or 'ready'
+  elseif key=='WT15' then
+   -- Turn the staff to the cannon, aim it through the launch [150,162), open the arms while the king
+   -- flies, lower the staff to the floor from RECOVERY.
+   return t<60 and 'raise' or t<162 and 'thrust' or t<c.move.recovery and 'spread' or 'ground'
+  elseif key=='WT16' then return 'ready'
+  elseif key=='WT17' then
+   -- Arms open over the tsunami from t0; the freeze holds the pose until the wave or WT18.
+   return 'spread'
+  end
+  return 'ready'
+ end
+ local holdAfter={WT10=true,WT11=true,WT12=true,WT13=true,WT14=true}
+ -- Returns the pose key, the facing (1 right, -1 left) and the opacity of one royal body.
+ local function royalPose(w,c,e,kind,eSplit,k,q)
   local king=kind=='king'
+  local fallen,rise=king and 'kneel' or 'collapse',king and 'raise' or 'recover'
+  local facing=e.dir or (king and 1 or -1)
   local dead=e.hp<=0 and not eSplit
-  local sink,lean,stretch=0,0,0
   if dead then
-   sink=c and c.key=='WT19' and c.receiver==e and ease(c.t/(king and 29 or 43)) or 1
-  elseif c and c.key=='WT18' then
-   local delay=king and 0 or 13
-   local exposure=c.move.exposure
-   sink=ease((c.t-delay)/(king and 35 or 33))
-    *(1-ease((c.t-exposure[2]-delay)/(c.move.total-exposure[2]-delay)))
-  elseif w.transferResult and w.transferResult.to==kind then
-   sink=1-ease((w.clock-(w.transferResult.untilTick-120))/38)
+   -- A fallen royal keeps its outline: low and faded (WT19).
+   local sink=c and c.key=='WT19' and c.receiver==e and ease(c.t/(king and 29 or 43)) or 1
+   return fallen,facing,1-.64*sink
+  end
+  if c and c.key=='WT09' then
+   -- The king's feet land at t96 and he raises the sword; the queen lowers her staff at t144.
+   if king then return c.t<144 and 'raise' or 'ready',facing,1 end
+   return c.t<192 and 'ground' or 'ready',facing,1
+  end
+  if c and c.key=='WT18' then
+   -- Both kneel through EXPOSURE [48,408) and rise in the recovery stance t408..480.
+   return c.t<c.move.exposure[2] and fallen or rise,facing,1
   end
   if c and c.key=='WT19' and c.donor==e then
-   lean=14*ease(c.t/33)
-  elseif c and c.body==e and (c.key=='WT10' or c.key=='WT11' or c.key=='WT12' or c.key=='WT13') then
-   local wind,hit,settle=C.stygianBeat(c.t,c.move.windows,c.move.recovery)
-   lean=11*wind-22*hit+7*settle
-   stretch=9*wind-13*hit
+   -- The survivor points the sword or staff at the fallen partner.
+   local other=king and q or k
+   return king and 'spin' or 'thrust',side(e.x,other.x,facing),1
   end
-  local alpha=dead and 1-.64*sink or 1
-  if math.abs(lean)+math.abs(stretch)+sink<.001 then return nil,sink,alpha end
-  return function(u,v)
-   local above=math.min(1,(1-v)*1.3)
-   local edge=math.abs(u-.5)
-   local fall=king and 14 or -26
-   return (lean+fall*sink)*above+(u-.5)*12*stretch*above/13,
-    (stretch+(king and 11 or 16)*sink)*above+(king and -8 or 13)*edge*sink*above
-  end,sink,alpha
+  if w.transferResult and w.transferResult.to==kind and w.clock<w.transferResult.untilTick-120+38 then
+   return rise,facing,1
+  end
+  if not c then return 'ready',facing,1 end
+  local step=king and kingStep or queenStep
+  local t=c.t
+  if holdAfter[c.key] and c.move.recovery and t>=c.move.recovery then
+   -- Hold the last strike pose for 30 ticks of RECOVERY, then stand ready.
+   if t-c.move.recovery>=30 then return 'ready',facing,1 end
+   t=c.move.recovery-1
+  end
+  local pose=step(w,c,t)
+  if king and c.body==e then
+   if c.key=='WT11' and c.shotDir and t>=c.move.locks[2] then facing=c.shotDir
+   elseif c.key=='WT14' and c.dir then facing=c.dir end
+  elseif not king then
+   if c.key=='WT12' and t>=114 and c.mark then facing=side(e.x,c.mark,facing)
+   elseif c.key=='WT14' then facing=side(e.x,c.whirl or c.mark or e.x,facing)
+   elseif c.key=='WT15' and t<162 then facing=side(e.x,k.x,facing) end
+  end
+  return pose,facing,1
  end
+ controller.royalPose=royalPose
  local titles={king='駒王',queen='女王駒',finish='駒王・終手',royal='王族二体'}
  function controller.observe(f,s,w,spec,mode,profile)
   local b,c,k,q=f.weeklyBoss,w.cast,w.king,w.queen
@@ -690,12 +770,12 @@ return function(C,M)
     local x=eSplit and fromU(spec,e==k and 2.9 or 6.8) or e.x
     local drawnRoyal=w.stage=='royal' or eSplit
     if drawnRoyal then
-     local pose,sink,opacity=royalStance(w,c,e,kind,eSplit)
-     local height=(e==k and 150 or 158)-18*sink
-     local flip=e==k and (e.dir or 1)<0 or e==q and (e.dir or -1)>0
-     local art=C.gateWeeklyArt[kind]
-     if pose then C.drawBossPose(back,art,x-s.camera,e.y,height,mode,profile,pose,opacity,4,flip)
-     else C.drawFieldDisplayArt(back,art,x-s.camera,e.y,height,mode,profile,flip,nil,nil,opacity) end
+     local pose,facing,opacity=royalPose(w,c,e,kind,eSplit,k,q)
+     local art=C.gateWeeklyArt[kind..'-'..pose]
+     -- The king's cells face right and the queen's face left; the sheet pose carries the stance, so no
+     -- warp or sink is added on top. The legacy height is the pose's height at the idle's scale.
+     local flip=e==k and facing<0 or e==q and facing>0
+     C.drawFieldDisplayArt(back,art,x-s.camera,e.y,art.profiles.legacy.height,mode,profile,flip,nil,nil,opacity)
     else
      local px,py,compression=pieceStep(c,e)
      stepBoots(backRect,c,e,px,py)
