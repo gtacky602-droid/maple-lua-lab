@@ -4839,8 +4839,8 @@
       "entity": 29130201,
       "controller": "false_moon",
       "mapIdleArt": "boss-false-moon-weekly",
-      "artHeight": 126,
-      "openingPose": {"file": "false-moon-weekly-low-sprites-v1.json", "hover": 15, "bodyBand": 0.25},
+      "artHeight": 116,
+      "openingPose": {"file": "false-moon-weekly-idle-sprites-v1.json", "hover": 15, "bodyBand": 0.25, "flip": true},
       "node": "nod-false-moon-court",
       "innerNode": "nod-false-moon-rift",
       "atlasTransfer": {
@@ -4891,7 +4891,7 @@
         "shadowFirst": 132,
         "shadowPeriod": 180,
         "shadowWarn": 72,
-        "shadowArt": {"species": "boss-false-moon-shadow", "name": "偽月の異界の影", "height": 128, "opacity": 0.64},
+        "shadowArt": {"species": "boss-false-moon-shadow", "name": "偽月の異界の影", "height": 100, "opacity": 0.64},
         "pointsU": [
           2,
           5,

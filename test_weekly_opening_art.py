@@ -31,7 +31,7 @@ for boss in (v for v in specs if v.get('openingPose')):
     art = {'apep':core.apepWeeklyArt.dark,'heretic':core.hereticWeeklyArt.palm,'primal_fire':core.primalWeeklyArt.ready,
            'knave':core.knaveWeeklyArt['scythe-ready'],'narwhal':core.narwhalWeeklyArt.whale,'shouki':core.shoukiWeeklyArt.upper, 'andrius':core.andriusWeeklyArt['normal-ready'],
            'dvalin':core.dvalinWeeklyArt.hover, 'signora':core.signoraWeeklyArt['frost-ready'], 'raiden':core.raidenWeeklyArt['glaive-idle'],
-           'childe':core.childeWeeklyArt['bow-ready'],'azhdaha':core.azhdahaWeeklyArt.brace,'false_moon':core.falseMoonWeeklyArt.low}[key]
+           'childe':core.childeWeeklyArt['bow-ready'],'azhdaha':core.azhdahaWeeklyArt.brace,'false_moon':core.falseMoonWeeklyArt.idle}[key]
     draw, = [d for d in frame.draws.values() if d.source == art.source]
     data = native(draw)
     packed = json.loads((ROOT/'assets'/boss['openingPose']['file']).read_text('utf8'))

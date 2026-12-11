@@ -30,17 +30,21 @@ BALANCE = 60
 
 BOSSES = {
     'false-moon': dict(
-        idle='false-moon-weekly-idle-sprites-v1.json',
-        grid=(4, 2),
-        poses=['low', 'point', 'palm', 'guard', 'float', 'lean', 'drop'],
-        # The idle draws its body and staff at 148 px; the body alone (hair top to sole) is the
-        # scale reference.  The upright point/palm cells carry the same body in the sheet.
-        reference=['point', 'palm'],
-        airborne=['float', 'lean'],
+        grid=(3, 3),
+        # Order-44 sheet (6-head redraw, 2026-12-12).  The first cell is the new idle and replaces the
+        # old idle; every cell faces right.  The staff stays the separate staff sprite cut from the old
+        # idle (false-moon-weekly-staff-*), drawn smaller and closer by weekly-false-moon.lua.
+        poses=['idle', 'low', 'point', 'palm', 'guard', 'float', 'lean', 'drop', 'spread'],
+        reference=['idle'],
+        # Hair top to sole of the idle is drawn at the Childe/Signora height (112 and 120 px): 116 px.
+        # weekly-false-moon.lua draws every pose at its legacy height.
+        metric='target',
+        target=dict(drawPx=116, drawPerLegacy=1),
+        airborne=['float'],
         accents=[],
-        # The idle carries the floating staff beside the body; lift it out so every pose keeps it
-        # at the same place relative to the feet.
-        staff=True,
+        # The blue coat tails and violet shading must survive the key.
+        key='connected',
+        fitCells=True,
     ),
     'heretic': dict(
         idle='heretic-weekly-idle-sprites-v1.json',
@@ -514,6 +518,11 @@ def measure(boss, sheet):
     for pose, c in cells.items():
         floor = floor_of(pose)
         x0, y0, w, h = c['cell']
+        if floor > y0 + h:
+            # A fitted crop of an airborne pose ends at its lowest pixel; reach down to the row floor.
+            if set(np.unique(labels[y0 + h:floor, x0:x0 + w])) - {0}:
+                raise ValueError(f'{pose} floor extension overlaps another pose')
+            h = floor - y0
         foot = c['foot']
         box_h = floor - c['top']
         target = box_h * scale
