@@ -56,7 +56,7 @@ PASSは構造と算術だけの結果で、操作可能・面白い・原作完�
 
 ## 4. Codexの制作順と受け入れ試験
 
-1. 現行CHAT_HANDOFF／AGENTSと原画監査を読み、既存signora/signora-flame/raiden-bossの候補を保持する。最初は姿勢・エフェクト・予兆の非戦闘プレビューで照合する。技実装保留はこの文書で解除しない。
+1. 現行CHAT_HANDOFF／AGENTSと原画監査を読み、既存signora/signora-flame/raiden-bossの候補を保持する。最初は姿勢・エフェクト・予兆の非戦闘プレビューで照合する。なお淑女（WS01–WS16）と雷電（WR01–WR18）の技は実装済み（`weekly-signora.lua`、`weekly-raiden.lua`）。実装の検査は `test_signora_weekly.py`、`test_raiden_weekly.py`（協力戦は `test_coop_signora.py`、`test_coop_raiden.py`）で行う。
 2. 原作の手の向き・鞭の起点・衣装の非対称、雷電の2武器と神腕の数・位置を実画像／モデルで確認。検索の文だけで視覚照合済みにしない。
 3. 通常技のTELL/LOCK/ACTIVE/終了を、同じ時刻の実判定プレビューと並べる。低画質でも危険の縁、X字、本体、取得物、足場を残す。音なし・画面揺れなしでも判別可能であること。
 4. 淑女のWS15は床寿命とcast寿命を分離。温度100到達・装置で低下・再到達、同時3床、上下plane、交代、AI、多人、装置2台停止、形態切替、再挑戦を個別テストする。
