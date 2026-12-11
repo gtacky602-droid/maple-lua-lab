@@ -647,6 +647,37 @@ return function(C)
    end
   end
  end
+ -- Body pose for each card stage (LORD_OF_ERODED_PRIMAL_FIRE.md sections 5 and 6). An entry
+ -- starts at its tick; from the card's recovery the body returns to the flame-sword stance.
+ -- Only the body picture changes: hit timing, zones and the swords and wings stay as they were.
+ local poseSteps={
+  WG01={{0,'raise'},{42,'spread'}},
+  WG02={{0,'raise'},{108,'swing'}},
+  WG03={{0,'swing'}},
+  WG04={{0,'thrust'},{144,'mist'},{210,'ready'}},
+  WG05={{0,'thrust'}},
+  WG06={{0,'spread'},{60,'ready'}},
+  WG07={{0,'spread'},{132,'join'}},
+  WG08={{0,'raise'},{216,'spread'}},
+  WG09={{0,'join'},{90,'raise'},{180,'swing'}},
+  WG10={{0,'spread'},{108,'thrust'},{168,'raise'},{240,'thrust'}},
+  WG11={{0,'swing'},{120,'raise'},{180,'cross'}},
+  WG12={{0,'wings'}},
+  WG13={{0,'swing'},{126,'mist'},{336,'swing'}},
+  WG14={{0,'wings'}},
+  WG15={{0,'spread'},{180,'swing'}},
+  WG16={{0,'swallow'}},
+  WG17={{0,'collapse'},{540,'rise'}},
+ }
+ function C.primalBodyPose(c)
+  local steps=c and poseSteps[c.key]
+  if not steps or (c.key~='WG17' and c.t>=c.move.recovery) then return 'ready' end
+  local pose='ready'
+  for _,step in ipairs(steps) do
+   if c.t>=step[1] then pose=step[2] end
+  end
+  return pose
+ end
  function C.primalOpeningWings(spec)
   local marks={}
   wings(function(x,y,w,h,color)
@@ -680,13 +711,17 @@ return function(C)
   local breath=not c and math.floor(3*math.sin(w.clock/16)) or 0
   local height=spec.artHeight-64*slump+breath
   local art=C.primalWeeklyArt.idle
+  -- All twelve poses share the sheet's coil bottom and pixel scale, so each is drawn at
+  -- its own box height relative to the flame-sword stance and is not squashed by the slump.
+  local body=C.primalWeeklyArt[C.primalBodyPose(c)]
+  local bodyHeight=(spec.artHeight+breath)*body.box[4]/C.primalWeeklyArt.ready.box[4]
   local opacity=mist and .53 or 1
   local wind,fire,settle=poseBeat(c,0)
   local dir=c and c.dir or 1
   local lean=dir*(24*fire-15*wind-7*settle)+18*slump
   local dip=15*wind-15*fire+11*settle+14*slump
   wings(rear,art,e.x,e.y,height,w.clock,lift,opacity,c,slump)
-  C.drawBracedBoss(back,art,e.x-s.camera,e.y,height,mode,profile,lean,dip,opacity)
+  C.drawBracedBoss(back,body,e.x-s.camera,e.y,bodyHeight,mode,profile,lean,dip,opacity)
   local dx,dy=C.stygianGrip(lean,dip,height,125)
   blade(rear,e.x-82+dx,e.y-125+36*slump+dy,-1,lift+.54*wind-.77*fire+.18*settle,ember,'#af4f38',13)
   local grow=c and c.key=='WG08' and clamp(math.floor((c.t-216)/5),0,13) or 0

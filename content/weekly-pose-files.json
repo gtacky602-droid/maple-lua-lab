@@ -76,7 +76,19 @@
     "double": "knave-weekly-double-sprites-v1.json"
   },
   "primalWeeklyArt": {
-    "idle": "gosoythoth-idle-sprites.json"
+    "idle": "gosoythoth-idle-sprites.json",
+    "ready": "primal-weekly-ready-sprites-v1.json",
+    "swing": "primal-weekly-swing-sprites-v1.json",
+    "raise": "primal-weekly-raise-sprites-v1.json",
+    "thrust": "primal-weekly-thrust-sprites-v1.json",
+    "spread": "primal-weekly-spread-sprites-v1.json",
+    "cross": "primal-weekly-cross-sprites-v1.json",
+    "wings": "primal-weekly-wings-sprites-v1.json",
+    "mist": "primal-weekly-mist-sprites-v1.json",
+    "join": "primal-weekly-join-sprites-v1.json",
+    "swallow": "primal-weekly-swallow-sprites-v1.json",
+    "collapse": "primal-weekly-collapse-sprites-v1.json",
+    "rise": "primal-weekly-rise-sprites-v1.json"
   },
   "gateWeeklyArt": {
     "king": "gate-weekly-king-sprites-v1.json",

@@ -1,0 +1,325 @@
+{
+  "key": {
+    "sheetSha256": "53d4929e09aed2bb606095d1fd833519142084326bf78d81856468ef3a840a28",
+    "size": [
+      1448,
+      1086
+    ],
+    "keyDistance": 70,
+    "rimPixelsPeeled": 50984,
+    "speckComponents": 79,
+    "speckPixels": 496,
+    "edgePixels": 73502,
+    "magentaLikeEdgePixels": 978
+  },
+  "source": "primal-weekly-poses-source-v1.png",
+  "sha256": "c827ea0438ecc43c6dda9851fd3775b7471814d7d033277577f0128d842bb310",
+  "cell": 362,
+  "pivot": [
+    196,
+    334
+  ],
+  "legacyPerSheetPx": 0.75,
+  "poses": {
+    "ready": {
+      "number": 1,
+      "name": "炎剣待機",
+      "crop": [
+        0,
+        0,
+        362,
+        362
+      ],
+      "legacyHeight": 239,
+      "box": [
+        39,
+        15,
+        297,
+        319
+      ],
+      "anchorX": 0.5286195286195287,
+      "extent": {
+        "top": 15,
+        "bottom": 334,
+        "left": 39,
+        "right": 336,
+        "coilBandMid": 156.5
+      }
+    },
+    "swing": {
+      "number": 2,
+      "name": "両肩の振り",
+      "crop": [
+        362,
+        0,
+        362,
+        362
+      ],
+      "legacyHeight": 237,
+      "box": [
+        384,
+        18,
+        314,
+        316
+      ],
+      "anchorX": 0.554140127388535,
+      "extent": {
+        "top": 18,
+        "bottom": 334,
+        "left": 22,
+        "right": 336,
+        "coilBandMid": 157.5
+      }
+    },
+    "raise": {
+      "number": 3,
+      "name": "上段溜め",
+      "crop": [
+        724,
+        0,
+        362,
+        362
+      ],
+      "legacyHeight": 247,
+      "box": [
+        763,
+        5,
+        297,
+        329
+      ],
+      "anchorX": 0.5286195286195287,
+      "extent": {
+        "top": 5,
+        "bottom": 334,
+        "left": 39,
+        "right": 336,
+        "coilBandMid": 160.0
+      }
+    },
+    "thrust": {
+      "number": 4,
+      "name": "刺剣",
+      "crop": [
+        1086,
+        0,
+        362,
+        362
+      ],
+      "legacyHeight": 225,
+      "box": [
+        1086,
+        34,
+        340,
+        300
+      ],
+      "anchorX": 0.5764705882352941,
+      "extent": {
+        "top": 34,
+        "bottom": 334,
+        "left": 0,
+        "right": 340,
+        "coilBandMid": 156.5
+      }
+    },
+    "spread": {
+      "number": 5,
+      "name": "双剣展開",
+      "crop": [
+        0,
+        362,
+        362,
+        362
+      ],
+      "legacyHeight": 240,
+      "box": [
+        29,
+        376,
+        311,
+        320
+      ],
+      "anchorX": 0.5369774919614148,
+      "extent": {
+        "top": 14,
+        "bottom": 334,
+        "left": 29,
+        "right": 340,
+        "coilBandMid": 156.5
+      }
+    },
+    "cross": {
+      "number": 6,
+      "name": "二刀交差",
+      "crop": [
+        362,
+        362,
+        362,
+        362
+      ],
+      "legacyHeight": 235,
+      "box": [
+        401,
+        383,
+        298,
+        313
+      ],
+      "anchorX": 0.5268456375838926,
+      "extent": {
+        "top": 21,
+        "bottom": 334,
+        "left": 39,
+        "right": 337,
+        "coilBandMid": 157.0
+      }
+    },
+    "wings": {
+      "number": 7,
+      "name": "翼展開",
+      "crop": [
+        724,
+        362,
+        362,
+        362
+      ],
+      "legacyHeight": 241,
+      "box": [
+        736,
+        375,
+        336,
+        321
+      ],
+      "anchorX": 0.5476190476190477,
+      "extent": {
+        "top": 13,
+        "bottom": 334,
+        "left": 12,
+        "right": 348,
+        "coilBandMid": 156.5
+      }
+    },
+    "mist": {
+      "number": 8,
+      "name": "霧化",
+      "crop": [
+        1086,
+        362,
+        362,
+        362
+      ],
+      "legacyHeight": 240,
+      "box": [
+        1118,
+        376,
+        302,
+        320
+      ],
+      "anchorX": 0.543046357615894,
+      "extent": {
+        "top": 14,
+        "bottom": 334,
+        "left": 32,
+        "right": 334,
+        "coilBandMid": 163.5
+      }
+    },
+    "join": {
+      "number": 9,
+      "name": "合剣",
+      "crop": [
+        0,
+        724,
+        362,
+        362
+      ],
+      "legacyHeight": 239,
+      "box": [
+        39,
+        739,
+        297,
+        319
+      ],
+      "anchorX": 0.5286195286195287,
+      "extent": {
+        "top": 15,
+        "bottom": 334,
+        "left": 39,
+        "right": 336,
+        "coilBandMid": 157.5
+      }
+    },
+    "swallow": {
+      "number": 10,
+      "name": "剣を呑む",
+      "crop": [
+        362,
+        724,
+        362,
+        362
+      ],
+      "legacyHeight": 239,
+      "box": [
+        401,
+        739,
+        298,
+        319
+      ],
+      "anchorX": 0.5268456375838926,
+      "extent": {
+        "top": 15,
+        "bottom": 334,
+        "left": 39,
+        "right": 337,
+        "coilBandMid": 155.5
+      }
+    },
+    "collapse": {
+      "number": 11,
+      "name": "崩落",
+      "crop": [
+        724,
+        724,
+        362,
+        362
+      ],
+      "legacyHeight": 187,
+      "box": [
+        727,
+        809,
+        336,
+        249
+      ],
+      "anchorX": 0.5744047619047619,
+      "extent": {
+        "top": 85,
+        "bottom": 334,
+        "left": 3,
+        "right": 339,
+        "coilBandMid": 167.0
+      }
+    },
+    "rise": {
+      "number": 12,
+      "name": "起上がり",
+      "crop": [
+        1086,
+        724,
+        362,
+        362
+      ],
+      "legacyHeight": 239,
+      "box": [
+        1126,
+        739,
+        298,
+        319
+      ],
+      "anchorX": 0.5234899328859061,
+      "extent": {
+        "top": 15,
+        "bottom": 334,
+        "left": 40,
+        "right": 338,
+        "coilBandMid": 156.5
+      }
+    }
+  }
+}
