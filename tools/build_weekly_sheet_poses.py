@@ -113,6 +113,30 @@ BOSSES = {
         # the 112 px idle grid; the horizontal blade of the sweep must stay on screen from there.
         reachFit=dict(minX=98, maxX=862, margin=2, drawPerLegacy=126 / 112),
     ),
+    'narwhal': dict(
+        idle='narwhal-phantom-idle-sprites-v1.json',
+        grid=(4, 2),
+        # Order-35 sheet, the inner phantom only (the whale keeps its art).  Names carry a prefix so the
+        # pose viewer's shared label table does not mix them with other bosses' keys.  All cells face
+        # right like the idle except phantom-collapse, which weekly-narwhal.lua mirrors.  phantom-throw
+        # is drawn without the sword (WV09's sword is in flight); the eighth cell is empty.
+        poses=['phantom-ready', 'phantom-vertical', 'phantom-horizontal', 'phantom-spin', 'phantom-throw',
+               'phantom-gather', 'phantom-collapse'],
+        # The idle is the same standing figure holding the sword up (blade tip to sole).
+        reference=['phantom-ready'],
+        airborne=[],
+        accents=[],
+        # The violet armour and hair must survive the key.
+        key='connected',
+        # The visor glow, hair highlights and gems lie within 90 of the sheet background; the
+        # background itself stays within 27, so a tighter core keeps them.
+        core=40,
+        fitColumns=True,
+        # The gather's sword tip hangs below the soles; the kneeling collapse rests on its lowest knee
+        # and shin, so its whole width is the support.
+        soles={'phantom-throw': [851, 100, 342], 'phantom-gather': [851, 545, 784],
+               'phantom-collapse': [862, 946, 1257]},
+    ),
 }
 
 
@@ -172,6 +196,14 @@ def feet_span(solid):
     return int(xs.max() + 1 - xs.min())
 
 
+def hair_top(rgba, box):
+    """First row in box with at least 3 opaque light grey pixels (the top of the white hair)."""
+    x0, y0, x1, y1 = box
+    r, g, b, a = (rgba[y0:y1, x0:x1, i] for i in range(4))
+    hair = (a >= 128) & (r > 150) & (g > 150) & (b > 150) & (abs(r - g) < 20) & (abs(g - b) < 20)
+    return int(y0 + np.flatnonzero(hair.sum(1) >= 3)[0])
+
+
 def body_height(idle):
     """Measure the idle body (largest component) in its source and in display pixels."""
     art = json.loads((ASSETS / idle).read_bytes())
@@ -193,15 +225,31 @@ def measure(boss, sheet):
     cfg = BOSSES[boss]
     keyed, mask, stats = key_sheet(sheet, cfg.get('key', 'global'), cfg.get('speck'), cfg.get('core', CORE))
     name = f'{boss}-weekly-poses-source-v1.png'
-    keyed.save(ASSETS / name, optimize=True)
     cols, rows = cfg['grid']
     height, width = mask.shape
     labels, _ = ndimage.label(mask, structure=np.ones((3, 3)))
+    objects = ndimage.find_objects(labels)
     cells = {}
     for i, pose in enumerate(cfg['poses']):
         cx, cy = i % cols, i // cols
         x0, x1 = round(cx * width / cols), round((cx + 1) * width / cols)
         y0, y1 = round(cy * height / rows), round((cy + 1) * height / rows)
+        if cfg.get('fitColumns'):
+            # Figures drawn slightly past the even column lines: give the pose every component whose
+            # middle lies in its cell, and narrow or widen the crop to them (the row band is kept).
+            mine = [i + 1 for i, (sy, sx) in enumerate(objects)
+                    if y0 <= (sy.start + sy.stop) / 2 < y1 and x0 <= (sx.start + sx.stop) / 2 < x1]
+            if not mine:
+                raise ValueError(f'empty cell for {pose}')
+            lo = min(objects[i - 1][1].start for i in mine)
+            hi = max(objects[i - 1][1].stop for i in mine)
+            # Keep an EDGE px margin unless a neighbour's bounding box starts right there.
+            for pad in (EDGE, 0):
+                x0, x1 = max(0, lo - pad), min(width, hi + pad)
+                if not set(np.unique(labels[y0:y1, x0:x1])) - {0} - set(mine):
+                    break
+            else:
+                raise ValueError(f'{pose} crop overlaps another pose')
         cell = mask[y0:y1, x0:x1]
         ys, xs = np.nonzero(cell)
         if len(ys) == 0:
@@ -214,17 +262,45 @@ def measure(boss, sheet):
                 raise ValueError(f'{pose} crosses its cell border')
         cells[pose] = dict(cell=[x0, y0, x1 - x0, y1 - y0], top=int(y0 + ys.min()), bottom=int(y0 + ys.max() + 1),
                            left=int(x0 + xs.min()), right=int(x0 + xs.max() + 1), row=cy)
+    soles = cfg.get('soles', {})
+    # A blade tip or planted hand a few px below the soles would hang under the floor pivot; the floor
+    # covers it, so clear those rows of the pose (counted in the audit).
+    pixels = np.asarray(keyed).copy()
+    trimmed = {}
+    for pose, (sole, _, _) in soles.items():
+        c = cells[pose]
+        x0, y0, w, h = c['cell']
+        below = mask[sole:y0 + h, x0:x0 + w]
+        trimmed[pose] = int(below.sum())
+        pixels[sole:y0 + h, x0:x0 + w, 3] = 0
+        below[:] = False
+        c['bottom'] = min(c['bottom'], sole)
+    keyed = Image.fromarray(pixels, 'RGBA')
+    keyed.save(ASSETS / name, optimize=True)
     # One floor per sheet row: the lowest sole of the grounded poses in that row.
     floors = {}
     for pose, c in cells.items():
         if pose not in cfg['airborne']:
-            floors[c['row']] = max(floors.get(c['row'], 0), c['bottom'])
+            floors[c['row']] = max(floors.get(c['row'], 0), soles[pose][0] if pose in soles else c['bottom'])
     for r in range(rows):
         if r not in floors and any(c['row'] == r for c in cells.values()):
             # A row of airborne poses only: carry the first row's floor down by the cell pitch.
             floors[r] = floors[0] + round(r * height / rows)
     idle = body_height(cfg['idle'])
-    if cfg.get('metric') == 'feet':
+    if cfg.get('metric') == 'hair':
+        # The scythe held above the head is drawn at a slightly different height in the sheet, so
+        # scale by hair top to sole: the first row with at least 3 light, neutral hair pixels.
+        hair = cfg['hairTop']
+        rgba = np.asarray(Image.open(ASSETS / idle['source']).convert('RGBA')).astype(int)
+        idle['hairTop'] = hair_top(rgba, hair['idle'])
+        idle['hairDisplayPx'] = (idle['bodyBottom'] - idle['hairTop']) * idle['displayPerSourcePx']
+        sheet_rgba = np.asarray(Image.open(ASSETS / name).convert('RGBA')).astype(int)
+        tops = {p: hair_top(sheet_rgba, hair['sheet'][p]) for p in cfg['reference']}
+        reference = [floors[cells[p]['row']] - tops[p] for p in cfg['reference']]
+        sheet_body = sum(reference) / len(reference)
+        scale = idle['hairDisplayPx'] / sheet_body
+        idle['sheetHairTop'] = tops
+    elif cfg.get('metric') == 'feet':
         idle['feetSourcePx'] = feet_span(np.asarray(Image.open(ASSETS / idle['source']).convert('RGBA'))[..., 3] >= 128)
         idle['feetDisplayPx'] = idle['feetSourcePx'] * idle['displayPerSourcePx']
         reference = []
@@ -239,6 +315,10 @@ def measure(boss, sheet):
         scale = idle['bodyDisplayPx'] / sheet_body
     for pose, c in cells.items():
         x0, w = c['cell'][0], c['cell'][2]
+        if pose in soles:
+            # A blade tip or hand below or beside the soles: the measured shoe span is the support.
+            c['foot'] = (soles[pose][1] + soles[pose][2]) / 2 - x0
+            continue
         # Horizontal anchor: midpoint of the lowest 3.5 percent of the figure (the support feet).
         band = max(2, round((c['bottom'] - c['top']) * .035))
         ys, xs = np.nonzero(mask[c['bottom'] - band:c['bottom'], x0:x0 + w])
@@ -267,7 +347,7 @@ def measure(boss, sheet):
         scale *= reach['factor']
     poses = {}
     for pose, c in cells.items():
-        floor = floors[c['row']]
+        floor = soles[pose][0] if pose in soles else floors[c['row']]
         x0, y0, w, h = c['cell']
         foot = c['foot']
         box_h = floor - c['top']
@@ -275,7 +355,7 @@ def measure(boss, sheet):
         legacy = round(target)
         poses[pose] = dict(crop=[x0, y0, w, h], pivot=[int(round(foot)), int(floor - y0)], height=legacy,
                            sheetBox=[c['left'], c['top'], c['right'] - c['left'], box_h],
-                           liftSheetPx=int(floor - c['bottom']), liftDisplayPx=round((floor - c['bottom']) * scale, 3),
+                           liftSheetPx=int(floor - c['bottom']), liftDisplayPx=round(float(floor - c['bottom']) * scale, 3),
                            scaleError=round(legacy / target - 1, 5))
     lifted = cfg.get('liftedFoot', [])
     if lifted:
@@ -289,6 +369,8 @@ def measure(boss, sheet):
             poses[pose]['pivot'][0] = int(round((c['left'] + c['right']) / 2 - c['cell'][0] - shift))
     audit = dict(sheet=Path(sheet).name, sheetSha256=sha(sheet), source=name, sourceSha256=sha(ASSETS / name),
                  key=dict(backgroundMagenta=BACKGROUND, spillLimit=SPILL, edgeWidth=EDGE, **stats),
+                 **({'soles': {p: dict(sole=v[0], shoes=v[1:], trimmedPixels=trimmed[p]) for p, v in soles.items()}}
+                    if soles else {}),
                  idle=idle, floors={str(k): v for k, v in sorted(floors.items())},
                  referencePoses=cfg['reference'], referenceMetric=cfg.get('metric', 'height'), sheetBodyPx=sheet_body,
                  fit=fit, **({'reachFit': reach} if reach else {}), displayPerSheetPx=scale,

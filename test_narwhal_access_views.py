@@ -32,7 +32,7 @@ for tick in range(1,15001):
     target=w.shadow if stage=='inner' else w.primary
     dx=target.x-trip.actor.x
     if stage=='inner' and 'inside' not in views:
-        capture('inside','shadow',tick-1)
+        capture('inside','phantom-ready',tick-1)
         assert s.story.node==inner
     if stage=='weak' and 'return' not in views:
         capture('return','whale',tick-1)

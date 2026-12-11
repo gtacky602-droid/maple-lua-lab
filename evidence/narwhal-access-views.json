@@ -6,7 +6,7 @@
     "arrival": {
       "camera": 0,
       "flip": false,
-      "height": 212,
+      "height": 244,
       "node": "narwhal-star-sea",
       "platforms": [
         {
@@ -33,7 +33,7 @@
     "inside": {
       "camera": 0,
       "flip": true,
-      "height": 140,
+      "height": 140.0,
       "node": "narwhal-inner-echo",
       "platforms": [
         {
@@ -52,7 +52,7 @@
           "y": 355
         }
       ],
-      "pose": "shadow",
+      "pose": "phantom-ready",
       "tick": 6511,
       "x": 480,
       "y": 480
@@ -60,7 +60,7 @@
     "return": {
       "camera": 0,
       "flip": true,
-      "height": 159,
+      "height": 29.765159289391335,
       "node": "narwhal-star-sea",
       "platforms": [
         {
@@ -81,8 +81,8 @@
       ],
       "pose": "whale",
       "tick": 6915,
-      "x": 480,
-      "y": 468
+      "x": 385.3557328015952,
+      "y": 274.9675846186245
     }
   }
 }

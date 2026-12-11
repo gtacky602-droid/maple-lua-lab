@@ -516,6 +516,44 @@ return function(C)
   end
   C.drawBossPose(f,art,x,y,h,mode,profile,swimPose,nil,8,e.dir>0)
  end
+ -- Phantom key poses from the order-35 sheet (evidence/narwhal-weekly-pose-audit.json). Each sprite's
+ -- legacy height is its height when the 140 px idle grid is drawn at 140 px and its pivot is the sole
+ -- line, so 140*legacy/140 keeps one scale and floor. All cells face right like the idle except the
+ -- collapse, which is mirrored.
+ local phantomFacesLeft={['phantom-collapse']=true}
+ local slashTell={WV12=312,['WV12.vishap']=252,['WV12.jellyfish']=330}
+ local function phantomStep(c,t)
+  local id=c.id
+  if id=='WV08' then
+   -- ALL_DEVOURING_NARWHAL.md WV08: the blade goes vertical -> horizontal -> spin for the cuts at
+   -- 84, 132 and 180 (each delayed rift belongs to the cut before it).
+   return t<42 and 'phantom-ready' or t<132 and 'phantom-vertical' or t<180 and 'phantom-horizontal' or 'phantom-spin'
+  elseif id=='WV09' then
+   -- Sword drawn back until the throw; empty hand while the thrown sword is on screen; once it is
+   -- caught (or expired off screen, re-formed in hand) the sword is back.
+   if t<c.move.launches[1] then return 'phantom-vertical' end
+   return #c.shots>0 and 'phantom-throw' or 'phantom-ready'
+  elseif id=='WV10' then
+   return t<c.move.recovery and 'phantom-gather' or 'phantom-ready'
+  elseif id=='WV11' then
+   -- Light gathered at the chest; a broken kernel drops the phantom for the 96 tick stagger.
+   return c.successUntil and 'phantom-collapse' or 'phantom-gather'
+  elseif slashTell[c.key] then
+   -- The summoned forms come from the gathered light; the phantom's own cut is re-told at slashTell.
+   return t<slashTell[c.key] and 'phantom-gather' or 'phantom-horizontal'
+  end
+  return 'phantom-ready'
+ end
+ local function phantomPose(c)
+  if not c then return 'phantom-ready' end
+  local t=c.t
+  if (c.id=='WV08' or slashTell[c.key]) and t>=c.move.recovery then
+   -- Hold the last cut for 30 ticks of RECOVERY, then stand ready.
+   return t-c.move.recovery<30 and phantomStep(c,c.move.recovery-1) or 'phantom-ready'
+  end
+  return phantomStep(c,t)
+ end
+ controller.phantomPose=phantomPose
  function controller.observe(f,s,w,spec,mode,profile)
   local v,e,c,stage=f.weeklyBoss,w.primary,w.cast,w.stage
   local scene=s.story.node==spec.innerNode and 'inner' or 'outer'
@@ -557,8 +595,11 @@ return function(C)
     drawWhale(back,s,w,spec,mode,profile)
    end
   elseif shadow and shadow.hp>0 then
-   local height=c and c.successUntil and 123 or 140
-   C.drawTallerHumanArt(back,C.narwhalWeeklyArt.shadow,shadow.x-s.camera,spec.floorY,height,mode,profile,shadow.dir<0,nil,w.clock/60)
+   -- The kneeling collapse replaces the old 123 px squash of the kernel stagger.
+   b.pose=phantomPose(c)
+   local art=C.narwhalWeeklyArt[b.pose]
+   C.drawTallerHumanArt(back,art,shadow.x-s.camera,spec.floorY,140*art.profiles.legacy.height/140,mode,profile,
+    (shadow.dir<0)~=(phantomFacesLeft[b.pose]==true),nil,w.clock/60)
   end
   if #back.draws>0 then
    table.move(f.draws,1,#f.draws,#back.draws+1,back.draws)

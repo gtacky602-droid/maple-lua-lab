@@ -242,7 +242,7 @@ async function play(){
  });
  await wait(()=>window.lab.frame.paused);
  const kernel=await frame();
- assert.equal(kernel.draws[0].source,'narwhal-phantom-idle-source-v1.png');
+ assert.equal(kernel.draws[0].source,'narwhal-weekly-poses-source-v1.png');
  assert.ok(kernel.weeklyBoss.narwhal.object.time>=280);
  const kernelText=await page.locator('#weeklyNarwhalObjectText').textContent();
  assert.match(kernelText,/通常攻撃をあと4回 ｜ 残り[45]\.\d秒/);
