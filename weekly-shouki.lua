@@ -647,6 +647,58 @@ return function(C)
    return (u<.5 and 1 or -1)*side[1]*arm,side[2]*arm
   end
  end
+ -- Full-body key poses from the order-39 sheet (evidence/shouki-weekly-pose-audit.json), drawn from
+ -- WN08 t90 on and through P2; P1 and the overload keep the upper body. Every cell faces the viewer;
+ -- the second value mirrors the pose (the raised leg of WN09 toward its step, the lean of WN12 toward
+ -- its run). The pivot is the chest core's column on the lowest foot tip.
+ local fullHold={WN09=true,WN10=true,WN11=true,WN12=true,WN13=true}
+ local function fullStep(w,c,spec,t)
+  local id=c.id
+  if id=='WN09' then
+   -- Knee up from t0..42, step [102,114) at target-75 and [192,204) at target+75: the raised leg
+   -- (drawn on the right) and the stamping stance turn toward each landing.
+   local i=t<150 and 1 or 2
+   local b=castShape(spec,c,i)
+   local mirror=(b.lo+b.hi)/2<w.primary.x
+   if t<42 then return 'full-ready' elseif t<102 then return 'full-lift',mirror elseif t<150 then return 'full-stomp',mirror
+   elseif t<192 then return 'full-lift',mirror end
+   return 'full-stomp',mirror
+  elseif id=='WN10' then
+   -- Five orbs gathered at the chest and sent from the rings.
+   return t<48 and 'full-ready' or 'full-core'
+  elseif id=='WN11' or id=='WN13' then
+   -- Arms spread over the three marks / the two sweeping bands.
+   return t<60 and 'full-ready' or 'full-spread'
+  elseif id=='WN12' then
+   -- Whole body leans forward from t0 and runs along c.dir (drawn leaning right).
+   return 'full-charge',c.dir<0
+  end
+  return 'full-ready'
+ end
+ local function fullPose(w,c,spec)
+  local name,t=w.stage,w.stageTick
+  if name=='p1' or name=='overload' then return end
+  if name=='rise' then
+   -- WN08: the upper body draws back until t90, the legs extend and land toe first at t180 (the one
+   -- shake), then both palms close the shield ring on the chest.
+   if t<90 then return end
+   return t<150 and 'full-rise' or t<180 and 'full-lift' or t<204 and 'full-stomp' or 'full-core'
+  elseif name=='trial' then return 'full-core'
+  elseif name=='failure' then return t<spec.moves.WN16.recovery and 'full-spread' or 'full-ready'
+  elseif name=='collapse' then
+   -- WN17: the core ring breaks, then the knee and one hand drop; rise from RECOVERY.
+   local m=spec.moves.WN17
+   return t<24 and 'full-core' or t<m.recovery and 'full-kneel' or 'full-rise'
+  end
+  if not c then return 'full-ready' end
+  -- Hold the last pose for 30 ticks of RECOVERY, then stand ready.
+  if fullHold[c.id] and c.t>=c.move.recovery then
+   if c.t-c.move.recovery<30 then return fullStep(w,c,spec,c.move.recovery-1) end
+   return 'full-ready'
+  end
+  return fullStep(w,c,spec,c.t)
+ end
+ controller.fullPose=fullPose
  local function drawGiantArms(frame,s,w,c,spec,profile,shapeFor,suppressed)
   if not c or not c.dir or (c.id~='WN01' and c.id~='WN02') then return end
   local parts=C.shoukiGiantArmSheetArt
@@ -792,7 +844,9 @@ return function(C)
   local card={rise='WN08',overload='WN07',trial='WN15',failure='WN16',collapse='WN17'}
   local armored=armorPhase(w)
   b.x,b.y,b.shoukiStage=e.x,e.y,name
-  b.formName=armored and '上半身・装甲起動後' or '上半身'
+  local full,mirror=fullPose(w,c,spec)
+  b.fullPose=full
+  b.formName=full and '全身・装甲起動後' or armored and '上半身・装甲起動後' or '上半身'
   b.label=c and c.move.title or label[name] or '構え'
   b.move=c and c.id or card[name];b.moveTick=c and c.t or w.stageTick
   b.damageable=e.hp>0 and not e.invulnerable and not (name=='p2' and w.shield>0)
@@ -838,8 +892,15 @@ return function(C)
   -- Put the oversized machine behind the party and its combat cues.
   local bodyFrame={draws={},clipToViewport=spec.openingPose.clipToViewport,rectBatches=f.rectBatches}
   local art=C.shoukiWeeklyArt.upper
-  local pose=machinePose(w,c,spec)
-  if pose then
+  local pose=not full and machinePose(w,c,spec)
+  if full then
+   -- One scale for every full-body pose: the standing pose's chest core (fullCoreLegacy above the
+   -- sole) lands on the terminal's aim point, the same point the WN14 shot and core ring use.
+   local _,coreY=aimPoint(w,spec,'core')
+   art=C.shoukiWeeklyArt[full]
+   C.drawFieldDisplayArt(bodyFrame,art,e.x-s.camera,y,art.profiles.legacy.height*(y-coreY)/spec.fullCoreLegacy,
+    mode,profile,mirror or false)
+  elseif pose then
    C.drawBossPose(bodyFrame,art,e.x-s.camera,y,spec.artHeight,mode,profile,pose,nil,8)
   else
    C.drawFieldDisplayArt(bodyFrame,art,e.x-s.camera,y,spec.artHeight,mode,profile,false)

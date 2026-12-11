@@ -18,9 +18,9 @@
   "only_manual_actor_collects": true,
   "art_heights": {
     "upper": 1160,
-    "armored": 1160,
-    "trial": 1160,
-    "collapse": 1160
+    "armored": 306.616136313251,
+    "trial": 308.14158972774476,
+    "collapse": 247.12345314799333
   },
   "upper_width": 1392.6417704011064,
   "upper_extends_past_edges": true,
@@ -31,9 +31,9 @@
   "waist_clearance": 0,
   "waist_aligned_in_all_profiles": true,
   "armoredCore": {
-    "y": 298.69986168741355,
     "x": 480,
-    "exposed": true
+    "exposed": true,
+    "y": 298.69986168741355
   },
   "armoredOutline": [
     {

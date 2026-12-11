@@ -1,0 +1,298 @@
+{
+ "sheet": "sheet39.png",
+ "sheetSha256": "a4e7bd5e935d39372f627c6225ba1cb8b4313525fc30681a3416564a22a246ab",
+ "source": "shouki-weekly-poses-source-v1.png",
+ "sourceSha256": "1dc7bc33647b4c60997e7508e6bf99ffc2fcbcbcc5e5dd5023f5a0805abc87f2",
+ "key": {
+  "backgroundMagenta": 48,
+  "spillLimit": 12,
+  "edgeWidth": 2,
+  "background": 1286006,
+  "despilledEdgePixels": 26095,
+  "edgePixelsAboveSpill": 0,
+  "opaquePixelsAboveBackground": 24250,
+  "droppedSpecks": 11,
+  "mode": "connected",
+  "coreDistance": 30,
+  "filledHolePixels": 1063
+ },
+ "soles": {
+  "full-ready": {
+   "sole": 432,
+   "shoes": [
+    225,
+    225
+   ],
+   "trimmedPixels": 0
+  },
+  "full-lift": {
+   "sole": 432,
+   "shoes": [
+    665,
+    665
+   ],
+   "trimmedPixels": 0
+  },
+  "full-stomp": {
+   "sole": 425,
+   "shoes": [
+    1106,
+    1106
+   ],
+   "trimmedPixels": 0
+  },
+  "full-core": {
+   "sole": 432,
+   "shoes": [
+    1549,
+    1549
+   ],
+   "trimmedPixels": 0
+  },
+  "full-charge": {
+   "sole": 855,
+   "shoes": [
+    214,
+    214
+   ],
+   "trimmedPixels": 0
+  },
+  "full-spread": {
+   "sole": 872,
+   "shoes": [
+    668,
+    668
+   ],
+   "trimmedPixels": 0
+  },
+  "full-kneel": {
+   "sole": 867,
+   "shoes": [
+    1110,
+    1110
+   ],
+   "trimmedPixels": 0
+  },
+  "full-rise": {
+   "sole": 866,
+   "shoes": [
+    1547,
+    1547
+   ],
+   "trimmedPixels": 0
+  }
+ },
+ "mirrored": [
+  "full-charge"
+ ],
+ "rowEdges": [
+  0,
+  443,
+  887
+ ],
+ "idle": {
+  "source": "shouki-idle-source-v1.png",
+  "box": [
+   87,
+   14,
+   868,
+   1480
+  ],
+  "bodyTop": 256,
+  "bodyBottom": 1494,
+  "bodySourcePx": 1238,
+  "displayPerSourcePx": 0.16216216216216217,
+  "bodyDisplayPx": 200.75675675675677,
+  "legacyHeight": 240,
+  "anchorX": 0.5
+ },
+ "floors": {
+  "0": 432,
+  "1": 872
+ },
+ "referencePoses": [
+  "full-ready"
+ ],
+ "referenceMetric": "height",
+ "sheetBodyPx": 426.0,
+ "fit": null,
+ "displayPerSheetPx": 0.471259992386753,
+ "poses": {
+  "full-ready": {
+   "crop": [
+    96,
+    0,
+    252,
+    443
+   ],
+   "pivot": [
+    129,
+    432
+   ],
+   "height": 201,
+   "sheetBox": [
+    98,
+    6,
+    248,
+    426
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00121
+  },
+  "full-lift": {
+   "crop": [
+    534,
+    0,
+    258,
+    443
+   ],
+   "pivot": [
+    131,
+    432
+   ],
+   "height": 202,
+   "sheetBox": [
+    536,
+    4,
+    254,
+    428
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00149
+  },
+  "full-stomp": {
+   "crop": [
+    957,
+    0,
+    295,
+    443
+   ],
+   "pivot": [
+    149,
+    425
+   ],
+   "height": 183,
+   "sheetBox": [
+    959,
+    36,
+    291,
+    389
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00175
+  },
+  "full-core": {
+   "crop": [
+    1423,
+    0,
+    253,
+    443
+   ],
+   "pivot": [
+    126,
+    432
+   ],
+   "height": 202,
+   "sheetBox": [
+    1425,
+    4,
+    249,
+    428
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00149
+  },
+  "full-charge": {
+   "crop": [
+    61,
+    443,
+    333,
+    444
+   ],
+   "pivot": [
+    153,
+    412
+   ],
+   "height": 175,
+   "sheetBox": [
+    63,
+    483,
+    329,
+    372
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00176
+  },
+  "full-spread": {
+   "crop": [
+    490,
+    443,
+    352,
+    444
+   ],
+   "pivot": [
+    178,
+    429
+   ],
+   "height": 202,
+   "sheetBox": [
+    492,
+    443,
+    348,
+    429
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00084
+  },
+  "full-kneel": {
+   "crop": [
+    971,
+    443,
+    272,
+    444
+   ],
+   "pivot": [
+    139,
+    424
+   ],
+   "height": 162,
+   "sheetBox": [
+    973,
+    524,
+    268,
+    343
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00221
+  },
+  "full-rise": {
+   "crop": [
+    1417,
+    443,
+    269,
+    444
+   ],
+   "pivot": [
+    130,
+    423
+   ],
+   "height": 171,
+   "sheetBox": [
+    1419,
+    503,
+    265,
+    363
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00039
+  }
+ }
+}

@@ -45,7 +45,14 @@ def events(s,key):
     return [e for e in s.events.values() if e.kind=='shouki:'+key]
 
 def machine_art(s):
-    return [d for d in core.frame(s,'sprite').draws.values() if d.source=='shouki-idle-source-v1.png']
+    return [d for d in core.frame(s,'sprite').draws.values()
+            if d.source in ('shouki-idle-source-v1.png','shouki-weekly-poses-source-v1.png')]
+
+
+def full_height(pose,spec):
+    # Every full-body pose shares one scale: the standing pose's core sits on the aim point.
+    art=getattr(core.shoukiWeeklyArt,pose)
+    return art.profiles.legacy.height*(1160*113/723)/spec.fullCoreLegacy
 
 
 def art(s):
@@ -211,11 +218,12 @@ ticks(core,s,1)
 assert w.charge==100 and not len(w.blocks)
 enter_p2(s,w,spec,100)
 armored=art(s)
-assert list(armored.box.values())==list(upper.box.values())
-assert (armored.h,armored.y,w.primary.hitTop)==(1160,480,315)
+# P2 draws the order-39 full body (standing pose) on screen instead of the giant upper body.
+assert core.frame(s).weeklyBoss.fullPose=='full-ready' and armored.source=='shouki-weekly-poses-source-v1.png'
+assert abs(armored.h-full_height('full-ready',spec))<1e-9 and (armored.y,w.primary.hitTop)==(480,315)
 core_hint=core.frame(s).weeklyBoss.shouki.core
 assert core_hint.exposed and core_hint.x==w.primary.x and abs(core_hint.y-(480-1160*113/723))<1e-7
-assert 21<core_hint.y<480 and armored.y-armored.h<0
+assert 21<core_hint.y<480 and armored.y-armored.h>0
 core_outline=[{k:d[k] for k in ('x','y','w','h','color','opacity') if d[k] is not None}
               for d in core.frame(s,'sprite').draws.values() if d.kind=='rect' and d.color=='#b9f2a9'
               and abs(d.x-core_hint.x)<=22 and abs(d.y-core_hint.y)<=22]
@@ -267,10 +275,11 @@ attack(s,w.primary.x,10000)
 assert w.shield==99
 start_trial(s,w,spec)
 trial=art(s)
-assert (trial.h,trial.y)==(1160,480)
+assert core.frame(s).weeklyBoss.fullPose=='full-core'
+assert abs(trial.h-full_height('full-core',spec))<1e-9 and trial.y==480
 core_hint=core.frame(s).weeklyBoss.shouki.core
 assert not core_hint.exposed and abs(core_hint.y-(480-1160*113/723))<1e-7
-assert 21<core_hint.y<480 and trial.y-trial.h<0
+assert 21<core_hint.y<480 and trial.y-trial.h>0
 for i,target in enumerate(list(w.targets.values()),1):
     old=lua.table_from({'id':1,'x':target.x-30,'y':480,'dir':1,'range':110,'atk':100,'mult':1,'gain':0,
                         'limit':1,'element':'physical','color':'#fff','playerInputAt':w.trialOpened-.2})
@@ -290,7 +299,9 @@ ticks(core,s,120)
 assert w.stage=='collapse' and len(events(s,'WN14:core-hit'))==1
 ticks(core,s,60-w.stageTick)
 assert not w.primary.invulnerable and core.frame(s).weeklyBoss.shouki.exposure==600
-assert_floor_pose(s,spec.floorY)
+collapsed=art(s)
+assert core.frame(s).weeklyBoss.fullPose=='full-kneel' and collapsed.y==spec.floorY
+assert abs(collapsed.h-full_height('full-kneel',spec))<1e-9
 assert core.frame(s).weeklyBoss.shouki.core is None
 n=w.primary.hp
 attack(s,w.primary.x)
@@ -396,7 +407,7 @@ assert again.weeklySlots[uid].primary.hp==0 and again.story.quests[quest].status
 
 result={'live_durations':checked,'upper_hits_share_hp':True,'independent_floor_and_matrix_cooldown':True,
         'wind_and_heal':True,'paired_electro_six_seconds':True,'only_manual_actor_collects':True,
-        'art_heights':{'upper':upper.h,'armored':armored.h,'trial':trial.h,'collapse':1160},
+        'art_heights':{'upper':upper.h,'armored':armored.h,'trial':trial.h,'collapse':collapsed.h},
         'upper_width':upper.w,'upper_extends_past_edges':True,'machine_behind_party':True,
         'upper_torso_ends_at_source_row':737,'upper_waist_y':upper.y,
         'floor_y':spec.floorY,'waist_clearance':spec.floorY-upper.y,'waist_aligned_in_all_profiles':True,

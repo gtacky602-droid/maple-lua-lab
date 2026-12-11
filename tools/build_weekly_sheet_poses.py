@@ -193,6 +193,38 @@ BOSSES = {
         # height; the blades held out in front must stay on screen from there.
         reachFit=dict(minX=82, maxX=878, margin=2, drawPerLegacy=136 / 136),
     ),
+    'shouki': dict(
+        idle='shouki-idle-sprites.json',
+        grid=(4, 2),
+        # Order-39 sheet, the full-body form (WN08 from t90 and P2; the P1 upper form keeps its art).
+        # Every cell faces the viewer like the idle.  The forward-lean charge (cell 5) leans left in the
+        # sheet and is mirrored so it leans right, the facing weekly-shouki.lua flips from (the machine
+        # is left-right symmetric).  The tomoe rings behind the back are part of every cell.
+        poses=['full-ready', 'full-lift', 'full-stomp', 'full-core', 'full-charge', 'full-spread', 'full-kneel',
+               'full-rise'],
+        mirror=['full-charge'],
+        # The top ring of full-spread starts on sheet row 443, one row above the even line 443.5.
+        rowEdges=[0, 443, 887],
+        # Scale by the whole figure (top ring to the lowest foot tip) of the standing pose; the drawn
+        # size is set in weekly-shouki.lua so the chest core sits on the terminal's aim point.
+        reference=['full-ready'],
+        # Every pose stands on its own lowest foot tip or knee (sheet px) and its pivot is the column
+        # of the chest core (gold ring centroid), so the core stays over the boss x: [sole, coreX, coreX].
+        # The drawn size is fixed by the aim point, so it cannot shrink: full-charge (mirrored, core at
+        # x 184) puts its pivot 30 px ahead of the core instead, so the reaching hand stays 2 px on screen
+        # where WN12 ends (x 132 / 828).
+        soles={'full-ready': [432, 225, 225], 'full-lift': [432, 665, 665], 'full-stomp': [425, 1106, 1106],
+               'full-core': [432, 1549, 1549], 'full-charge': [855, 214, 214], 'full-spread': [872, 668, 668],
+               'full-kneel': [867, 1110, 1110], 'full-rise': [866, 1547, 1547]},
+        airborne=[],
+        accents=[],
+        # The violet core, tomoe and trim lie close to #FF00FF: key only pixels within 30 of the sheet
+        # background (its own noise stays within 25), and restore the enclosed glints of the core.
+        key='connected',
+        core=30,
+        fillHoles=40,
+        fitColumns=True,
+    ),
 }
 
 
@@ -283,13 +315,39 @@ def measure(boss, sheet):
     name = f'{boss}-weekly-poses-source-v1.png'
     cols, rows = cfg['grid']
     height, width = mask.shape
+    # Row boundaries: even by default, or measured where a figure reaches a pixel past the even line.
+    edges = cfg.get('rowEdges') or [round(r * height / rows) for r in range(rows + 1)]
+    if cfg.get('fillHoles'):
+        # Glints drawn close to the background colour inside the art (a glowing core): restore enclosed
+        # transparent specks smaller than fillHoles px with the sheet's own colours.  Larger enclosed
+        # gaps (between limbs) stay transparent.
+        holes, _ = ndimage.label(~mask)
+        border = set(np.unique(np.concatenate([holes[0], holes[-1], holes[:, 0], holes[:, -1]])))
+        sizes = np.bincount(holes.ravel())
+        small = np.isin(holes, [i for i, n in enumerate(sizes) if i and i not in border and n < cfg['fillHoles']])
+        pixels = np.asarray(keyed).copy()
+        pixels[small, :3] = np.asarray(Image.open(sheet).convert('RGB'))[small]
+        pixels[small, 3] = 255
+        mask = mask | small
+        keyed = Image.fromarray(pixels, 'RGBA')
+        stats['filledHolePixels'] = int(small.sum())
+    for pose in cfg.get('mirror', []):
+        # A cell drawn facing the other way: mirror it inside its grid cell.
+        i = cfg['poses'].index(pose)
+        x0, x1 = round(i % cols * width / cols), round((i % cols + 1) * width / cols)
+        y0, y1 = edges[i // cols], edges[i // cols + 1]
+        pixels = np.asarray(keyed).copy()
+        pixels[y0:y1, x0:x1] = pixels[y0:y1, x0:x1][:, ::-1]
+        mask = mask.copy()
+        mask[y0:y1, x0:x1] = mask[y0:y1, x0:x1][:, ::-1]
+        keyed = Image.fromarray(pixels, 'RGBA')
     labels, _ = ndimage.label(mask, structure=np.ones((3, 3)))
     objects = ndimage.find_objects(labels)
     cells = {}
     for i, pose in enumerate(cfg['poses']):
         cx, cy = i % cols, i // cols
         x0, x1 = round(cx * width / cols), round((cx + 1) * width / cols)
-        y0, y1 = round(cy * height / rows), round((cy + 1) * height / rows)
+        y0, y1 = edges[cy], edges[cy + 1]
         if cfg.get('fitColumns'):
             # Figures drawn slightly past the even column lines: give the pose every component whose
             # middle lies in its cell, and narrow or widen the crop to them (the row band is kept).
@@ -427,6 +485,8 @@ def measure(boss, sheet):
                  key=dict(backgroundMagenta=BACKGROUND, spillLimit=SPILL, edgeWidth=EDGE, **stats),
                  **({'soles': {p: dict(sole=v[0], shoes=v[1:], trimmedPixels=trimmed[p]) for p, v in soles.items()}}
                     if soles else {}),
+                 **({'mirrored': cfg['mirror']} if cfg.get('mirror') else {}),
+                 **({'rowEdges': edges} if cfg.get('rowEdges') else {}),
                  idle=idle, floors={str(k): v for k, v in sorted(floors.items())},
                  referencePoses=cfg['reference'], referenceMetric=cfg.get('metric', 'height'), sheetBodyPx=sheet_body,
                  fit=fit, **({'reachFit': reach} if reach else {}), displayPerSheetPx=scale,
