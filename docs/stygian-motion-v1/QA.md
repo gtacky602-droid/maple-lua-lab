@@ -136,8 +136,8 @@ def shifted(key, offset):
             for a, b, k in by[key]['active_windows']]
 assert by['FK07']['active_windows'] == shifted('FK03', 0) + shifted('FK04', 204)
 assert by['FK07']['variants'][0]['active_windows'] == shifted('FK03', 0) + shifted('FK05', 204)
-assert by['XB07']['active_windows'] == shifted('XB01', 0) + shifted('XB02', 108)
-assert by['XB07']['variants'][0]['active_windows'] == shifted('XB02', 0) + shifted('XB03', 156)
+assert by['XB07']['active_windows'] == shifted('XB01', 0) + shifted('XB02', 148)
+assert by['XB07']['variants'][0]['active_windows'] == shifted('XB02', 0) + shifted('XB03', 190)
 assert by['XB07']['variants'][1]['active_windows'] == shifted('XB05', 0) + shifted('XB06', 180)
 print('49 items: structure, coverage and 5 composite timelines OK')
 ```
