@@ -517,7 +517,7 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
         core['stygian'+name+'Art']=stygian_layers(parts)
     core.stygianWandererArt=lua.table(left=companion_art.wanderer.left,right=companion_art.wanderer)
     core.stygianBeidouArt.idle=lua.table(left=companion_art.beidou.left,right=companion_art.beidou)
-    for name in ('Capitano','Xbalanque'):
+    for name in ('Xbalanque',):
         sockets=json.loads((ROOT/f'assets/{name.lower()}-stygian-generation-v1.json').read_bytes())['hand_sockets']
         core['stygian'+name+'Art'].hands=lua.table_from(sockets,recursive=True)
     stygian_geometry=lua.execute((ROOT/'stygian-geometry.lua').read_text(encoding='utf8'))

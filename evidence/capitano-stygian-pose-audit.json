@@ -1,14 +1,14 @@
 {
- "sheet": "隊長 氷剣の8ポーズ（順42）.png",
- "sheetSha256": "e47ba3017d90d949c76186efc7b27bbc9c197d1bbedd915134fa3177486f1e11",
+ "sheet": "隊長 新頭身 待機＋8ポーズ（順46）.png",
+ "sheetSha256": "1c8b755606567574aadc10aa5d69910fcbdfbefadf276643008c5f9c99dd9d74",
  "sources": {
   "right": {
    "file": "capitano-poses-right-source-v1.png",
-   "sha256": "cf1f497f0d0ed3c12747a5c27d5403283afc0b9b82b93fc3e84abf68d2006f33"
+   "sha256": "691890d5cc7b802ecd7f35e43d133da370c65aacbae4603403ad985a1101e385"
   },
   "left": {
    "file": "capitano-poses-left-source-v1.png",
-   "sha256": "b4cb208d8d8b009c89a9af613610c1d281a60c7705edb84c401a002a58543dab"
+   "sha256": "764396469dcf1496816786d55ac885f2c6539197a8564d6882c82bb173eb2fb6"
   }
  },
  "key": {
@@ -16,324 +16,302 @@
   "spillLimit": 12,
   "edgeWidth": 2,
   "coreDistance": 90,
-  "background": 1196503,
-  "despilledEdgePixels": 14719,
+  "background": 1176907,
+  "despilledEdgePixels": 23389,
   "edgePixelsAboveSpill": 0,
-  "opaquePixelsAboveBackground": 65,
-  "droppedSpecks": 0,
+  "opaquePixelsAboveBackground": 100,
+  "droppedSpecks": 9,
   "mode": "connected"
  },
  "swordGrowPx": 12,
- "accentColor": "#c3e3fd",
- "battle": {
-  "source": "capitano-battle-right-source-v1.png",
-  "box": [
-   313,
-   105,
-   616,
-   1067
-  ],
-  "bodyTop": 105,
-  "bodyBottom": 1172,
-  "bodySourcePx": 1067,
-  "displayPerSourcePx": 0.14245548266166824,
-  "bodyDisplayPx": 152.00000000000003,
-  "legacyHeight": 152,
-  "anchorX": 0.5243506493506493
+ "accentColor": "#cbe3fd",
+ "targetBodyPx": 120,
+ "humanReference": {
+  "childe-weekly-bow-ready-sprites-v1.json": 112,
+  "signora-weekly-frost-ready-sprites-v1.json": 120
  },
- "referencePose": "guard",
- "referenceSheetBodyPx": 370,
+ "referencePose": "idle",
+ "referenceSheetBodyPx": 381,
  "sheetRowFloors": {
-  "0": 384,
-  "1": 859
+  "0": 399,
+  "1": 839,
+  "2": 1268
  },
- "displayPerSheetPx": 0.4108108108108109,
+ "displayPerSheetPx": 0.31496062992125984,
  "poses": {
-  "guard": {
+  "idle": {
    "sheetBox": [
-    44,
-    14,
-    285,
-    370
+    28,
+    18,
+    254,
+    381
    ],
-   "sole": 384,
+   "sole": 399,
    "components": 1,
    "columnLine": [
     0,
-    444
+    400
    ],
    "rowFloorGapSheetPx": 0,
-   "trimmedBelowSole": 143,
+   "trimmedBelowSole": 0,
    "anchor": "lowest 3.5 percent of the body",
    "right": {
     "crop": [
      0,
-     98,
-     293,
-     374
+     42,
+     262,
+     385
     ],
     "pivot": [
-     196,
-     374
+     176,
+     385
     ]
    },
    "left": {
     "crop": [
-     2297,
-     98,
-     293,
-     374
+     2466,
+     42,
+     262,
+     385
     ],
     "pivot": [
-     96,
-     374
+     86,
+     385
     ]
    },
-   "height": 152,
-   "scaleError": -0.0,
-   "frontDisplayPx": 38.0,
-   "backDisplayPx": 79.08,
-   "bodyHeightDisplayPx": 152.0,
-   "swordPixels": 2254,
+   "height": 120,
+   "scaleError": 0.0,
+   "frontDisplayPx": 25.67,
+   "backDisplayPx": 54.33,
+   "bodyHeightDisplayPx": 120.0,
+   "swordPixels": 1875,
    "swordDisplay": {
-    "front": 13.76,
-    "back": 77.44,
-    "top": 50.12,
-    "bottom": 0.0
+    "front": -27.56,
+    "back": 53.7,
+    "top": 45.98,
+    "bottom": 0.94
    },
    "bladeDisplay": {
     "base": [
-     8.42,
-     50.12
+     -27.87,
+     45.98
     ],
     "tip": [
-     -77.44,
-     0.41
+     -53.7,
+     1.26
     ]
    }
   },
   "cleave": {
    "sheetBox": [
-    513,
-    64,
-    351,
-    320
+    426,
+    61,
+    320,
+    338
    ],
-   "sole": 384,
+   "sole": 399,
    "components": 1,
    "columnLine": [
-    444,
-    887
+    400,
+    799
    ],
    "rowFloorGapSheetPx": 0,
-   "trimmedBelowSole": 71,
+   "trimmedBelowSole": 0,
    "anchor": "lowest 3.5 percent of the body",
    "right": {
     "crop": [
-     293,
-     148,
-     359,
-     324
+     262,
+     85,
+     328,
+     342
     ],
     "pivot": [
-     130,
-     324
+     140,
+     342
     ]
    },
    "left": {
     "crop": [
-     1938,
-     148,
-     359,
-     324
+     2138,
+     85,
+     328,
+     342
     ],
     "pivot": [
-     230,
-     324
+     188,
+     342
     ]
    },
-   "height": 131,
-   "scaleError": -0.0035,
-   "frontDisplayPx": 92.64,
-   "backDisplayPx": 51.56,
-   "bodyHeightDisplayPx": 131.46,
-   "swordPixels": 2669,
+   "height": 106,
+   "scaleError": -0.00429,
+   "frontDisplayPx": 57.95,
+   "backDisplayPx": 42.83,
+   "bodyHeightDisplayPx": 106.46,
+   "swordPixels": 2485,
    "swordDisplay": {
-    "front": 89.76,
-    "back": -5.96,
-    "top": 37.79,
-    "bottom": 0.0
+    "front": 57.01,
+    "back": -10.39,
+    "top": 36.22,
+    "bottom": 0.94
    },
    "bladeDisplay": {
     "base": [
-     5.96,
-     25.88
+     10.39,
+     36.22
     ],
     "tip": [
-     89.35,
-     0.41
+     56.69,
+     1.26
     ]
    }
   },
   "upswing": {
    "sheetBox": [
-    933,
-    15,
-    350,
-    369
+    818,
+    10,
+    309,
+    389
    ],
-   "sole": 384,
+   "sole": 399,
    "components": 1,
    "columnLine": [
-    887,
-    1330
+    799,
+    1199
    ],
    "rowFloorGapSheetPx": 0,
    "trimmedBelowSole": 0,
    "anchor": "lowest 3.5 percent of the body",
    "right": {
     "crop": [
-     652,
-     99,
-     358,
-     373
+     590,
+     34,
+     317,
+     393
     ],
     "pivot": [
-     126,
-     373
+     157,
+     393
     ]
    },
    "left": {
     "crop": [
-     1580,
-     99,
-     358,
-     373
+     1821,
+     34,
+     317,
+     393
     ],
     "pivot": [
-     232,
-     373
+     160,
+     393
     ]
    },
-   "height": 152,
-   "scaleError": 0.00271,
-   "frontDisplayPx": 93.46,
-   "backDisplayPx": 50.32,
-   "bodyHeightDisplayPx": 151.59,
-   "swordPixels": 1980,
+   "height": 123,
+   "scaleError": 0.00392,
+   "frontDisplayPx": 49.13,
+   "backDisplayPx": 48.19,
+   "bodyHeightDisplayPx": 108.66,
+   "swordPixels": 1199,
    "swordDisplay": {
-    "front": 90.99,
-    "back": -10.48,
-    "top": 148.3,
-    "bottom": 29.58
+    "front": 47.56,
+    "back": 18.9,
+    "top": 120.31,
+    "bottom": 76.85
    },
    "bladeDisplay": {
     "base": [
-     11.3,
-     29.99
+     -18.9,
+     77.17
     ],
     "tip": [
-     90.58,
-     148.3
+     47.24,
+     120.31
     ]
    }
   },
   "dash": {
    "sheetBox": [
-    1312,
-    102,
-    390,
-    281
+    16,
+    536,
+    338,
+    295
    ],
-   "sole": 383,
+   "sole": 831,
    "components": 1,
    "columnLine": [
-    1330,
-    1774
+    0,
+    400
    ],
-   "rowFloorGapSheetPx": 1,
+   "rowFloorGapSheetPx": 8,
    "trimmedBelowSole": 0,
    "anchor": "body middle",
    "right": {
     "crop": [
-     1010,
-     187,
-     398,
-     285
+     907,
+     128,
+     346,
+     299
     ],
     "pivot": [
-     248,
-     285
+     209,
+     299
     ]
    },
    "left": {
     "crop": [
-     1182,
-     187,
-     398,
-     285
+     1475,
+     128,
+     346,
+     299
     ],
     "pivot": [
-     150,
-     285
+     137,
+     299
     ]
    },
-   "height": 115,
-   "scaleError": -0.00379,
-   "frontDisplayPx": 59.77,
-   "backDisplayPx": 100.44,
-   "bodyHeightDisplayPx": 115.44,
-   "swordPixels": 2219,
+   "height": 93,
+   "scaleError": 0.00093,
+   "frontDisplayPx": 41.89,
+   "backDisplayPx": 64.57,
+   "bodyHeightDisplayPx": 92.91,
+   "swordPixels": 1815,
    "swordDisplay": {
-    "front": -43.34,
-    "back": 98.39,
-    "top": 66.14,
-    "bottom": 46.42
+    "front": -20.16,
+    "back": 62.99,
+    "top": 56.69,
+    "bottom": 36.54
    },
    "bladeDisplay": {
     "base": [
-     -44.98,
-     66.14
+     -20.47,
+     56.38
     ],
     "tip": [
-     -98.39,
-     47.65
+     -62.99,
+     36.85
     ]
    }
   },
   "plant": {
    "sheetBox": [
-    84,
-    580,
-    261,
+    414,
+    558,
+    296,
     278
    ],
-   "sole": 858,
+   "sole": 836,
    "components": 1,
    "columnLine": [
-    0,
-    444
+    400,
+    799
    ],
-   "rowFloorGapSheetPx": 1,
-   "trimmedBelowSole": 105,
+   "rowFloorGapSheetPx": 3,
+   "trimmedBelowSole": 0,
    "anchor": "lowest 3.5 percent of the body",
    "right": {
     "crop": [
-     1408,
-     190,
-     269,
-     282
-    ],
-    "pivot": [
-     112,
-     282
-    ]
-   },
-   "left": {
-    "crop": [
-     913,
-     190,
-     269,
+     1253,
+     145,
+     304,
      282
     ],
     "pivot": [
@@ -341,215 +319,290 @@
      282
     ]
    },
-   "height": 114,
-   "scaleError": -0.0018,
-   "frontDisplayPx": 63.06,
-   "backDisplayPx": 44.16,
-   "bodyHeightDisplayPx": 114.21,
-   "swordPixels": 1866,
+   "left": {
+    "crop": [
+     1171,
+     145,
+     304,
+     282
+    ],
+    "pivot": [
+     146,
+     282
+    ]
+   },
+   "height": 88,
+   "scaleError": 0.00504,
+   "frontDisplayPx": 44.57,
+   "backDisplayPx": 48.66,
+   "bodyHeightDisplayPx": 87.56,
+   "swordPixels": 1385,
    "swordDisplay": {
-    "front": 56.9,
-    "back": -12.94,
-    "top": 42.72,
-    "bottom": 0.0
+    "front": 40.47,
+    "back": -33.86,
+    "top": 45.04,
+    "bottom": 0.31
    },
    "bladeDisplay": {
     "base": [
-     54.84,
-     42.72
+     37.32,
+     45.04
     ],
     "tip": [
-     52.38,
-     0.41
+     36.69,
+     0.63
     ]
    }
   },
   "raise": {
    "sheetBox": [
-    538,
-    391,
-    224,
-    468
+    858,
+    416,
+    221,
+    423
    ],
-   "sole": 859,
+   "sole": 839,
    "components": 1,
    "columnLine": [
-    444,
-    887
+    799,
+    1199
    ],
    "rowFloorGapSheetPx": 0,
    "trimmedBelowSole": 0,
    "anchor": "lowest 3.5 percent of the body",
    "right": {
     "crop": [
-     1677,
+     1557,
      0,
-     232,
-     472
+     229,
+     427
     ],
     "pivot": [
-     112,
-     472
+     138,
+     427
     ]
    },
    "left": {
     "crop": [
-     681,
+     942,
      0,
-     232,
-     472
+     229,
+     427
     ],
     "pivot": [
-     120,
-     472
+     91,
+     427
     ]
    },
-   "height": 192,
-   "scaleError": -0.00135,
-   "frontDisplayPx": 47.65,
-   "backDisplayPx": 44.37,
-   "bodyHeightDisplayPx": 192.26,
-   "swordPixels": 1870,
+   "height": 133,
+   "scaleError": -0.00171,
+   "frontDisplayPx": 27.4,
+   "backDisplayPx": 42.2,
+   "bodyHeightDisplayPx": 115.28,
+   "swordPixels": 797,
    "swordDisplay": {
-    "front": 17.25,
-    "back": 27.52,
-    "top": 187.74,
-    "bottom": 32.86
+    "front": -6.93,
+    "back": 16.69,
+    "top": 132.28,
+    "bottom": 111.18
    },
    "bladeDisplay": {
     "base": [
-     0.82,
-     33.28
+     -15.12,
+     111.5
     ],
     "tip": [
-     -19.31,
-     187.74
+     -7.56,
+     131.97
     ]
    }
   },
   "upright": {
    "sheetBox": [
-    952,
-    511,
-    217,
-    348
+    68,
+    883,
+    214,
+    385
    ],
-   "sole": 859,
+   "sole": 1268,
    "components": 1,
    "columnLine": [
-    887,
-    1330
+    0,
+    400
    ],
    "rowFloorGapSheetPx": 0,
    "trimmedBelowSole": 0,
    "anchor": "lowest 3.5 percent of the body",
    "right": {
     "crop": [
-     1909,
-     120,
-     225,
-     352
+     1786,
+     38,
+     222,
+     389
     ],
     "pivot": [
-     112,
-     352
+     136,
+     389
     ]
    },
    "left": {
     "crop": [
-     456,
-     120,
-     225,
-     352
+     720,
+     38,
+     222,
+     389
     ],
     "pivot": [
-     112,
-     352
+     86,
+     389
     ]
    },
-   "height": 143,
-   "scaleError": 0.00026,
-   "frontDisplayPx": 44.57,
-   "backDisplayPx": 44.57,
-   "bodyHeightDisplayPx": 142.96,
-   "swordPixels": 2146,
+   "height": 121,
+   "scaleError": -0.00214,
+   "frontDisplayPx": 25.83,
+   "backDisplayPx": 41.57,
+   "bodyHeightDisplayPx": 121.26,
+   "swordPixels": 1075,
    "swordDisplay": {
-    "front": 33.07,
-    "back": -6.78,
-    "top": 140.91,
-    "bottom": 37.38
+    "front": 12.28,
+    "back": -5.67,
+    "top": 100.47,
+    "bottom": 66.46
    },
    "bladeDisplay": {
     "base": [
-     12.94,
-     37.79
+     8.82,
+     66.77
     ],
     "tip": [
-     26.5,
-     140.91
+     8.5,
+     100.47
     ]
    }
   },
   "level": {
    "sheetBox": [
-    1318,
-    551,
-    448,
-    308
+    398,
+    931,
+    439,
+    337
    ],
-   "sole": 859,
+   "sole": 1268,
    "components": 1,
    "columnLine": [
-    1330,
-    1774
+    400,
+    799
    ],
    "rowFloorGapSheetPx": 0,
    "trimmedBelowSole": 0,
    "anchor": "lowest 3.5 percent of the body",
    "right": {
     "crop": [
-     2134,
-     160,
-     456,
-     312
+     2008,
+     86,
+     447,
+     341
     ],
     "pivot": [
-     143,
-     312
+     166,
+     341
+    ]
+   },
+   "left": {
+    "crop": [
+     273,
+     86,
+     447,
+     341
+    ],
+    "pivot": [
+     280,
+     341
+    ]
+   },
+   "height": 106,
+   "scaleError": -0.00134,
+   "frontDisplayPx": 87.09,
+   "backDisplayPx": 51.18,
+   "bodyHeightDisplayPx": 106.14,
+   "swordPixels": 1450,
+   "swordDisplay": {
+    "front": 85.2,
+    "back": -42.68,
+    "top": 71.81,
+    "bottom": 64.25
+   },
+   "bladeDisplay": {
+    "base": [
+     42.68,
+     68.35
+    ],
+    "tip": [
+     84.88,
+     67.72
+    ]
+   }
+  },
+  "stagger": {
+   "sheetBox": [
+    843,
+    990,
+    265,
+    278
+   ],
+   "sole": 1268,
+   "components": 1,
+   "columnLine": [
+    799,
+    1199
+   ],
+   "rowFloorGapSheetPx": 0,
+   "trimmedBelowSole": 0,
+   "anchor": "lowest 3.5 percent of the body",
+   "right": {
+    "crop": [
+     2455,
+     145,
+     273,
+     282
+    ],
+    "pivot": [
+     120,
+     282
     ]
    },
    "left": {
     "crop": [
      0,
-     160,
-     456,
-     312
+     145,
+     273,
+     282
     ],
     "pivot": [
-     313,
-     312
+     154,
+     282
     ]
    },
-   "height": 127,
-   "scaleError": 0.00372,
-   "frontDisplayPx": 126.94,
-   "backDisplayPx": 57.1,
-   "bodyHeightDisplayPx": 126.53,
-   "swordPixels": 1811,
+   "height": 88,
+   "scaleError": 0.00504,
+   "frontDisplayPx": 47.09,
+   "backDisplayPx": 36.38,
+   "bodyHeightDisplayPx": 87.56,
+   "swordPixels": 1348,
    "swordDisplay": {
-    "front": 123.24,
-    "back": -4.93,
-    "top": 77.64,
-    "bottom": 30.4
+    "front": 43.94,
+    "back": -36.69,
+    "top": 43.46,
+    "bottom": 0.94
    },
    "bladeDisplay": {
     "base": [
-     4.93,
-     30.81
+     39.84,
+     43.46
     ],
     "tip": [
-     122.83,
-     71.07
+     39.84,
+     1.26
     ]
    }
   }

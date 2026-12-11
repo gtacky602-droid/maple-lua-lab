@@ -1,17 +1,20 @@
-"""Key the Capitano's magenta ChatGPT ice-sword sheet and compile both facings at the battle sprite's scale and floor.
+"""Key the Capitano's magenta ChatGPT ice-sword sheet and compile both facings at the shared human height.
 
-The order-42 sheet (4x2, every cell facing right, the ice sword drawn in every cell) is keyed with the
-'connected' method of build_weekly_sheet_poses.py.  Each pose is lifted out by its own connected
-components and packed side by side into assets/capitano-poses-right-source-v1.png; the left facing is
-that atlas mirrored (assets/capitano-poses-left-source-v1.png).
+The order-46 sheet (3x3, every cell facing right, the ice sword drawn in every cell, the coat worn in
+every cell) is keyed with the 'connected' method of build_weekly_sheet_poses.py.  Its first cell is the
+new idle, the reference drawing of the redrawn (about six heads tall) Capitano; it replaces the old
+low-proportion coat/battle/strike drawings in every scene (entrance, cards, phase change, defeat).
+Each pose is lifted out by its own connected components and packed side by side into
+assets/capitano-poses-right-source-v1.png; the left facing is that atlas mirrored
+(assets/capitano-poses-left-source-v1.png).
 
-The scale reference is the battle sprite (capitano-battle-*, drawn 152 px from crest to sole): the guard
-cell's body, crest to sole without the sword, is that height.  The sword is the light ice-blue pixels of
-the cell grown by SWORD_GROW px (its dark outline); everything else is the body.  Each pose stands on its
-own lowest body pixel.  Sword pixels below that floor line (the guard's tip, the planted blade) are
-cleared, so the floor covers them; the audit counts them.  The horizontal anchor is the middle of the
-body pixels in the lowest 3.5 percent of the figure, except for the dash, whose only low pixels are the
-rear foot: there the body's own horizontal middle is the anchor.
+The scale reference is the human height of the weekly Childe and Signora (2026-12-12 redraw brief):
+the idle cell's body, crest to sole without the sword, is drawn TARGET_BODY_PX tall.  The sword is the
+light ice-blue pixels of the cell grown by SWORD_GROW px (its dark outline); everything else is the
+body.  Each pose stands on its own lowest body pixel.  Sword pixels below that floor line (a planted
+blade) are cleared, so the floor covers them; the audit counts them.  The horizontal anchor is the
+middle of the body pixels in the lowest 3.5 percent of the figure, except for the dash, whose only low
+pixels are the rear foot: there the body's own horizontal middle is the anchor.
 
 The audit also records each blade (the two ends of the ice pixels along their main axis, tip = the end
 farther from the body) in display px from the floor pivot of the right facing, so the view can put the
@@ -32,15 +35,19 @@ from PIL import Image
 from scipy import ndimage
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from build_weekly_sheet_poses import ASSETS, CORE, EDGE, ROOT, BACKGROUND, SPILL, body_height, key_sheet, sha
+from build_weekly_sheet_poses import ASSETS, CORE, EDGE, ROOT, BACKGROUND, SPILL, key_sheet, sha
 
-BATTLE = 'capitano-battle-right-sprites-v1.json'
-GRID = (4, 2)
-# Sheet order: guard (blade low behind), cleave (swung down to the front), upswing (blade up and
-# forward), low dash (blade trailing), plant (kneeling, blade in the floor), raise (blade overhead),
-# upright (the black-steel stance, blade held vertical), level (the final flash, blade straight ahead).
-POSES = ['guard', 'cleave', 'upswing', 'dash', 'plant', 'raise', 'upright', 'level']
-REFERENCE = 'guard'
+# Weekly Childe (bow-ready, 112 px) and Signora (frost-ready, 120 px) are the human reference; the
+# Capitano's idle, crest included, matches the taller of the two.
+TARGET_BODY_PX = 120
+REFERENCE_HEIGHTS = {'childe-weekly-bow-ready-sprites-v1.json': 112, 'signora-weekly-frost-ready-sprites-v1.json': 120}
+GRID = (3, 3)
+# Sheet order: idle (blade low behind), cleave (swung down to the front), upswing (blade up and
+# forward), low dash (blade trailing), plant (crouched, blade point down), raise (blade overhead),
+# upright (the black-steel stance, blade held vertical), level (the final flash, blade straight ahead),
+# stagger (one knee down, blade planted).
+POSES = ['idle', 'cleave', 'upswing', 'dash', 'plant', 'raise', 'upright', 'level', 'stagger']
+REFERENCE = 'idle'
 # The dash's lowest pixels are one trailing foot: anchor on the body's middle instead.
 BODY_MIDDLE = {'dash'}
 SWORD_GROW = 12
@@ -131,10 +138,9 @@ def measure(sheet):
     floors = {r: max(c['sole'] for c in cells.values() if c['row'] == r) for r in range(rows)}
     for c in cells.values():
         c['rowFloorGapSheetPx'] = floors[c['row']] - c['sole']
-    battle = body_height(BATTLE)
     ref = cells[REFERENCE]
     sheet_body = ref['sole'] - ref['bodyTop']
-    scale = battle['bodyDisplayPx'] / sheet_body
+    scale = TARGET_BODY_PX / sheet_body
     atlas_h = max(crops[p].shape[0] for p in POSES) + 2 * PAD
     atlas_w = sum(crops[p].shape[1] + 2 * PAD for p in POSES)
     atlas = np.zeros((atlas_h, atlas_w, 4), np.uint8)
@@ -177,7 +183,7 @@ def measure(sheet):
                  sources={side: dict(file=source(side), sha256=sha(ASSETS / source(side))) for side in ('right', 'left')},
                  key=dict(backgroundMagenta=BACKGROUND, spillLimit=SPILL, edgeWidth=EDGE, coreDistance=CORE, **stats),
                  swordGrowPx=SWORD_GROW, accentColor=accent(pixels, every_sword),
-                 battle=battle, referencePose=REFERENCE, referenceSheetBodyPx=sheet_body,
+                 targetBodyPx=TARGET_BODY_PX, humanReference=REFERENCE_HEIGHTS, referencePose=REFERENCE, referenceSheetBodyPx=sheet_body,
                  sheetRowFloors={str(k): v for k, v in floors.items()}, displayPerSheetPx=scale, poses=poses)
     AUDIT.parent.mkdir(exist_ok=True)
     AUDIT.write_text(json.dumps(audit, ensure_ascii=False, indent=1) + '\n', encoding='utf8')

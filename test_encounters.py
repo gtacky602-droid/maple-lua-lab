@@ -253,7 +253,7 @@ check('Farka offers the new dual-sword arena and retains the legacy quick trial'
       and by_id['stygian-farka']['evidence'][0]=='docs/stygian-motion-v1/FARKA.md'
       and by_id['stygian-farka']['action']=='boss_farka')
 check('Capitano art and design linked without a playable action',
-      by_id['stygian-capitano']['art_candidate']['encoding']=='assets/capitano-coat-right-sprites-v1.json'
+      by_id['stygian-capitano']['art_candidate']['encoding']=='assets/capitano-idle-right-sprites-v1.json'
       and by_id['stygian-capitano']['evidence'][0]=='docs/stygian-motion-v1/CAPITANO.md'
       and by_id['stygian-capitano']['status']=='partial'
       and by_id['stygian-capitano']['stygianNode']=='sne-stygian-frost-court'

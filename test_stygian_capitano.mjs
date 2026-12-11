@@ -54,7 +54,8 @@ try{
  await wait(()=>window.lab.frame.endgameRun?.coat);
  await capture('coat');
  await wait(()=>window.lab.frame.endgameRun?.match==='capitano'&&!window.lab.frame.endgameRun.coat);
- assert.ok((await frame()).draws.some(d=>d.source==='capitano-ice-sword-source-v1.png'));
+ // The order-46 drawings carry the ice sword: after the coat moment the drawn stance replaces any coded sword.
+ {const f=await frame();assert.equal(f.endgameRun.pose,'upright');assert.ok(f.draws.some(d=>d.source?.startsWith('capitano-poses-')));assert.ok(!f.draws.some(d=>d.source==='capitano-ice-sword-source-v1.png'));}
 
  await page.evaluate(takeHits=>{
   const held=new Set();
@@ -106,7 +107,7 @@ try{
       d.highY=Math.min(d.highY,a.y);
       d.highInside||=v.areas.some(z=>z.index===3&&z.left+10<a.x&&a.x<z.right-10);
      }
-     d.strikePose||=f.draws.some(draw=>draw.source?.startsWith('capitano-strike-')&&!draw.motionOnly);
+     d.strikePose||=v.pose==='dash'&&f.draws.some(draw=>draw.source?.startsWith('capitano-poses-')&&!draw.motionOnly);
     }else if(v.phase!=='enter'&&v.phase!=='phase'&&v.stage<3||
              v.card==='CP09'&&v.phase==='recover'&&window.cpFinishAllowed){
      goal=b.x-Math.sign(dx||1)*88;
@@ -134,13 +135,13 @@ try{
  const original=await frame(),png=await capture('png');
  assert.equal(original.endgameRun.card,'CP09');
  assert.ok(original.endgameRun.tick<195);
- assert.ok(original.draws.some(d=>d.source==='capitano-ice-sword-source-v1.png'&&d.rotation));
+ assert.ok(['level','cleave'].includes(original.endgameRun.pose));
+ assert.ok(original.draws.some(d=>d.source?.startsWith('capitano-poses-')&&!d.motionOnly));
  const standardTransfer=await captureRectTransfer(page,'rect',false,async()=>{
   await page.locator('#renderMode').selectOption('rect');
   await page.locator('#packRectArt').uncheck();
  });
  const standard=standardTransfer.snapshot,rect=await capture('standard');
- assert.ok(standard.draws.some(d=>d.kind==='rect'&&Math.abs(d.rotation)>0));
  await page.locator('#renderMode').selectOption('h32c16');
  await wait(n=>window.lab.frame.commands<n*.7,standard.commands);
  const light=await frame(),low=await capture('light');
@@ -150,10 +151,8 @@ try{
  const expanded=await captureRectTransfer(page,'h48c32',false,()=>page.locator('#renderMode').selectOption('h48c32'));
  const grouped=await captureRectTransfer(page,'h48c32',true,()=>page.locator('#packRectArt').check());
  assert.equal(grouped.snapshot.t,expanded.snapshot.t);
- assert.ok(original.draws.some(d=>d.source?.startsWith('capitano-battle-')&&!d.motionOnly));
  const batch=grouped.snapshot.draws.find(d=>d.kind==='rect_runs'&&d.rotation===undefined);
  assert.ok(batch&&grouped.snapshot.rectBatches[batch.batch-1].length);
- assert.ok(grouped.snapshot.draws.some(d=>d.kind==='rect_runs'&&Math.abs(d.rotation)>0));
  assert.ok(grouped.gzipBytes<expanded.gzipBytes&&grouped.gzipBytes>0);
  assert.equal(grouped.raster,expanded.raster);
  await page.locator('#renderMode').selectOption('sprite');

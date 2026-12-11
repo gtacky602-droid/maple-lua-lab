@@ -2654,31 +2654,23 @@
       "stygianNode": "sne-stygian-frost-court",
       "stygianEntrance": "幽境・凍天の演武場（Lv144）",
       "art_candidate": {
-        "source": "assets/capitano-coat-right-source-v1.png",
-        "encoding": "assets/capitano-coat-right-sprites-v1.json",
-        "audit": "evidence/capitano-coat-reference-audit.json",
-        "status": "directional coat-on entrance idle candidate"
+        "source": "assets/capitano-poses-right-source-v1.png",
+        "encoding": "assets/capitano-idle-right-sprites-v1.json",
+        "audit": "evidence/capitano-stygian-pose-audit.json",
+        "status": "directional six-heads idle from the order-46 ice-sword sheet (entrance, phase change and defeat use the same sheet)"
       },
       "art_variants": [
         {
-          "source": "assets/capitano-battle-right-source-v1.png",
-          "encoding": "assets/capitano-battle-right-sprites-v1.json",
-          "audit": "assets/capitano-stygian-generation-v1.json",
-          "status": "Directional base battle pose"
+          "source": "assets/capitano-poses-right-source-v1.png",
+          "encoding": "assets/capitano-cleave-right-sprites-v1.json",
+          "audit": "evidence/capitano-stygian-pose-audit.json",
+          "status": "Directional order-46 key pose with the drawn ice sword"
         },
         {
-          "source": "assets/capitano-strike-right-source-v1.png",
-          "encoding": "assets/capitano-strike-right-sprites-v1.json",
-          "audit": "assets/capitano-stygian-generation-v1.json",
-          "status": "Directional key pose for strike and dash"
-        }
-      ],
-      "art_components": [
-        {
-          "source": "assets/capitano-ice-sword-source-v1.png",
-          "encoding": "assets/capitano-ice-sword-sprites-v1.json",
-          "audit": "assets/capitano-stygian-generation-v1.json",
-          "status": "Independent grip-pivot sword"
+          "source": "assets/capitano-poses-right-source-v1.png",
+          "encoding": "assets/capitano-level-right-sprites-v1.json",
+          "audit": "evidence/capitano-stygian-pose-audit.json",
+          "status": "Directional order-46 key pose with the drawn ice sword"
         }
       ],
       "review_note": "外套から氷剣へ切り替わる三段階の独自演武。スネージナヤに四難度と個人記録を実装。"

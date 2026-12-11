@@ -967,15 +967,14 @@
     },
     "stygian-capitano": {
       "art_candidate": {
-        "item": "capitano-coat",
-        "audit": "evidence/capitano-coat-reference-audit.json",
-        "status": "directional coat-on entrance idle candidate"
+        "item": "capitano-idle",
+        "audit": "evidence/capitano-stygian-pose-audit.json",
+        "status": "directional six-heads idle from the order-46 ice-sword sheet (entrance, phase change and defeat use the same sheet)"
       },
       "art_variants": [
-        {"item":"capitano-battle","audit":"assets/capitano-stygian-generation-v1.json","status":"Directional base battle pose"},
-        {"item":"capitano-strike","audit":"assets/capitano-stygian-generation-v1.json","status":"Directional key pose for strike and dash"}
+        {"item":"capitano-cleave","audit":"evidence/capitano-stygian-pose-audit.json","status":"Directional order-46 key pose with the drawn ice sword"},
+        {"item":"capitano-level","audit":"evidence/capitano-stygian-pose-audit.json","status":"Directional order-46 key pose with the drawn ice sword"}
       ],
-      "art_components": [{"item":"capitano-ice-sword","audit":"assets/capitano-stygian-generation-v1.json","status":"Independent grip-pivot sword"}],
       "extra_evidence": ["docs/stygian-motion-v1/CAPITANO_WEB.md","evidence/stygian-capitano-lua.json","evidence/stygian-capitano-browser.json"],
       "remaining": ["連続キー作画・独自効果音","上位難度の実プレイ・バランス","マルチ・順位表・本番3D配置と幻境実機"],
       "review_note": "外套から氷剣へ切り替わる三段階の独自演武。スネージナヤに四難度と個人記録を実装。"
