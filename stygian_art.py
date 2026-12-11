@@ -13,8 +13,11 @@ def stygian_parts(root):
     farka = read(root,'content/farka-idle-layers.json')
     return {
         'Beidou': {'guard': {side:pose['encoding'] for side,pose in beidou.items()}},
+        # Coat, battle and strike stay for the entrance, the phase change and the defeat; the eight
+        # order-42 ice-sword key poses carry the cards (tools/build_stygian_capitano_poses.py).
         'Capitano': {kind:facings(f'capitano-{kind}-{{side}}-sprites-v1.json')
-                     for kind in ('coat','battle','strike')} | {'sword':'capitano-ice-sword-sprites-v1.json'},
+                     for kind in ('coat','battle','strike','guard','cleave','upswing','dash','plant','raise',
+                                  'upright','level')} | {'sword':'capitano-ice-sword-sprites-v1.json'},
         'Xbalanque': {kind:facings(f'xbalanque-{kind}-{{side}}-sprites-v1.json')
                       for kind in ('idle','guard','punch')},
         # Idle plus the seven order-36 key poses (tools/build_stygian_rerir_poses.py).

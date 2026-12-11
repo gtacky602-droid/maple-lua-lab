@@ -192,6 +192,47 @@ return function(C,M)
   end
   return d.angles[1],86
  end
+ -- Key pose for each card stage (docs/stygian-motion-v1/CAPITANO.md P-keys; order-42 sheet).  The
+ -- entrance, the phase change and the defeat keep the coat/battle drawings and the coded sword.
+ local function keyPose(run,c,isClear)
+  if isClear or run.phase=='enter' or run.phase=='phase' then return end
+  if not c then return 'guard' end
+  local t,k=c.t,c.key
+  if k=='CP01' then
+   return t<75 and 'guard' or t<87 and 'level' or t<93 and 'upswing' or t<153 and 'cleave' or 'guard'
+  elseif k=='CP02' then
+   return t<75 and 'guard' or t<87 and 'level' or t<99 and 'cleave' or t<114 and 'upswing' or t<153 and 'level' or 'guard'
+  elseif k=='CP03' then
+   return t<60 and 'guard' or t<81 and 'dash' or t<90 and 'level' or t<162 and 'cleave' or 'guard'
+  elseif k=='CP04' then
+   return t<66 and 'raise' or t<156 and 'cleave' or 'guard'
+  elseif k=='CP05' then
+   return t<18 and 'level' or t<54 and 'guard' or t<72 and 'cleave' or 'guard'
+  elseif k=='CP06' then
+   return t>=60 and t<126 and 'plant' or 'guard'
+  elseif k=='CP07' then
+   return t<84 and 'level' or t<102 and 'raise' or t<138 and 'cleave' or 'guard'
+  elseif k=='CP08' then
+   return t<120 and 'upright' or t<168 and 'raise' or t<186 and 'level' or 'guard'
+  elseif k=='CP09' then
+   if t<48 then return 'raise' end
+   if t<120 then return 'guard' end
+   if t<138 then return 'dash' end
+   if t<180 then return 'level' end
+   if t<246 then return 'cleave' end
+   if t<282 then return 'raise' end
+   if t<312 then return 'upswing' end
+   if t<348 then return 'upright' end
+   return t<360 and 'cleave' or 'guard'
+  end
+  return 'guard'
+ end
+ -- Blade ends of each drawn pose in display px from the floor pivot, facing right
+ -- (bladeDisplay in evidence/capitano-stygian-pose-audit.json).
+ local blades={
+  guard={8,50,-77,0},cleave={6,26,89,0},upswing={11,30,91,148},dash={-45,66,-98,48},
+  plant={55,43,52,0},raise={1,33,-19,188},upright={13,38,27,141},level={5,31,123,71},
+ }
  local stageNames={'氷剣の騎士','深まる凛霜','一振りの誓い'}
  local function hint(s,run,spec,c)
   if run.phase=='enter' then return '外套を脱いで氷剣を構える',spec.dialogue.enter end
@@ -242,27 +283,44 @@ return function(C,M)
   local art=C.stygianCapitanoArt
   local side=b.dir==1 and 'right' or 'left'
   local angle,width=swordPose(c,isClear)
+  local kind=keyPose(run,c,isClear)
   local dash=c and c.data.dash and c.t>=c.data.dash[1] and c.t<c.data.dash[2]
   if dash then
+   local ghost=kind and art[kind][side] or art.strike[side]
+   local ghostHeight=kind and ghost.profiles.legacy.height or 152
    for i=2,1,-1 do
     local start=#rear.draws+1
-    C.drawFieldDisplayArt(rear,art.strike[side],b.x-s.camera-b.dir*i*18,b.y,152,mode,profile,false,nil,nil,.10+i*.027)
+    C.drawFieldDisplayArt(rear,ghost,b.x-s.camera-b.dir*i*18,b.y,ghostHeight,mode,profile,false,nil,nil,.10+i*.027)
     for j=start,#rear.draws do rear.draws[j].motionOnly=true end
    end
   end
   local _,win=currentWindow(c)
   local swing=win and (not c.data.projectile or c.t<win[1]+10)
   local pose=(dash or swing) and 'strike' or 'battle'
-  local body=coat and art.coat[side] or art[pose][side]
-  local height=152-(isClear and math.min(21,lowered*.40) or pose=='strike' and 7 or 0)
+  local body=kind and art[kind][side] or coat and art.coat[side] or art[pose][side]
+  local height=kind and body.profiles.legacy.height or 152-(isClear and math.min(21,lowered*.40) or pose=='strike' and 7 or 0)
+  v.pose=kind or coat and 'coat' or pose
   local wind,hit,settle=C.stygianBeat(c and c.t,c and c.data.windows,c and c.data.recovery)
   local bow=isClear and C.stygianEase(lowered/30) or 0
   local shedding=run.phase=='enter' and run.age>=spec.timing.coatOff and run.age-spec.timing.coatOff or nil
   local turn=coat and C.stygianEase(run.age/spec.timing.coatOff) or shedding and 1-C.stygianEase(shedding/30) or 0
   local lean=b.dir*(-16*wind+19*hit+13*settle+16*bow-7*turn)
   local dip=12*wind+9*hit+12*settle+15*bow+math.sin(run.age/15)*1.5
+  -- The drawn key pose carries the lean and the crouch.
+  if kind then lean,dip=0,0 end
   C.drawBracedBoss(rear,body,b.x-s.camera,b.y,height,mode,profile,lean,dip)
-  if not coat and lowered<84 then
+  if kind then
+   -- The key pose draws its own ice sword: the coded sword stays hidden so the blade is not doubled.
+   -- The white core and the guard's glow follow the drawn blade.
+   local e=blades[kind]
+   local x0,y0,x1,y1=b.x+b.dir*e[1],b.y-e[2],b.x+b.dir*e[3],b.y-e[4]
+   if win and c.t<win[1]+2 then
+    line(rect,x0+(x1-x0)*.15,y0+(y1-y0)*.15,x1,y1,M.pale,3,.8)
+   end
+   if c and c.key=='CP08' and c.t>=48 and c.t<120 then
+    rect(x1-3,y1+6,6,6,M.pale,.63+math.sin(c.t/12)*.12)
+   end
+  elseif not coat and lowered<84 then
    local near=art.hands[pose][side]
    local dx,dy=C.stygianGrip(lean,dip,height,height*near.y)
    local x=b.x+b.dir*near.x+dx;local y=b.y-height*near.y+dy
