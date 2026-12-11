@@ -11,6 +11,11 @@ The order-53 cells face right (head right).  In the order-54 sheet every cell fa
 downward strike, which leans left; it is mirrored inside its cell so it leans right-front like the rest of
 the attacks, and weekly-apep.lua mirrors it toward the side it strikes.
 
+After WP03 the form-1 body resurfaces at its target: darkSurface is the target range in which the
+resurfaced poses stay on screen in both facings.  The form-3 strike is narrower than its hit band, so
+weekly-apep.lua draws a vine from the fin tip (primeVine.tip) to the band's far end while the band is
+active, in colours taken from the strike pose (primeVine).
+
 With --dark/--prime the sheets are keyed into assets/apep-weekly-<form>-source-v1.png and measured into
 evidence/apep-weekly-pose-audit.json.  Without them the retained atlases are checked against the audit
 and the sprites are recompiled.
@@ -45,6 +50,9 @@ LOOSE, HOLE, SPECK, SPILL, EDGE, BALANCE, BLEND_GREEN = 60, 70, 24, 12, 2, 60, 1
 CENTROID = ['prime-fall']
 # The arena keeps the body inside x 168..792 when it resurfaces (WP03) and at 480 otherwise.
 RANGE = dict(minX=168, maxX=792)
+SCREEN = 960
+# The form-1 poses drawn after WP03 resurfaces at its target (either facing).
+SURFACE_POSES = ['dark-surface', 'dark-threat', 'dark-sweep']
 
 
 def sha(path):
@@ -149,6 +157,43 @@ def measure_form(form, sheet):
                 key=stats, idleHeight=cfg['height'], displayPerSheetPx=scale, poses=poses)
 
 
+def surface_range(row):
+    """Target x range in which every resurfaced form-1 pose stays on screen in both facings."""
+    reach = max(max(row['poses'][p]['screen']['left'], row['poses'][p]['screen']['right']) for p in SURFACE_POSES)
+    reach = int(np.ceil(reach))
+    return dict(poses=SURFACE_POSES, reach=reach, minX=reach, maxX=SCREEN - reach)
+
+
+def strike_vine(row):
+    """Fin tip of the (right-leaning) form-3 strike and colours for the vine that carries it to the hit band."""
+    pose = row['poses']['prime-strike']
+    x, y, w, h = pose['crop']
+    rgba = np.asarray(Image.open(ASSETS / row['source']).convert('RGBA'))[y:y + h, x:x + w]
+    alpha = rgba[..., 3] > 0
+    cols = np.nonzero(alpha.any(axis=0))[0]
+    front = cols.max()
+    # The tip: the middle of the opaque rows in the frontmost 6 columns.
+    ys = np.nonzero(alpha[:, front - 5:front + 1].any(axis=1))[0]
+    tip_y = (ys.min() + ys.max()) / 2
+    scale = row['displayPerSheetPx']
+    px, py = pose['pivot']
+    tip = [round((front + 1 - px) * scale, 1), round((py - tip_y) * scale, 1)]
+    # Colours: the most common quantized colours of the pose, sorted by brightness.
+    pixels = rgba[alpha][:, :3].astype(int)
+    q = (pixels // 24) * 24 + 12
+    keys, counts = np.unique(q, axis=0, return_counts=True)
+    order = np.argsort(-counts)
+    green = [keys[i] for i in order if keys[i][1] > keys[i][0] and keys[i][1] > keys[i][2]]
+    luma = lambda c: .299 * c[0] + .587 * c[1] + .114 * c[2]
+    dark = sorted(green[:12], key=luma)
+    hexs = lambda c: '#%02x%02x%02x' % tuple(int(v) for v in c)
+    outline = min((keys[i] for i in order[:40]), key=luma)
+    # Leaves: the brightest common yellow-green of the fins.
+    leaf = max(green[:30], key=luma)
+    return dict(tip=tip, outline=hexs(outline), stem=hexs(dark[1]), leaf=hexs(leaf),
+                vein=hexs(dark[len(dark) // 2]), samples=int(alpha.sum()))
+
+
 def compile_poses(audit):
     for form, row in audit['forms'].items():
         if sha(ASSETS / row['source']) != row['sourceSha256']:
@@ -169,11 +214,15 @@ def main():
         if not (a.dark and a.prime):
             p.error('give both sheets to re-measure')
         audit = dict(range=RANGE, forms={'dark': measure_form('dark', a.dark), 'prime': measure_form('prime', a.prime)})
+        audit['darkSurface'] = surface_range(audit['forms']['dark'])
+        audit['primeVine'] = strike_vine(audit['forms']['prime'])
         AUDIT.write_text(json.dumps(audit, ensure_ascii=False, indent=1) + '\n', encoding='utf8')
     audit = json.loads(AUDIT.read_text(encoding='utf8'))
     compile_poses(audit)
     for form, row in audit['forms'].items():
         print(form, row['key'], round(row['displayPerSheetPx'], 5))
+    print('darkSurface', audit['darkSurface'])
+    print('primeVine', audit['primeVine'])
 
 
 if __name__ == '__main__':

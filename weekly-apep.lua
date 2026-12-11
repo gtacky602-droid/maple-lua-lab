@@ -106,6 +106,9 @@ return function(C,D)
   end
   c.dir=a.x>=e.x and 1 or -1;e.dir=c.dir;c.origin=e.x
   c.target=clamp(a.x,168,792)
+  -- The dark body resurfaces at the target with poses up to 288 px long either way: keep it where
+  -- they stay on screen (spec.darkSurface, evidence/apep-weekly-pose-audit.json).
+  if c.id=='WP03' and w.stage=='dark' then c.target=clamp(a.x,spec.darkSurface[1],spec.darkSurface[2]) end
   c.y=a.y<=382 and 355 or spec.floorY
   if c.id=='WP04' then
    c.points={clamp(c.target-145,123,837),clamp(c.target+135,123,837),
@@ -466,6 +469,34 @@ return function(C,D)
     elseif stage=='prime' and not c then h=h+math.floor(2*math.sin(w.clock/20)) end
     b.pose=name
     C.drawFieldDisplayArt(backdrop,art,e.x-s.camera,y,h,mode,profile,mirror or false)
+    if name=='prime-strike' and c and c.id~='WP15' then
+     -- The strike's fins end about 105 px ahead; while a band is active a vine carries them on
+     -- to its far end, in the strike pose's own greens.
+     for i,win in ipairs(c.move.windows) do if c.t>=win[1] and c.t<win[2] then
+      local band,vine,d=shape(spec,c,i),spec.primeVine,mirror and -1 or 1
+      local x1,y1=e.x+d*vine.tip[1],y-vine.tip[2]
+      -- Heroes stand inside x 20..940; a band past the screen edge ends the vine there.
+      local x2=clamp(d>0 and band.hi or band.lo,20,940)
+      local y2=band.y-band.h/2
+      b.apepVine={x1=x1,y1=y1,x2=x2,y2=y2}
+      local n=math.max(1,math.ceil(math.abs(x2-x1)/6))
+      for pass=1,2 do for k=0,n do
+       local u=k/n
+       -- A slight arch over the band, thinning toward the end.
+       local px,py=x1+(x2-x1)*u,y1+(y2-y1)*u-math.sin(math.pi*u)*18
+       local r=math.floor(7-3*u+.5)
+       if pass==1 then rect(px-r-1,py-r-1,2*r+2,2*r+2,vine.outline)
+       else
+        rect(px-r,py-r,2*r,2*r,vine.stem);rect(px-r,py-r,2*r,1,vine.vein)
+        if k%5==3 then
+         local side=(k%10==3) and -1 or 1
+         rect(px-6,py+side*(r+1)-(side<0 and 7 or 0),13,7,vine.outline)
+         rect(px-5,py+side*(r+2)-(side<0 and 6 or 0),11,5,vine.leaf)
+        end
+       end
+      end end
+     end end
+    end
    end
   end
   if v.defense or stage=='expose' and w.stageTick>=48 or stage=='rebirth' then

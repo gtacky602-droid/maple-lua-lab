@@ -458,5 +458,26 @@
     }
    }
   }
+ },
+ "darkSurface": {
+  "poses": [
+   "dark-surface",
+   "dark-threat",
+   "dark-sweep"
+  ],
+  "reach": 288,
+  "minX": 288,
+  "maxX": 672
+ },
+ "primeVine": {
+  "tip": [
+   105.5,
+   75.3
+  ],
+  "outline": "#0c0c0c",
+  "stem": "#3c5424",
+  "leaf": "#cce43c",
+  "vein": "#54843c",
+  "samples": 60644
  }
 }
