@@ -118,12 +118,15 @@ a.inv=100
 place(a,b.x-113)
 step(s,59)
 assert compare_frame(s).endgameRun.coat
-assert any(d.source=='capitano-coat-left-source-v1.png' for d in compare_frame(s).draws.values())
+assert compare_frame(s).endgameRun.pose=='idle'
+assert any(d.source=='capitano-poses-left-source-v1.png' for d in compare_frame(s).draws.values())
 fixture_cast(s,b)
 assert b.hp==b.maxhp
 step(s,1)
 assert not compare_frame(s).endgameRun.coat and len(log(s,'coat-off'))==1
-assert any(d.source=='capitano-ice-sword-source-v1.png' and d.rotation for d in compare_frame(s).draws.values())
+# The order-46 drawings carry the sword: no separate sword sprite is drawn after the coat comes off.
+assert compare_frame(s).endgameRun.pose=='upright'
+assert not any(d.source=='capitano-ice-sword-source-v1.png' for d in compare_frame(s).draws.values())
 step(s,60)
 assert run.cast.key=='CP01' and run.cast.t==0
 step(s,99)
@@ -248,7 +251,7 @@ assert s.story.quests[quest].count==1 and s.endgame.stygian['capitano:normal'].c
 step(s,120)
 assert run.defeatAge==120 and s.t<t+.1 and not run.cast
 f=compare_frame(s)
-assert f.endgameRun.phase=='defeat' and f.boss.hp==0
+assert f.endgameRun.phase=='defeat' and f.boss.hp==0 and f.endgameRun.pose=='stagger'
 assert not any(d.source=='capitano-ice-sword-source-v1.png' for d in f.draws.values())
 core.action(s,'endgame_exit')
 core.enterStoryNode(s,hub)

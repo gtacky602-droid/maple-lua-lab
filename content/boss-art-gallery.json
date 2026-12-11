@@ -18,26 +18,19 @@
       "mapHover": 0
     },
     {
-      "id": "capitano-battle",
-      "name": "隊長・氷剣戦の構え",
-      "file": "capitano-battle-right-sprites-v1.json",
-      "leftFile": "capitano-battle-left-sprites-v1.json",
-      "height": 152,
+      "id": "capitano-cleave",
+      "name": "隊長・袈裟斬り（新頭身・順46）",
+      "file": "capitano-cleave-right-sprites-v1.json",
+      "leftFile": "capitano-cleave-left-sprites-v1.json",
+      "height": 106,
       "mapHover": 0
     },
     {
-      "id": "capitano-strike",
-      "name": "隊長・氷剣戦の踏み込み",
-      "file": "capitano-strike-right-sprites-v1.json",
-      "leftFile": "capitano-strike-left-sprites-v1.json",
-      "height": 145,
-      "mapHover": 0
-    },
-    {
-      "id": "capitano-ice-sword",
-      "name": "隊長・氷剣",
-      "file": "capitano-ice-sword-sprites-v1.json",
-      "height": 14,
+      "id": "capitano-level",
+      "name": "隊長・終式の一閃（新頭身・順46）",
+      "file": "capitano-level-right-sprites-v1.json",
+      "leftFile": "capitano-level-left-sprites-v1.json",
+      "height": 106,
       "mapHover": 0
     },
     {
@@ -574,11 +567,11 @@
       "mapHover": 0
     },
     {
-      "id": "capitano-coat",
-      "name": "隊長（外套あり・入場待機候補）",
-      "file": "capitano-coat-right-sprites-v1.json",
-      "leftFile": "capitano-coat-left-sprites-v1.json",
-      "height": 152,
+      "id": "capitano-idle",
+      "name": "隊長（新頭身・氷剣の待機・順46）",
+      "file": "capitano-idle-right-sprites-v1.json",
+      "leftFile": "capitano-idle-left-sprites-v1.json",
+      "height": 120,
       "mapHover": 0
     },
     {
