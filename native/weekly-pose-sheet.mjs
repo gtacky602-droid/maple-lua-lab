@@ -80,8 +80,16 @@ export function installPoseProfiles(source, chunks) {
     for (const chunk of own) assert(!source.includes(`${table}.${chunk.pose}=`));
     body.push(`do local ${table}=ctx.${table} or {}`,...own.map(c=>c.text),`ctx.${table}=${table} end`);
   }
+  // Outside the MapleArt scripts (any script that runs before MapleInit005) the records reach the
+  // shared profiles and makeArt through ctx.
+  if (!source.includes('\nlocal art,profiles,makeArt=ctx.art,ctx.profiles,ctx.makeArt\n'))
+    body.unshift(HOST_LOCALS),body.push('end');
   return source.slice(0,at)+'\n'+body.join('\n')+source.slice(at);
 }
+
+const HOST_LOCALS='do local profiles,makeArt=ctx.profiles,ctx.makeArt';
+// Scripts that run after the MapleArt scripts and before MapleInit005 reads the pose tables.
+export const LATE_HOSTS=/^(MapleLogic\d+|MapleInit00[0-4])$/;
 
 // Greedy placement under a byte ceiling: the art script with the most room takes chunks first.
 export function placeChunks(artScripts, chunks, ceiling) {
@@ -93,7 +101,8 @@ export function placeChunks(artScripts, chunks, ceiling) {
     if (!pending.length) break;
     let size=target.size;
     const taken=[];
-    const cost=c=>bytes('\n'+c.text)+(taken.some(t=>t.table===c.table)?0:bytes(`\ndo local ${c.table}=ctx.${c.table} or {}\nctx.${c.table}=${c.table} end`));
+    const host=taken.length?0:bytes('\n'+HOST_LOCALS+'\nend');
+    const cost=c=>host*(taken.length?0:1)+bytes('\n'+c.text)+(taken.some(t=>t.table===c.table)?0:bytes(`\ndo local ${c.table}=ctx.${c.table} or {}\nctx.${c.table}=${c.table} end`));
     while (pending.length && size+cost(pending[0])<=ceiling) { size+=cost(pending[0]);taken.push(pending.shift()); }
     if (taken.length) placement.set(target.name,taken);
   }
