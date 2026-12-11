@@ -24,6 +24,9 @@ BACKGROUND = 48
 # Edge pixels keep at most this much magenta after despill, so no pink rim survives quantization.
 SPILL = 12
 EDGE = 2
+# 'connected' keying: distance from the sheet background colour, and the R/B balance of a blended rim.
+CORE = 90
+BALANCE = 60
 
 BOSSES = {
     'false-moon': dict(
@@ -43,9 +46,12 @@ BOSSES = {
         idle='heretic-weekly-idle-sprites-v1.json',
         grid=(3, 3),
         poses=['palm', 'direct', 'fist', 'spread', 'throw', 'raise', 'hold', 'collapse', 'rise'],
-        reference=['direct'],
+        # The current idle is the open-palm pose of the same character.
+        reference=['palm'],
         airborne=['throw'],
         accents=[],
+        key='connected',
+        airborneAnchor='bbox',
     ),
     'azhdaha': dict(
         idle='azhdaha-idle-sprites.json',
@@ -62,17 +68,31 @@ def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def key_sheet(sheet):
+def key_sheet(sheet, mode='global'):
     rgb = np.asarray(Image.open(sheet).convert('RGB')).astype(int)
     r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
     magenta = np.minimum(r, b) - g
-    fg = magenta <= BACKGROUND
-    # Drop specks that are not part of a figure.
+    if mode == 'global':
+        fg = magenta <= BACKGROUND
+        speck = 64
+    else:
+        # The art itself has crimson and violet (min(R,B)-G above 48).  Only pixels close to the
+        # sheet's own background colour are background, plus the blended rim right next to them
+        # where R and B stay balanced like the magenta they mix with.
+        corners = np.array([rgb[0, 0], rgb[0, -1], rgb[-1, 0], rgb[-1, -1]])
+        bg = np.median(corners, axis=0)
+        core = np.sqrt(((rgb - bg) ** 2).sum(-1)) < CORE
+        rim = ndimage.binary_dilation(core, structure=np.ones((3, 3)), iterations=EDGE) & ~core
+        fg = ~(core | (rim & (magenta > BACKGROUND) & (np.abs(r - b) < BALANCE)))
+        speck = 16
     labels, count = ndimage.label(fg, structure=np.ones((3, 3)))
     sizes = ndimage.sum(fg, labels, range(1, count + 1))
-    keep = np.isin(labels, [i + 1 for i, s in enumerate(sizes) if s >= 64])
+    keep = np.isin(labels, [i + 1 for i, s in enumerate(sizes) if s >= speck])
     near = keep & ndimage.binary_dilation(~keep, structure=np.ones((3, 3)), iterations=EDGE)
     out = rgb.copy()
+    # Magenta spill keeps R and B balanced; crimson or violet art (only in 'connected' sheets) does not.
+    balanced = np.abs(r - b) < BALANCE if mode != 'global' else np.ones_like(near)
+    near = near & balanced
     excess = np.clip(magenta - SPILL, 0, None) * near
     out[..., 0] -= excess
     out[..., 2] -= excess
@@ -84,8 +104,9 @@ def key_sheet(sheet):
         background=int((~keep).sum()),
         despilledEdgePixels=int((excess > 0).sum()),
         edgePixelsAboveSpill=int(((after > SPILL) & near).sum()),
-        opaquePixelsAboveBackground=int(((after > BACKGROUND) & keep).sum()),
-        droppedSpecks=int(sum(1 for s in sizes if s < 64)),
+        opaquePixelsAboveBackground=int(((after > BACKGROUND) & keep & balanced).sum()),
+        droppedSpecks=int(sum(1 for s in sizes if s < speck)),
+        mode=mode,
     )
     return Image.fromarray(rgba, 'RGBA'), keep, stats
 
@@ -109,7 +130,7 @@ def body_height(idle):
 
 def measure(boss, sheet):
     cfg = BOSSES[boss]
-    keyed, mask, stats = key_sheet(sheet)
+    keyed, mask, stats = key_sheet(sheet, cfg.get('key', 'global'))
     name = f'{boss}-weekly-poses-source-v1.png'
     keyed.save(ASSETS / name, optimize=True)
     cols, rows = cfg['grid']
@@ -153,6 +174,9 @@ def measure(boss, sheet):
         band = max(2, round((c['bottom'] - c['top']) * .035))
         ys, xs = np.nonzero(mask[c['bottom'] - band:c['bottom'], x0:x0 + w])
         foot = (xs.min() + xs.max() + 1) / 2
+        if pose in cfg['airborne'] and cfg.get('airborneAnchor') == 'bbox':
+            # A lone trailing foot is not a support point; keep the figure's middle over the anchor.
+            foot = (c['left'] + c['right']) / 2 - x0
         box_h = floor - c['top']
         target = box_h * scale
         legacy = round(target)

@@ -378,6 +378,25 @@ return function(C,M)
   end
   return 0,0,0,0,1
  end
+ -- Key poses from the order-29 sheet (evidence/heretic-weekly-pose-audit.json). Each sprite's legacy
+ -- height is its height when the 150 px idle grid is drawn at 150 px, and its floor pivot is the
+ -- sheet's ground line, so legacy*height/150 keeps the idle's scale and floor for every pose.
+ local reach={WH01='direct',WH02='spread',WH03='throw',WH04='direct',WH05='fist',WH07='spread',
+  WH08='palm',WH09='direct',WH10='spread',WH11='spread',WH12='raise',WH13='hold',WH15='direct',
+  WH16='raise',WH17='raise'}
+ local function bodyPose(c)
+  if not c then return 'palm' end
+  local k,t,m=c.key,c.t,c.move
+  if k=='WH19' then return t<m.exposure[2] and 'collapse' or 'rise' end
+  if k=='WH13' then return 'hold' end
+  if k=='WH10' then return 'spread' end
+  if not m.recovery or t>=m.recovery then return 'palm' end
+  if k=='WH01' then return t<72 and 'direct' or 'palm' end
+  if k=='WH06' then return t<192 and 'direct' or 'fist' end
+  if k=='WH18' then return t<m.windows[1][1] and 'hold' or 'spread' end
+  return reach[k] or 'palm'
+ end
+ controller.bodyPose=bodyPose
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c=f.weeklyBoss,w.primary,w.cast
   b.label=c and c.move.title or '構え直し'
@@ -392,7 +411,8 @@ return function(C,M)
   local fall,gather,hit,settle,opacity=ritualMotion(c)
   if w.form==2 or c and c.key=='WH10' and c.t>=60 then halo(rear,e,c,w.clock,fall,gather) end
   local hover=w.form==2 and ((12+math.sin(w.clock/22)*3)*(1-fall)+6*gather) or 0
-  local height=spec.artHeight-14*fall
+  -- The collapse pose carries the exposure fall, so the old 14 px shrink is not stacked on it.
+  local height=spec.artHeight
   local pose
   if fall+gather+hit+settle>0 then
    pose=function(u,v)
@@ -418,7 +438,9 @@ return function(C,M)
    if age<2 then rear(lo,e.y-92,hi-lo,8,'#ffffff',.95) end
    rear(lo,e.y-112,hi-lo,age<8 and 28 or 14,M.lightning,.72*fade)
   end
-  C.drawTallerHumanArt(back,C.hereticWeeklyArt.idle,e.x-s.camera,e.y-hover,height,
+  v.pose=bodyPose(c)
+  local body=C.hereticWeeklyArt[v.pose]
+  C.drawTallerHumanArt(back,body,e.x-s.camera,e.y-hover,body.profiles.legacy.height*height/150,
    mode,profile,e.dir>0,opacity<1 and opacity or nil,w.clock/60,pose,4)
   for _,a in ipairs(w.anchors) do
    local y=spec.floorY-.6*spec.board.unit
