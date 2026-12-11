@@ -2,7 +2,26 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import zlib from 'node:zlib';
-import {nativeBytes} from './chapter-sheet-profiles.mjs';
+
+// MapleCodec's '?' text form (readerVariable): basE91 pairs of 13 or 14 bits, about 1.23
+// characters per byte against 1.25 for the '~' base85 form. The alphabet leaves out both quote
+// marks, the dot and the backslash, as tools/scenery_encoding.py does.
+const ALPHABET91=[...Array(95)].map((_,i)=>String.fromCharCode(32+i)).filter(c=>!`"'.\\`.includes(c)).join('');
+assert.equal(ALPHABET91.length,91);
+export function variableBytes(stream) {
+  let out='?', word=0n, bits=0n;
+  for (const c of stream) {
+    word|=BigInt(c)<<bits; bits+=8n;
+    if (bits>=14n) {
+      const width=(word&8191n)>=89n?13n:14n;
+      const value=Number(word&((1n<<width)-1n));
+      out+=ALPHABET91[value%91]+ALPHABET91[Math.floor(value/91)];
+      word>>=width; bits-=width;
+    }
+  }
+  if (bits>0n) { const value=Number(word); out+=ALPHABET91[value%91]+ALPHABET91[Math.floor(value/91)]; }
+  return out;
+}
 
 // Shared by the weekly key-pose installers (R539 on). A pose is main's
 // assets/<file>-sprites-v1.json. The native view draws weekly bodies in sprite mode, which reads
@@ -22,7 +41,7 @@ export function encodeProfile(p) {
   }
   const palette=Buffer.concat(keys.map(k=>{assert.match(k,/^#[0-9a-f]{6}$/);return Buffer.from(k.slice(1),'hex');}));
   const data=zlib.deflateRawSync(Buffer.concat([palette,Buffer.from(plane)]),{level:9});
-  return `{${p.width},${p.height},${keys.length},"${nativeBytes(data)}"}`;
+  return `{${p.width},${p.height},${keys.length},"${variableBytes(data)}"}`;
 }
 
 // One Lua chunk per pose: its profile records (h48c32, and h32c16 unless h32 is false) and its makeArt entry in ctx[table].
