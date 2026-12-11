@@ -35,7 +35,7 @@ def capture(key,pose,tick):
                     behind=rectangles(draws[:i],{'#752642'}),
                     front=rectangles(draws[i+1:],{'#671e39','#ffe5dc','#ff6575'}))
 
-capture('court','single',0)
+capture('court','scythe-ready',0)
 for tick in range(1,12001):
     if slot.form==2 and 'frenzy' not in views:
         capture('frenzy','double',tick-1)

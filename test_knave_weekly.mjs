@@ -145,7 +145,7 @@ async function play(){
  });
  assert.deepEqual([scenery.key,scenery.state],['crimsonMoonCourt','ready']);
  const opening=await frame();
- const first=await compare('single','knave-weekly-single-source-v1.png',opening);
+ const first=await compare('single','knave-weekly-poses-source-v1.png',opening);
  await canvas.click();
  await page.evaluate(expertRun=>{
   const keys=new Set();

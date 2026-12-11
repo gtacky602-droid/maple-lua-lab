@@ -29,7 +29,7 @@ for boss in (v for v in specs if v.get('openingPose')):
     core.enterStoryNode(state, boss['node'])
     frame = core.frame(state, 'sprite', 'legacy')
     art = {'apep':core.apepWeeklyArt.dark,'heretic':core.hereticWeeklyArt.palm,'primal_fire':core.primalWeeklyArt.ready,
-           'knave':core.knaveWeeklyArt.single,'narwhal':core.narwhalWeeklyArt.whale,'shouki':core.shoukiWeeklyArt.upper, 'andrius':core.andriusWeeklyArt['normal-ready'],
+           'knave':core.knaveWeeklyArt['scythe-ready'],'narwhal':core.narwhalWeeklyArt.whale,'shouki':core.shoukiWeeklyArt.upper, 'andrius':core.andriusWeeklyArt['normal-ready'],
            'dvalin':core.dvalinWeeklyArt.hover, 'signora':core.signoraWeeklyArt['frost-ready'], 'raiden':core.raidenWeeklyArt['glaive-ready'],
            'childe':core.childeWeeklyArt['bow-ready'],'azhdaha':core.azhdahaWeeklyArt.brace,'false_moon':core.falseMoonWeeklyArt.low}[key]
     draw, = [d for d in frame.draws.values() if d.source == art.source]
