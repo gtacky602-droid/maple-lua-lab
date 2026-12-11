@@ -5,6 +5,9 @@ from test_earned_survey_itineraries import SurveyJourney
 from test_earned_weekly_mechanics import equipment, read, rectangle_frame
 
 
+BAG_ROOM = 4
+
+
 class StygianRematch(SurveyJourney):
     def __init__(self, source, match, observe=None):
         super().__init__(source.resolve(), runtime(), select_traveler=True)
@@ -13,7 +16,8 @@ class StygianRematch(SurveyJourney):
         self.before = self.snapshot()
         self.loadout = equipment(self)
         self.bag = self.state.inventory['items']
-        if len(self.bag) == 80:
+        # A Stygian clear now grants up to four artifacts; keep room so all of them reach the bag.
+        while len(self.bag) > 80 - BAG_ROOM:
             spare = min((item for item in self.bag.values() if not item.owner and not item.locked),
                         key=lambda item: (item.rarity, item.itemLv, item.id))
             self.act(f'artifact_sell:{spare.id}')
@@ -47,7 +51,8 @@ class StygianRematch(SurveyJourney):
         xp, mora = self.currencies
         assert (self.state.progression.total - xp, self.state.mora - mora) == (self.mode.xp, self.mode.mora)
         new_items = [item for item in self.bag.values() if item.id not in self.old_items]
-        assert len(new_items) == 1 and new_items[0].setId == 'troupe'
+        assert reward['artifacts'] and all(row['bag'] and row['setId'] == 'troupe' for row in reward['artifacts'])
+        assert len(new_items) == len(reward['artifacts']) and all(item.setId == 'troupe' for item in new_items)
         self.restore()
         saved = self.snapshot()
         assert saved['endgame']['stygian'][f'{self.match}:extreme']['clears'] == self.prior + 1
