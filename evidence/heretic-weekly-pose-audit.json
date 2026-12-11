@@ -1,243 +1,241 @@
 {
- "sheet": "左道の真諦者 基本9ポーズ（順29）.png",
- "sheetSha256": "80f22d26a2323c0ef8da925421e1d73ae4bbbee80dddd4663dc8e21945e06b00",
+ "sheet": "左道の真諦者 新頭身 待機＋8ポーズ（順45）.png",
+ "sheetSha256": "09bc6dbb0d4136bb43a3214cbe1e3367c66aab6a8fc91208091e8d29c9c80b3f",
  "source": "heretic-weekly-poses-source-v1.png",
- "sourceSha256": "10108ee76294bd539bc522aeb218b6df6674318d9d906b08ffd623f4dfc49797",
+ "sourceSha256": "deeaad6d44db0e901a19033176fd7061754e7c726b4c2c06d7bd2094eb2f0383",
  "key": {
   "backgroundMagenta": 48,
   "spillLimit": 12,
   "edgeWidth": 2,
-  "background": 1126340,
-  "despilledEdgePixels": 10977,
+  "background": 1241375,
+  "despilledEdgePixels": 24301,
   "edgePixelsAboveSpill": 0,
-  "opaquePixelsAboveBackground": 421,
-  "droppedSpecks": 2,
+  "opaquePixelsAboveBackground": 3744,
+  "droppedSpecks": 29,
   "mode": "connected"
  },
  "idle": {
-  "source": "heretic-weekly-idle-source-v1.png",
-  "box": [
-   163,
-   119,
-   930,
-   1139
-  ],
-  "bodyTop": 119,
-  "bodyBottom": 1258,
-  "bodySourcePx": 1139,
-  "displayPerSourcePx": 0.13169446883230904,
-  "bodyDisplayPx": 150.0,
-  "legacyHeight": 150,
-  "anchorX": 0.4166666666666667
+  "target": {
+   "drawPx": 116,
+   "drawPerLegacy": 1
+  },
+  "headTop": {
+   "idle": 21
+  },
+  "headSheetPx": [
+   391
+  ]
  },
  "floors": {
-  "0": 391,
-  "1": 824,
-  "2": 1258
+  "0": 412,
+  "1": 838,
+  "2": 1273
  },
  "referencePoses": [
-  "palm"
+  "idle"
  ],
- "sheetBodyPx": 365.0,
- "displayPerSheetPx": 0.410958904109589,
+ "referenceMetric": "target",
+ "sheetBodyPx": 391.0,
+ "fit": null,
+ "displayPerSheetPx": 0.2966751918158568,
  "poses": {
-  "palm": {
+  "idle": {
    "crop": [
-    0,
-    0,
-    400,
-    437
+    87,
+    19,
+    198,
+    395
    ],
    "pivot": [
-    203,
-    391
+    119,
+    393
    ],
-   "height": 150,
+   "height": 116,
    "sheetBox": [
-    85,
-    26,
-    276,
-    365
-   ],
-   "liftSheetPx": 0,
-   "liftDisplayPx": 0.0,
-   "scaleError": 0.0
-  },
-  "direct": {
-   "crop": [
-    400,
-    0,
-    399,
-    437
-   ],
-   "pivot": [
-    189,
-    391
-   ],
-   "height": 150,
-   "sheetBox": [
-    474,
-    26,
-    288,
-    365
-   ],
-   "liftSheetPx": 0,
-   "liftDisplayPx": 0.0,
-   "scaleError": 0.0
-  },
-  "fist": {
-   "crop": [
-    799,
-    0,
-    400,
-    437
-   ],
-   "pivot": [
+    89,
+    21,
     194,
     391
    ],
-   "height": 150,
-   "sheetBox": [
-    876,
-    26,
-    226,
-    365
-   ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
    "scaleError": 0.0
   },
-  "spread": {
+  "palm": {
    "crop": [
-    0,
-    437,
-    400,
-    438
+    467,
+    25,
+    247,
+    389
    ],
    "pivot": [
-    206,
+    124,
     387
    ],
-   "height": 150,
+   "height": 114,
    "sheetBox": [
-    26,
-    460,
-    352,
-    364
-   ],
-   "liftSheetPx": 0,
-   "liftDisplayPx": 0.0,
-   "scaleError": 0.00275
-  },
-  "throw": {
-   "crop": [
-    400,
-    437,
-    399,
-    438
-   ],
-   "pivot": [
-    204,
-    387
-   ],
-   "height": 153,
-   "sheetBox": [
-    453,
-    452,
-    303,
-    372
-   ],
-   "liftSheetPx": 22,
-   "liftDisplayPx": 9.041,
-   "scaleError": 0.00081
-  },
-  "raise": {
-   "crop": [
-    799,
-    437,
-    400,
-    438
-   ],
-   "pivot": [
-    176,
-    387
-   ],
-   "height": 158,
-   "sheetBox": [
-    816,
-    439,
-    278,
+    469,
+    27,
+    243,
     385
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": -0.00139
+   "scaleError": -0.00193
   },
-  "hold": {
+  "direct": {
    "crop": [
-    0,
-    875,
-    400,
-    437
+    841,
+    27,
+    283,
+    387
    ],
    "pivot": [
-    208,
-    383
+    120,
+    385
    ],
-   "height": 150,
+   "height": 114,
    "sheetBox": [
-    98,
-    893,
-    206,
-    365
+    843,
+    29,
+    279,
+    383
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": 0.0
+   "scaleError": 0.00329
+  },
+  "fist": {
+   "crop": [
+    68,
+    458,
+    221,
+    382
+   ],
+   "pivot": [
+    143,
+    380
+   ],
+   "height": 112,
+   "sheetBox": [
+    70,
+    460,
+    217,
+    378
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00128
+  },
+  "spread": {
+   "crop": [
+    440,
+    452,
+    291,
+    388
+   ],
+   "pivot": [
+    154,
+    386
+   ],
+   "height": 114,
+   "sheetBox": [
+    442,
+    454,
+    287,
+    384
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00067
+  },
+  "throw": {
+   "crop": [
+    818,
+    448,
+    326,
+    390
+   ],
+   "pivot": [
+    163,
+    390
+   ],
+   "height": 115,
+   "sheetBox": [
+    820,
+    450,
+    322,
+    388
+   ],
+   "liftSheetPx": 18,
+   "liftDisplayPx": 5.34,
+   "scaleError": -0.00096
+  },
+  "raise": {
+   "crop": [
+    82,
+    874,
+    221,
+    400
+   ],
+   "pivot": [
+    142,
+    399
+   ],
+   "height": 118,
+   "sheetBox": [
+    84,
+    876,
+    217,
+    397
+   ],
+   "liftSheetPx": 1,
+   "liftDisplayPx": 0.297,
+   "scaleError": 0.00187
   },
   "collapse": {
    "crop": [
-    400,
-    875,
-    399,
-    437
+    440,
+    1012,
+    249,
+    263
    ],
    "pivot": [
-    172,
-    383
+    130,
+    261
    ],
-   "height": 105,
+   "height": 77,
    "sheetBox": [
-    419,
-    1003,
-    307,
-    255
+    442,
+    1014,
+    245,
+    259
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": 0.00196
+   "scaleError": 0.0021
   },
   "rise": {
    "crop": [
-    799,
-    875,
-    400,
-    437
+    846,
+    973,
+    226,
+    301
    ],
    "pivot": [
-    180,
-    383
+    100,
+    300
    ],
-   "height": 117,
+   "height": 88,
    "sheetBox": [
-    835,
-    973,
-    278,
-    285
+    848,
+    975,
+    222,
+    298
    ],
-   "liftSheetPx": 0,
-   "liftDisplayPx": 0.0,
-   "scaleError": -0.00105
+   "liftSheetPx": 1,
+   "liftDisplayPx": 0.297,
+   "scaleError": -0.00463
   }
  }
 }
