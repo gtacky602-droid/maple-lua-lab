@@ -450,22 +450,24 @@ return function(C)
   end
   return 0,0,0,0
  end
- -- Polearm key poses from the order-33 sheet (evidence/raiden-weekly-pose-audit.json), used while the
- -- naginata is held. Each sprite's legacy height is its height when the 112 px idle grid is drawn at
- -- 112 px (one 0.93 factor keeps the sweep's blade on screen from x 98..862) and its pivot is the
- -- sheet's ground line, so h*legacy/112 keeps one scale and floor. turn and lower are drawn facing
- -- right in the sheet, the rest facing left; facesRight mirrors them so the face looks forward.
- local facesRight={['glaive-turn']=true,['glaive-lower']=true}
+ -- Polearm key poses from the order-43 sheet (6-head redraw, evidence/raiden-weekly-pose-audit.json),
+ -- used while the naginata is held. Each sprite's legacy height is its drawn height at bodyHeight 112
+ -- (the idle's head top to sole is 116 px, the Childe/Signora height) and its pivot is the sheet's
+ -- ground line, so h*legacy/112 keeps one scale and floor. Every cell faces right.
  local function glaivePose(w,c)
-  if w.stage~='normal' or not c or c.downUntil then
-   return (w.stage=='normal' and not c) and 'glaive-ready' or 'glaive-lower'
-  end
+  if w.stage=='collapse' then return 'glaive-break' end
+  if w.stage=='repair' then return w.stageTick<96 and 'glaive-rise' or 'glaive-lower' end
+  if w.stage~='normal' then return 'glaive-lower' end
+  if not c then return 'glaive-idle' end
+  -- A short down kneels and rises over its last 22 ticks.
+  if c.downUntil then return c.downUntil-c.t>22 and 'glaive-break' or 'glaive-rise' end
   local t,id,m=c.t,c.id,c.move
-  if t>=m.recovery then return t-m.recovery<30 and 'glaive-lower' or 'glaive-ready' end
+  if t>=m.recovery then return t-m.recovery<30 and 'glaive-lower' or 'glaive-idle' end
   if id=='WR01' then
-   -- Sweep, turn the grip over, swing the shaft overhead (final fan cue from 108), last sweep.
-   return t<60 and 'glaive-ready' or t<96 and 'glaive-sweep' or t<108 and 'glaive-turn'
-    or t<138 and 'glaive-spin' or 'glaive-final'
+   -- Sweep, turn the grip over behind the head, sweep back through the second cut, swing the shaft
+   -- overhead (final fan cue from 108), last sweep. The blade is in front at every hit (60, 96, 138).
+   return t<60 and 'glaive-ready' or t<84 and 'glaive-sweep' or t<96 and 'glaive-turn'
+    or t<108 and 'glaive-sweep' or t<138 and 'glaive-spin' or 'glaive-final'
   elseif id=='WR02' then
    -- Crouch, blade overhead through the jump, strike on landing, rise before the late bolt.
    return t<72 and 'glaive-ready' or t<120 and 'glaive-spin' or t<144 and 'glaive-final' or 'glaive-lower'
@@ -777,24 +779,30 @@ return function(C)
    if not armor and fading>0 then
     local kneeling=stage=='collapse' and falling or stage=='repair' and (1-ease(t/96)) or 0
     if c and c.downUntil then kneeling=ease((c.downUntil-c.t)/22) end
-    -- bodyHeight is the 112 px idle grid drawn at 126 px; artHeight is the opening ready pose.
+    -- bodyHeight 112 draws every pose's legacy grid at its own size; artHeight is the opening idle.
     local full=spec.bodyHeight or spec.artHeight
-    local h=full-(full-96)*kneeling
     local reverse=beat==2 and -1 or 1
-    local pose=stance(-10*wind+19*hit-5*settle+7*kneeling,8*wind-5*hit+9*kneeling,8*hit*reverse)
     local alpha=fading<1 and fading or nil
     if w.weapon==1 then
-     -- The naginata is part of the sheet pose; the rectangle polearm is no longer drawn.
+     -- The naginata is part of the sheet pose; the kneeling and rising cells carry the down.
      b.pose=glaivePose(w,c)
      local art=C.raidenWeeklyArt[b.pose]
-     C.drawTallerHumanArt(f,art,e.x-s.camera,e.y,h*art.profiles.legacy.height/112,mode,profile,
-      (e.dir>0)~=(facesRight[b.pose]==true),alpha,w.clock/60)
+     C.drawTallerHumanArt(f,art,e.x-s.camera,e.y,full*art.profiles.legacy.height/112,mode,profile,
+      e.dir<0,alpha,w.clock/60)
     else
+     -- The sword form keeps the bent idle and the code sword: normal is the order-43 idle with the
+     -- naginata cleared, and heldArt's grip is its right fist.
+     local h=full-(full-96)*kneeling
+     local pose=stance(-10*wind+19*hit-5*settle+7*kneeling,8*wind-5*hit+9*kneeling,8*hit*reverse)
      b.pose='normal'
-     C.drawTallerHumanArt(f,C.raidenWeeklyArt.normal,e.x-s.camera,e.y,h,mode,profile,e.dir<0,alpha,w.clock/60,pose)
+     local normal=C.raidenWeeklyArt.normal
+     h=h*normal.profiles.legacy.height/112
+     C.drawTallerHumanArt(f,normal,e.x-s.camera,e.y,h,mode,profile,e.dir<0,alpha,w.clock/60,pose)
      local polearm=spec.openingPose.heldArt
      local dx,dy=0,0
-     if pose then dx,dy=pose(.78,1-polearm.gripY) end
+     if pose then
+      dx,dy=pose((normal.anchorX or .5)+polearm.gripX*normal.box[4]/normal.box[3],1-polearm.gripY)
+     end
      local handX,handY=e.x+e.dir*(h*polearm.gripX+dx),e.y-h*polearm.gripY+dy
      local pitch=.56*hit*reverse-.36*wind+.24*settle+.54*kneeling
      local lowering=1-.42*hit-.38*kneeling
@@ -814,7 +822,9 @@ return function(C)
     b.targets[#b.targets+1]={kind='shade',x=obj.x,selected=obj==shade,
      clue=c.t>=spec.objects.shadeClue and (obj.index==c.correct and '╳' or '／') or nil}
     local normal=C.raidenWeeklyArt.normal
-    C.drawTallerHumanArt(f,normal,obj.x-s.camera,y,106,mode,profile,obj.x>480,.58,w.clock/60)
+    -- The shades keep their old size relative to the body (106 of 126).
+    C.drawTallerHumanArt(f,normal,obj.x-s.camera,y,normal.profiles.legacy.height*106/126,mode,profile,
+     obj.x>480,.58,w.clock/60)
     if c.t>=spec.objects.shadeClue then
      if c.t<spec.objects.shadeClue+30 then
       for k=-2,2 do
