@@ -66,7 +66,15 @@
   },
   "signoraWeeklyArt": {
     "cryo": "signora-idle-sprites.json",
-    "pyro": "signora-flame-idle-sprites.json"
+    "pyro": "signora-flame-idle-sprites.json",
+    "frost-ready": "signora-weekly-frost-ready-sprites-v1.json",
+    "frost-lift": "signora-weekly-frost-lift-sprites-v1.json",
+    "frost-turn": "signora-weekly-frost-turn-sprites-v1.json",
+    "frost-close": "signora-weekly-frost-close-sprites-v1.json",
+    "frost-pull": "signora-weekly-frost-pull-sprites-v1.json",
+    "frost-point": "signora-weekly-frost-point-sprites-v1.json",
+    "frost-send": "signora-weekly-frost-send-sprites-v1.json",
+    "frost-lower": "signora-weekly-frost-lower-sprites-v1.json"
   },
   "raidenWeeklyArt": {
     "armored": "raiden-boss-idle-sprites.json",

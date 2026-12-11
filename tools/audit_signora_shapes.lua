@@ -1,5 +1,5 @@
 return function(ctx,loadModule,up,s,a,b,spec,key,dir)
- local C=setmetatable({drawTallerHumanArt=function() end,signoraWeeklyArt={cryo={},pyro={}}},{__index=ctx})
+ local C=setmetatable({drawTallerHumanArt=function() end,signoraWeeklyArt=setmetatable({},{__index=function() return {profiles={legacy={height=112}}} end})},{__index=ctx})
  local mod=loadModule('weekly-signora')(C)
  local tick=up(mod.finish,'tick')
  local begin=up(tick,'start')

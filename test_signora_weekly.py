@@ -88,7 +88,7 @@ def capture_view(key, s, pose):
 
 
 s, w, spec = arena()
-capture_view('frost',s,'cryo')
+capture_view('frost',s,'frost-ready')
 checked = {}
 for row in manifest['entries']:
     name = row['id']
@@ -121,7 +121,7 @@ for row in manifest['entries']:
 
 s, w, spec = arena()
 a, ally = s.actors[1], s.actors[2]
-assert has_art(s,'idle-')
+assert has_art(s,'weekly-poses-')
 assert native(core.frame(s).weeklyBoss.deviceCue) == {'side':1,'inRange':True,'needsGround':False}
 place(a,70,368)
 assert native(core.frame(s).weeklyBoss.deviceCue) == {'side':1,'inRange':False,'needsGround':True}

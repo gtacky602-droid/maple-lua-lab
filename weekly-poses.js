@@ -41,7 +41,7 @@ const names={
  'perch-body':'着地・胴体','breath-body':'ブレス・胴体',ready:'待機',swipe:'前脚',tail:'尾',leap:'跳躍',run:'疾走',land:'着地',rise:'立ち上がり',howl:'遠吠え',
  meter:'計器',sight:'照準',pendulum:'振り子',swing:'振り',stand:'直立',reset:'復帰',closed:'閉鎖',open:'展開',shuttle:'杼',broken:'破損',
  human:'人型',foul:'魔王武装',idle:'待機',cryo:'氷形態',pyro:'炎形態',armored:'装甲形態',normal:'通常形態',full:'全身候補',upper:'本編・くびれから上',
- low:'低い待機',point:'指差し',palm:'開掌',float:'浮上',lean:'後傾',drop:'帰還後の低下',staff:'杖',direct:'前方指示',spread:'両腕を開く',raise:'剣を上げる',hold:'模型を抱える',collapse:'崩れる',shoulder:'肩を上げる',hip:'腰を横へ寄せる',coil:'後脚へ溜める',horn:'角を前へ',brow:'額を下げる',recoil:'首の反動','bow-ready':'弓を下げた待機','bow-raise':'弓を起こす','bow-draw':'引き切る','bow-loose':'弦を離す','bow-redraw':'再度引く','bow-lower':'弓を下げる',
+ low:'低い待機',point:'指差し',palm:'開掌',float:'浮上',lean:'後傾',drop:'帰還後の低下',staff:'杖',direct:'前方指示',spread:'両腕を開く',raise:'剣を上げる',hold:'模型を抱える',collapse:'崩れる',shoulder:'肩を上げる',hip:'腰を横へ寄せる',coil:'後脚へ溜める',horn:'角を前へ',brow:'額を下げる',recoil:'首の反動','bow-ready':'弓を下げた待機','bow-raise':'弓を起こす','bow-draw':'引き切る','bow-loose':'弦を離す','bow-redraw':'再度引く','bow-lower':'弓を下げる','frost-ready':'氷・待機','frost-lift':'手を上げる','frost-turn':'掌を返す','frost-close':'指を閉じる','frost-pull':'手を体側へ引く','frost-point':'指で射出方向を示す','frost-send':'槍を送り出す','frost-lower':'腕を下げる',
  dark:'暗色形態',prime:'後半形態',seed:'種子',whale:'鯨',shadow:'影',single:'片鎌',double:'凶月',king:'キング',queen:'クイーン'
 };
 function label(key){
@@ -54,7 +54,7 @@ async function read(path){
  return response.json();
 }
 const arenaViews={
- signora:{frost:['氷形態・炎心','cryo'],emerging:['焔蝶の羽化・繭から出る瞬間','pyro'],blaze:['炎形態・霜眼','pyro']},
+ signora:{frost:['氷形態・炎心','frost-ready'],emerging:['焔蝶の羽化・繭から出る瞬間','pyro'],blaze:['炎形態・霜眼','pyro']},
  childe:{water:['黄金屋・第1形態','bow-ready'],delusion:['黄金屋・第2形態（邪眼）','human'],'legacy-form':['黄金屋・第3形態（魔王武装）','foul']},
  narwhal:{arrival:['星海・開幕','whale'],inside:['異界・幻影戦','shadow'],return:['星海・帰還後の衰弱','whale']},
  knave:{court:['開幕・片鎌','single'],frenzy:['形態移行・双鎌','double'],moon:['凶月と双鎌','double']}
