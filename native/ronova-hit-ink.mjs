@@ -7,7 +7,10 @@ import assert from 'node:assert/strict';
 //   state: the whole field is tinted on exactly those ticks; RN06 shows its pre-verdict floor
 //   rail on [660, verdict).
 // Both modules are in MapleLogic013. Packed names: N=sampleShots, I=objectives, d=rect,
-// k=floor, ap=ink, e=crimson, E=pink; verdictFloor keeps its name.
+// J=painter, k=floor, ap=ink, e=crimson, E=pink; verdictFloor keeps its name.
+// The packed view paints rect opacity as opaque, so main's 12% field tint would cover the
+// arena; it is drawn with signoraTint=.12 instead (the view's colorBlender, as the packed
+// Signora tints already use).
 
 function slice(source,name){
  const begin=`modules["${name}"]=function()`;
@@ -46,8 +49,14 @@ export function installRonovaHitInk(source){
    +"local w=c.data.active_windows[1]\n"
    +"local last=c.key=='RN06'and w[1] or w[2]-1\n"
    +"if c.key=='RN06'and c.t>=660 and c.t<w[1] then verdictFloor(d,r.spec,nil,c.t)end\n"
-   +"if c.t>=w[1] and c.t<=last then\nd(0,0,960,k,E,.12,true)\nd(0,k-8,960,4,E)\nend\n"
+   // The packed view paints a rect's opacity as opaque; signoraTint blends it (colorBlender).
+   +"-- The 12% tint goes through the view's blend (signoraTint), as the packed raster paints\n"
+   +"-- opacity as opaque.\n"
+   +"if c.t>=w[1] and c.t<=last then\nd(0,0,960,k,E,.12,true,nil,.12)\nd(0,k-8,960,4,E)\nend\n"
    +"end\n");
+  // Optional 9th argument of the packed painter: a signoraTint for the view's blend.
+  once("local function J(f,ae)\nreturn function(x,y,w,h,m,j,aq,ag)\nif w>0 and h>0 then\nf.draws[#f.draws+1]={kind='rect',x=x-ae,y=y,w=w,h=h,color=m,opacity=j,translucentFill=aq,rotation=ag}\n",
+   "local function J(f,ae)\nreturn function(x,y,w,h,m,j,aq,ag,tint)\nif w>0 and h>0 then\nf.draws[#f.draws+1]={kind='rect',x=x-ae,y=y,w=w,h=h,color=m,opacity=j,translucentFill=aq,rotation=ag,signoraTint=tint}\n");
   source=source.slice(0,low)+s+source.slice(high);
  }
  return source;
