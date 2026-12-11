@@ -145,7 +145,7 @@ async function play(){
  });
  assert.deepEqual([scenery.key,scenery.state],['crimsonMoonCourt','ready']);
  const opening=await frame();
- const first=await compare('single','knave-weekly-poses-source-v1.png',opening);
+ const first=await compare('single','knave-weekly-poses-source-v2.png',opening);
  await canvas.click();
  await page.evaluate(expertRun=>{
   const keys=new Set();
@@ -255,7 +255,7 @@ async function play(){
   const transformCue=await page.locator('#weeklyKnaveHint').textContent();
   assert.ok(transformed.weeklyBoss.knave.transformTicks>0);
   assert.match(transformCue,/凶月の羽化.*戦闘再開まで[\d.]+秒/);
-  const second=await compare('double','knave-double-weekly-poses-source-v1.png',transformed);
+  const second=await compare('double','knave-double-weekly-poses-source-v2.png',transformed);
   await page.setViewportSize({width:390,height:844});
   assert.ok(await page.locator('#weeklyKnave').evaluate(el=>el.scrollWidth<=el.clientWidth&&el.getBoundingClientRect().right<=390));
   await page.setViewportSize({width:1240,height:940});
