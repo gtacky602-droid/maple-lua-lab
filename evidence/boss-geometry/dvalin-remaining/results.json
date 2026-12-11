@@ -28,6 +28,8 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [],
+   "fadeFrames": [],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -56,6 +58,8 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [],
+   "fadeFrames": [],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -84,6 +88,8 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [],
+   "fadeFrames": [],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -112,6 +118,8 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [],
+   "fadeFrames": [],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -140,6 +148,8 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [],
+   "fadeFrames": [],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -168,12 +178,152 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [],
+   "fadeFrames": [],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
    "maxVisualOnlyPx": 0,
    "activeFrames": 12,
    "overlay": "WD02-L-mid-attack-f90.png"
+  },
+  "WD03-L": {
+   "frames": 324,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 90,
+      "end": 233,
+      "move": "WD03",
+      "tick": 90
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     48,
+     89
+    ]
+   ],
+   "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 89,
+     "move": "WD03",
+     "startTick": 1,
+     "endTick": 89
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 234,
+     "end": 251,
+     "move": "WD03",
+     "startTick": 234,
+     "endTick": 251
+    }
+   ],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 144,
+   "overlay": "WD03-L-attack-f90.png"
+  },
+  "WD03-R": {
+   "frames": 324,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 90,
+      "end": 233,
+      "move": "WD03",
+      "tick": 90
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     48,
+     89
+    ]
+   ],
+   "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 89,
+     "move": "WD03",
+     "startTick": 1,
+     "endTick": 89
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 234,
+     "end": 251,
+     "move": "WD03",
+     "startTick": 234,
+     "endTick": 251
+    }
+   ],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 144,
+   "overlay": "WD03-R-attack-f90.png"
+  },
+  "WD03-L-mid": {
+   "frames": 324,
+   "failedTicks": [],
+   "hitPeriods": {
+    "attack": [
+     {
+      "start": 90,
+      "end": 233,
+      "move": "WD03",
+      "tick": 90
+     }
+    ],
+    "hazard": []
+   },
+   "paleCueFrames": [
+    [
+     48,
+     89
+    ]
+   ],
+   "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 89,
+     "move": "WD03",
+     "startTick": 1,
+     "endTick": 89
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 234,
+     "end": 251,
+     "move": "WD03",
+     "startTick": 234,
+     "endTick": 251
+    }
+   ],
+   "maxOrbOutsideAreaPx": 0,
+   "timingErrorFrames": 0,
+   "maxInvisiblePx": 0,
+   "maxVisualOnlyPx": 0,
+   "activeFrames": 144,
+   "overlay": "WD03-L-mid-attack-f90.png"
   },
   "WD04-L": {
    "frames": 240,
@@ -196,6 +346,31 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 107,
+     "move": "WD04",
+     "startTick": 1,
+     "endTick": 107
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 133,
+     "end": 144,
+     "move": "WD04",
+     "startTick": 133,
+     "endTick": 144
+    },
+    {
+     "start": 169,
+     "end": 180,
+     "move": "WD04",
+     "startTick": 169,
+     "endTick": 180
+    }
+   ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -224,6 +399,31 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 107,
+     "move": "WD04",
+     "startTick": 1,
+     "endTick": 107
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 133,
+     "end": 144,
+     "move": "WD04",
+     "startTick": 133,
+     "endTick": 144
+    },
+    {
+     "start": 169,
+     "end": 180,
+     "move": "WD04",
+     "startTick": 169,
+     "endTick": 180
+    }
+   ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -252,6 +452,31 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 107,
+     "move": "WD04",
+     "startTick": 1,
+     "endTick": 107
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 133,
+     "end": 144,
+     "move": "WD04",
+     "startTick": 133,
+     "endTick": 144
+    },
+    {
+     "start": 169,
+     "end": 180,
+     "move": "WD04",
+     "startTick": 169,
+     "endTick": 180
+    }
+   ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -280,6 +505,24 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 119,
+     "move": "WD06",
+     "startTick": 1,
+     "endTick": 119
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 192,
+     "end": 209,
+     "move": "WD06",
+     "startTick": 192,
+     "endTick": 209
+    }
+   ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -308,6 +551,24 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 119,
+     "move": "WD06",
+     "startTick": 1,
+     "endTick": 119
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 192,
+     "end": 209,
+     "move": "WD06",
+     "startTick": 192,
+     "endTick": 209
+    }
+   ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -336,6 +597,24 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 119,
+     "move": "WD06",
+     "startTick": 1,
+     "endTick": 119
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 192,
+     "end": 209,
+     "move": "WD06",
+     "startTick": 192,
+     "endTick": 209
+    }
+   ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -376,6 +655,38 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 59,
+     "move": "WD07",
+     "startTick": 1,
+     "endTick": 59
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 132,
+     "end": 149,
+     "move": "WD07",
+     "startTick": 132,
+     "endTick": 149
+    },
+    {
+     "start": 162,
+     "end": 179,
+     "move": "WD07",
+     "startTick": 162,
+     "endTick": 179
+    },
+    {
+     "start": 192,
+     "end": 209,
+     "move": "WD07",
+     "startTick": 192,
+     "endTick": 209
+    }
+   ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -416,6 +727,38 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 59,
+     "move": "WD07",
+     "startTick": 1,
+     "endTick": 59
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 132,
+     "end": 149,
+     "move": "WD07",
+     "startTick": 132,
+     "endTick": 149
+    },
+    {
+     "start": 162,
+     "end": 179,
+     "move": "WD07",
+     "startTick": 162,
+     "endTick": 179
+    },
+    {
+     "start": 192,
+     "end": 209,
+     "move": "WD07",
+     "startTick": 192,
+     "endTick": 209
+    }
+   ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -456,6 +799,38 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 59,
+     "move": "WD07",
+     "startTick": 1,
+     "endTick": 59
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 132,
+     "end": 149,
+     "move": "WD07",
+     "startTick": 132,
+     "endTick": 149
+    },
+    {
+     "start": 162,
+     "end": 179,
+     "move": "WD07",
+     "startTick": 162,
+     "endTick": 179
+    },
+    {
+     "start": 192,
+     "end": 209,
+     "move": "WD07",
+     "startTick": 192,
+     "endTick": 209
+    }
+   ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -484,6 +859,31 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 107,
+     "move": "WD04",
+     "startTick": 1,
+     "endTick": 107
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 133,
+     "end": 144,
+     "move": "WD04",
+     "startTick": 133,
+     "endTick": 144
+    },
+    {
+     "start": 169,
+     "end": 180,
+     "move": "WD04",
+     "startTick": 169,
+     "endTick": 180
+    }
+   ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -553,6 +953,24 @@
      60,
      179
     ]
+   ],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 59,
+     "move": "WD05",
+     "startTick": 1,
+     "endTick": 59
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 780,
+     "end": 797,
+     "move": "WD02",
+     "startTick": 24,
+     "endTick": 41
+    }
    ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
@@ -634,6 +1052,24 @@
      774
     ]
    ],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 59,
+     "move": "WD05",
+     "startTick": 1,
+     "endTick": 59
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 1374,
+     "end": 1391,
+     "move": "WD02",
+     "startTick": 84,
+     "endTick": 101
+    }
+   ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -703,6 +1139,24 @@
      60,
      179
     ]
+   ],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 59,
+     "move": "WD05",
+     "startTick": 1,
+     "endTick": 59
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 780,
+     "end": 797,
+     "move": "WD02",
+     "startTick": 24,
+     "endTick": 41
+    }
    ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
@@ -784,6 +1238,24 @@
      774
     ]
    ],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 59,
+     "move": "WD05",
+     "startTick": 1,
+     "endTick": 59
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 1374,
+     "end": 1391,
+     "move": "WD02",
+     "startTick": 84,
+     "endTick": 101
+    }
+   ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -853,6 +1325,24 @@
      60,
      179
     ]
+   ],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 59,
+     "move": "WD05",
+     "startTick": 1,
+     "endTick": 59
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 780,
+     "end": 797,
+     "move": "WD02",
+     "startTick": 24,
+     "endTick": 41
+    }
    ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
@@ -934,6 +1424,24 @@
      774
     ]
    ],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 59,
+     "move": "WD05",
+     "startTick": 1,
+     "endTick": 59
+    }
+   ],
+   "fadeFrames": [
+    {
+     "start": 1374,
+     "end": 1391,
+     "move": "WD02",
+     "startTick": 84,
+     "endTick": 101
+    }
+   ],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -950,6 +1458,8 @@
    },
    "paleCueFrames": [],
    "hazardCueFrames": [],
+   "omenFrames": [],
+   "fadeFrames": [],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -978,6 +1488,16 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 107,
+     "move": "WD04",
+     "startTick": 1,
+     "endTick": 107
+    }
+   ],
+   "fadeFrames": [],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -994,6 +1514,8 @@
    },
    "paleCueFrames": [],
    "hazardCueFrames": [],
+   "omenFrames": [],
+   "fadeFrames": [],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
@@ -1022,6 +1544,16 @@
     ]
    ],
    "hazardCueFrames": [],
+   "omenFrames": [
+    {
+     "start": 1,
+     "end": 107,
+     "move": "WD04",
+     "startTick": 1,
+     "endTick": 107
+    }
+   ],
+   "fadeFrames": [],
    "maxOrbOutsideAreaPx": 0,
    "timingErrorFrames": 0,
    "maxInvisiblePx": 0,
