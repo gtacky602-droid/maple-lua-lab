@@ -416,69 +416,71 @@ return function(C)
  end
  local labels={available='構え直し',approach='接近中',warning='予兆',active='攻撃中',recover='後隙',
   transform='凶月の羽化',interrupted='赤宴を中断',exposure='反撃の好機'}
- -- Double-scythe key poses from the order-38 sheet (evidence/knave-double-weekly-pose-audit.json). Each
- -- sprite's legacy height is its height when the 136 px idle is drawn at 136 px (one 0.78 factor keeps
- -- the blade held out in front on screen from x 82..878) and its pivot is the shoe line. All cells face
- -- right like the idle; the second return value mirrors a pose that swings behind the facing.
+ -- Second-form ("血の色の宴") key poses from the order-49 sheet (evidence/knave-double-weekly-pose-audit.json):
+ -- one great scythe and the flame wings. Each sprite's legacy height is its drawn height (hair top to sole
+ -- of the idle matches the first form's) and its pivot is the shoe line. All cells face right; the second
+ -- return value mirrors a pose that swings behind the facing. The code's blades (WK13's two rings, WK12's
+ -- six beats) are unchanged; only the body's stance follows the card stage.
  local function doubleStep(id,t,c)
   if id=='WK05' then
    -- Knees bend until the jump (72..138), the spinning landing [138,150), then the re-warned reverse
    -- wing fan [198,204) swings behind (shapes: forward(-c.dir)), so that sweep is drawn mirrored.
-   if t<72 then return 'dual-ready' elseif t<138 then return 'dual-raise' elseif t<156 then return 'dual-finish' end
-   return 'dual-left',true
+   if t<72 then return 'feast-ready' elseif t<138 then return 'feast-raise' elseif t<156 then return 'feast-spin' end
+   return 'feast-sweep',true
   elseif id=='WK11' then
-   -- From t96 (the double form appears): the crossed scythes open to both sides, then ready.
-   return t<132 and 'dual-cross' or 'dual-ready'
+   -- From t96 (the second form appears): the great scythe is raised over the opening wings, then ready.
+   return t<132 and 'feast-down' or 'feast-ready'
   elseif id=='WK12' then
-   -- Right [84,90), left [120,126), cross [156,162), right [216,222), left [252,258), both down [300,306).
-   return t<84 and 'dual-ready' or t<120 and 'dual-right' or t<156 and 'dual-left' or t<216 and 'dual-cross'
-    or t<252 and 'dual-right' or t<300 and 'dual-left' or 'dual-finish'
+   -- Sweep [84,90), return [120,126), spin [156,162), sweep [216,222), return [252,258); the scythe is
+   -- raised from 282 and brought down for the last beat [300,306).
+   return t<84 and 'feast-ready' or t<120 and 'feast-sweep' or t<156 and 'feast-return' or t<216 and 'feast-spin'
+    or t<252 and 'feast-sweep' or t<282 and 'feast-return' or t<300 and 'feast-down' or 'feast-sweep'
   elseif id=='WK13' then
    -- Both rings leave at t90 and t150 (spawn ticks) and fly as the code's blades: empty hands from the
    -- first throw; the forward step and wing kick from t264 carry no scythe either.
    local throw=c.move.projectiles[1].spawn_ticks[1]
-   return t<throw and 'dual-ready' or t<264 and 'dual-open' or 'dual-kick'
+   return t<throw and 'feast-ready' or t<264 and 'feast-open' or 'feast-kick'
   elseif id=='WK14' then
-   -- Wings spread, the feast held with crossed scythes; each band [180,192) [288,300) [396,408) is struck down.
-   if t<72 then return 'dual-ready' end
-   for _,win in ipairs(c.move.windows) do if t>=win[1] and t<win[1]+24 then return 'dual-finish' end end
-   return t>=c.move.windows[#c.move.windows][1] and 'dual-finish' or 'dual-cross'
+   -- Wings spread, the scythe held high; each band [180,192) [288,300) [396,408) is struck down.
+   if t<72 then return 'feast-ready' end
+   for _,win in ipairs(c.move.windows) do if t>=win[1] and t<win[1]+24 then return 'feast-sweep' end end
+   return t>=c.move.windows[#c.move.windows][1] and 'feast-sweep' or 'feast-down'
   elseif id=='WK15' then
-   -- Both scythes to the chest, then held forward while the band burns [180,300).
-   return t<60 and 'dual-ready' or t<180 and 'dual-cross' or 'dual-right'
+   -- The scythe across the chest, then held forward while the band burns [180,300).
+   return t<60 and 'feast-ready' or t<180 and 'feast-spin' or 'feast-sweep'
   elseif id=='WK16' then
-   -- One arm out per shot: [90,96) right, [162,168) left, [234,240) right.
-   return t<48 and 'dual-ready' or t<162 and 'dual-right' or t<234 and 'dual-left' or 'dual-right'
+   -- One stance per shot: [90,96) high, [162,168) low, [234,240) high.
+   return t<48 and 'feast-ready' or t<162 and 'feast-return' or t<234 and 'feast-sweep' or 'feast-return'
   elseif id=='WK17' then
-   -- The interrupted feast: the scythes' arc breaks and the body drops low until the rise.
-   return t<c.move.recovery and 'dual-finish' or 'dual-ready'
+   -- The interrupted feast: the scythe's arc breaks and one knee drops until the rise.
+   return t<c.move.recovery and 'feast-kneel' or 'feast-ready'
   elseif id=='WK18' then
-   -- Rising with both scythes held up; the scythes leave the hands for the two strikes [150,156) and
-   -- [222,228) on the floor (no blade is drawn in flight for them); the descent and landing
-   -- [330,342) swing both down, a short guard, then the closing wave [402,414).
-   if t<144 then return 'dual-raise' elseif t<162 then return 'dual-open' elseif t<216 then return 'dual-raise'
-   elseif t<234 then return 'dual-open' elseif t<300 then return 'dual-raise' elseif t<348 then return 'dual-finish'
-   elseif t<396 then return 'dual-cross' end
-   return 'dual-finish'
+   -- Rising with the scythe held up; the hands open for the two strikes [150,156) and [222,228) on the
+   -- floor (no blade is drawn in flight for them); raised again for the descent, brought down at the
+   -- landing [330,342), a short guard, then the closing wave [402,414).
+   if t<144 then return 'feast-raise' elseif t<162 then return 'feast-open' elseif t<216 then return 'feast-raise'
+   elseif t<234 then return 'feast-open' elseif t<300 then return 'feast-raise' elseif t<330 then return 'feast-down'
+   elseif t<348 then return 'feast-sweep' elseif t<396 then return 'feast-spin' end
+   return 'feast-sweep'
   end
-  return 'dual-ready'
+  return 'feast-ready'
  end
  local doubleHold={WK05=true,WK12=true,WK13=true,WK14=true,WK15=true,WK16=true,WK18=true}
  local function doublePose(c)
-  if not c then return 'dual-ready' end
+  if not c then return 'feast-ready' end
   local id,t,recovery=c.key,c.t,c.move.recovery
   -- Hold the last strike pose for 30 ticks of RECOVERY, then stand ready.
   if doubleHold[id] and t>=recovery then
    if t-recovery<30 then return doubleStep(id,recovery-1,c) end
-   return 'dual-ready'
+   return 'feast-ready'
   end
   return doubleStep(id,t,c)
  end
  controller.doublePose=doublePose
- -- Single-scythe key poses from the order-34 sheet (evidence/knave-weekly-pose-audit.json). Each
- -- sprite's legacy height is its height when the 112 px idle grid is drawn at 112 px (one 0.94 factor
- -- keeps the blade held out in front on screen from x 82..878) and its pivot is the shoe line, so
- -- h*legacy/112 keeps one scale and floor. All cells face right like the idle.
+ -- First-form key poses from the order-48 sheet (evidence/knave-weekly-pose-audit.json). Each sprite's
+ -- legacy height is its drawn height at bodyHeight 112 (hair top to sole of the idle at Childe's height,
+ -- times one 0.91 factor that keeps the blade held out in front on screen from x 82..878) and its pivot
+ -- is the shoe line, so h*legacy/112 keeps one scale and floor. All cells face right like the idle.
  local function singleStep(id,t,c)
   if id=='WK01' then
    -- Sweep [60,66), turn the blade back [102,108).
@@ -498,14 +500,17 @@ return function(C)
    -- Slide (42..72), intercept line from 72 with the blade raised, single slash [120,126).
    return t<42 and 'scythe-ready' or t<72 and 'scythe-sweep' or t<120 and 'scythe-turn' or 'scythe-sweep'
   elseif id=='WK07' then
-   -- The open hand of the declaration from t60 (THE_KNAVE.md WK07).
-   return t<60 and 'scythe-ready' or t<c.move.recovery and 'scythe-throw' or 'scythe-ready'
+   -- The declaration from t60 (THE_KNAVE.md WK07): the hand on the chest until RECOVERY.
+   return t<60 and 'scythe-ready' or t<c.move.recovery and 'scythe-declare' or 'scythe-ready'
   elseif id=='WK10' then
-   -- Scythe stood up behind the back, then the open hand over the glyph until RECOVERY.
-   return t<60 and 'scythe-turn' or 'scythe-throw'
+   -- Scythe raised high, then the hand on the chest over the glyph until RECOVERY.
+   return t<60 and 'scythe-turn' or 'scythe-declare'
+  elseif id=='WK11' then
+   -- The scythe is put down before the second form appears at t96.
+   return 'scythe-declare'
   elseif id=='WK17' then
-   -- The interrupted feast: the knee drops and the scythe's arc breaks; low until the rise.
-   return t<c.move.recovery and 'scythe-lean' or 'scythe-ready'
+   -- The interrupted feast: the scythe's arc breaks and one knee drops until the rise.
+   return t<c.move.recovery and 'scythe-kneel' or 'scythe-ready'
   end
   return 'scythe-ready'
  end
@@ -558,16 +563,16 @@ return function(C)
   local art,height
   local mirror=false
   if double then
-   -- The sheet pose carries both scythes, the wings and the stance; no warp or kneel shrink on top.
+   -- The sheet pose carries the great scythe, the wings and the stance; no warp or kneel shrink on top.
    b.pose,mirror=doublePose(c)
    art=C.knaveWeeklyArt[b.pose]
-   -- The 136 px idle is drawn at 136 px, so each pose's legacy height is its drawn height.
+   -- Each pose's legacy height is its drawn height.
    height=art.profiles.legacy.height
   else
    -- The sheet pose carries the scythe and the stance; no warp or kneel shrink is added on top.
    b.pose=singlePose(c)
    art=C.knaveWeeklyArt[b.pose]
-   -- bodyHeight is the 112 px idle grid drawn at 112 px; artHeight is the opening ready pose.
+   -- bodyHeight 112 draws each legacy height as is; artHeight is the opening ready pose.
    height=(spec.bodyHeight or spec.artHeight)*art.profiles.legacy.height/112
   end
   if c and c.key=='WK18' and c.t<420 then

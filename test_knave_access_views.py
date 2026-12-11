@@ -24,9 +24,9 @@ views={}
 def capture(key,pose,tick):
     frame=trip.frame()
     if pose=='double':
-        # The double form draws the order-38 sheet pose of the current card stage.
+        # The second form draws the order-49 sheet pose of the current card stage.
         pose=frame.weeklyBoss.knave.pose
-        assert pose.startswith('dual-'),pose
+        assert pose.startswith('feast-'),pose
     source=trip.core.knaveWeeklyArt[pose].source
     draws=list(frame.draws.values())
     i=next(i for i,d in enumerate(draws) if d.kind=='boss_sprite' and d.source==source)
