@@ -16,7 +16,7 @@ ROOT=game.ROOT
 SPECS=json.loads((ROOT/'content/weekly-boss-spawns.json').read_bytes())['weeklyBosses']
 SOURCES={
     'dvalin': 'dvalin-weekly-body', 'azhdaha': 'azhdaha-idle', 'raiden': 'raiden-weekly-normal',
-    'apep': 'apep-dark-idle', 'narwhal': 'narwhal-idle', 'primal_fire': 'gosoythoth-idle',
+    'apep': 'apep-weekly-dark', 'narwhal': 'narwhal-idle', 'primal_fire': 'gosoythoth-idle',
     'childe': 'childe-idle', 'signora': 'signora-idle', 'knave': 'knave-weekly-single',
     'false_moon': 'false-moon-weekly-idle', 'heretic': 'heretic-weekly-idle',
 }

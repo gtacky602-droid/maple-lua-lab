@@ -377,19 +377,19 @@
     },
     "boss-29080101": {
       "extra_evidence": ["docs/weekly-boss-v1/APEP_WEB.md", "evidence/apep-weekly-lua.json", "evidence/apep-weekly-browser.json"],
-      "remaining": ["暗色と緑の守護者・取り巻きの連続作画、音", "難度と報酬の調整", "本番3D背景、多人数と幻境実機の検証"],
+      "remaining": ["取り巻きの連続作画、音", "難度と報酬の調整", "本番3D背景、多人数と幻境実機の検証"],
       "review_note": "専用マップに初戦、心の防衛、緑の守護者を接続。取り巻きの役割、進行の加算と後退、三つのドームと8秒の反撃を検証。",
       "art_candidate": {
         "item": "apep-prime",
-        "audit": "evidence/apep-prime-reference-audit.json",
-        "status": "Existing original prime idle serves as the final form. Attack and shield layers are prototype geometry."
+        "audit": "evidence/apep-weekly-pose-audit.json",
+        "status": "Order-54 revived form (9 poses, front-facing) is the final form: idle, rebirth, fins, strike, sink, reach, wrap, slump and fall drive WP13-WP18 and the second-half attacks."
       },
       "art_variants": [
         {
           "item": "apep-dark",
           "id": "dark",
-          "audit": "evidence/apep-dark-reference-audit.json",
-          "status": "Existing original dark idle is mounted in the opening fight. Continuous transition and attack animation are pending."
+          "audit": "evidence/apep-weekly-pose-audit.json",
+          "status": "Order-53 dark form (9 poses, head right) is mounted in the opening fight: crawl idle, sweep, raise, slam, dive, surface, threat, charge and lie drive WP01-WP05."
         }
       ]
     },

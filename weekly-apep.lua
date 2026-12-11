@@ -319,40 +319,79 @@ return function(C,D)
   draw(-3,-50,6,21,'#fff8cc');draw(-8,-44,16,7,'#fff8cc')
   draw(-12,-19,24,6,leaf);draw(-6,-15,12,7,vein)
  end
- local ease=C.stygianEase
- local function guardianPose(c,stage,t,spec)
-  local dark=stage=='dark' or stage=='expose'
-  local swing=c and (c.id=='WP01' or c.id=='WP02' or c.id=='WP15')
-  local anchor=dark and .68 or .5
-  local drawDir=dark and -1 or c and c.dir or 1
-  local lean,dip,lag,fold=0,0,0,0
-  if swing then
-   local wind,hit,settle,index=C.stygianBeat(c.t,c.move.windows,c.move.recovery)
-   lean=drawDir*(32*hit-22*wind-8*settle)
-   dip=17*wind-15*hit+7*settle
-   local previous=c.move.windows[index]
-   if previous then
-    local age=c.t-previous[1]
-    lag=ease((age-5)/18)*(1-ease((age-23)/29))
-   end
-  elseif stage=='weak' then
-   local move=spec.moves.WP18
-   fold=ease(t/spec.dome.exposureStart)*(1-ease((t-move.recovery)/(move.total-move.recovery)))
-   lean,dip=13*fold,32*fold
-  elseif stage=='expose' then
-   fold=ease(t/51)
-   dip=18*fold
+ -- Key poses from the order-53 (form 1, head right) and order-54 (form 3, facing the viewer) sheets,
+ -- evidence/apep-weekly-pose-audit.json. Each pose stands on its lowest pixel at its form's scale
+ -- (spec.darkScale, spec.primeScale); form 1 is anchored at its body's mass centre, form 3 on its root
+ -- disc. The second value mirrors form 3's strike (drawn leaning right) toward the side it hits.
+ local function held(c)
+  -- Hold the last attack pose for 30 ticks of RECOVERY, then return to the idle.
+  local m=c.move
+  if c.t<m.recovery then return c.t end
+  if c.t-m.recovery<30 then return m.recovery-1 end
+ end
+ local function strikes(windows,t,wind,rest)
+  -- Wind up for 30 ticks before each window and keep the strike for 30 ticks from its start.
+  for i,win in ipairs(windows) do
+   if t<win[1] then return t>=win[1]-30 and wind or rest end
+   if t<win[1]+30 then return 'strike',i end
   end
-  if math.abs(lean)+math.abs(dip)+lag+fold<.05 then return nil,fold end
-  return function(u,v)
-   local above=1-v
-   local head=math.max(0,1-math.abs(u-anchor)/(dark and .52 or .68))*above^.75
-   local ends=math.min(1,math.abs(u-anchor)/(dark and .68 or .50))*above
-   local side=u<anchor and -1 or 1
-   local tail=dark and (1-u)*ends or ends
-   return lean*head-drawDir*22*lag*tail-side*24*fold*ends,
-    dip*head+18*lag*tail+26*fold*ends
-  end,fold
+  return rest
+ end
+ local function darkPose(c,stage)
+  if stage=='expose' then return 'dark-lie' end
+  local t=c and held(c)
+  if not t then return 'dark-crawl' end
+  local id=c.id
+  if id=='WP01' then
+   -- Rear up and gather (lock t36), then the long body sweeps forward over [84,96).
+   return t<36 and 'dark-threat' or t<84 and 'dark-charge' or 'dark-sweep'
+  elseif id=='WP02' then
+   -- Four forelimb blows: the limb is raised before each window and slams on it.
+   local pose=strikes(c.move.windows,t,'dark-raise','dark-charge')
+   return pose=='strike' and 'dark-slam' or pose
+  elseif id=='WP03' then
+   -- Dive (untargetable and hidden from t48), resurface at the target at t150, rise over the first
+   -- window there and sweep forward over the second.
+   return t<150 and 'dark-dive' or t<192 and 'dark-surface' or t<216 and 'dark-threat' or 'dark-sweep'
+  elseif id=='WP04' then
+   -- Threaten until the lock, then press the limbs into the ground for the four eruptions.
+   return t<60 and 'dark-threat' or 'dark-charge'
+  end
+  return 'dark-crawl'
+ end
+ local function primePose(c,stage,t,spec,w)
+  if stage=='rebirth' then return t<180 and 'prime-revive' or 'prime-ready' end
+  if stage=='weak' then
+   -- WP18: slump, lie fallen while exposed, slump again while rising.
+   return t>=spec.dome.exposureStart and t<spec.moves.WP18.recovery and 'prime-fall' or 'prime-slump'
+  end
+  if stage=='shelter' then
+   -- WP16 wraps the domes; WP17 presses the aftershock waves into the floor.
+   return w.wave.t<spec.moves.WP16.total and 'prime-wrap' or 'prime-sink'
+  end
+  local ct=c and held(c)
+  if not ct then return 'prime-ready' end
+  local id=c.id
+  if id=='WP14' then
+   -- Spread the fins until the first volley (t90), then stretch while the light rain flies.
+   return ct<90 and 'prime-spread' or 'prime-reach'
+  elseif id=='WP15' then
+   -- Three strikes from the sky: reach up before each, strike toward its point.
+   local pose,i=strikes(c.move.windows,ct,'prime-reach','prime-spread')
+   if pose=='strike' then return 'prime-strike',c.points[i]<w.primary.x end
+   return pose
+  elseif id=='WP01' or id=='WP02' then
+   -- The reused sweep and forelimb blows strike forward along c.dir.
+   local pose=strikes(c.move.windows,ct,'prime-reach','prime-spread')
+   if pose=='strike' then return 'prime-strike',c.dir<0 end
+   return pose
+  elseif id=='WP03' then
+   if ct<150 then return 'prime-sink' elseif ct<192 then return 'prime-revive' elseif ct<216 then return 'prime-spread' end
+   return 'prime-strike',c.dir<0
+  elseif id=='WP04' then
+   return ct<60 and 'prime-spread' or 'prime-sink'
+  end
+  return 'prime-ready'
  end
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c,stage=f.weeklyBoss,w.primary,w.cast,w.stage
@@ -407,20 +446,26 @@ return function(C,D)
    rect(x,top,width,3,strike);rect(x,top+height-3,width,3,strike)
    rect(x,top,3,height,strike);rect(x+width-3,top,3,height,strike)
   end
-  local pose,fold=guardianPose(c,stage,w.stageTick,spec)
   if stage=='dark' or stage=='expose' and w.stageTick<52 then
    if not e.underground or stage=='expose' then
-    local h=stage=='expose' and math.max(31,spec.artHeight-w.stageTick*3)
-     or spec.artHeight+(not c and math.floor(2*math.sin(w.clock/20)+.5) or 0)
-    if pose then C.drawBossPose(backdrop,C.apepWeeklyArt.dark,e.x-s.camera,y,h,mode,profile,pose,nil,5,e.dir>0)
-    else C.drawFieldDisplayArt(backdrop,C.apepWeeklyArt.dark,e.x-s.camera,y,h,mode,profile,e.dir>0) end
+    local name=darkPose(c,stage)
+    local art=C.apepWeeklyArt[name]
+    local h=art.box[4]*spec.darkScale
+    if stage=='expose' then h=h*math.max(31,spec.artHeight-w.stageTick*3)/spec.artHeight
+    elseif not c then h=h+math.floor(2*math.sin(w.clock/20)+.5) end
+    b.pose=name
+    -- The form-1 sheet faces right.
+    C.drawFieldDisplayArt(backdrop,art,e.x-s.camera,y,h,mode,profile,e.dir<0)
    end
   elseif stage=='prime' or stage=='shelter' or stage=='weak' or stage=='rebirth' and w.stageTick>=60 then
    if not e.underground or stage=='rebirth' then
-    local breath=not c and math.floor(2*math.sin(w.clock/20)) or 0
-    local h=stage=='weak' and 248-80*fold or stage=='rebirth' and math.min(248,64+w.stageTick) or 248+breath
-    if pose then C.drawBossPose(backdrop,C.apepWeeklyArt.prime,e.x-s.camera,y,h,mode,profile,pose,nil,5)
-    else C.drawFieldDisplayArt(backdrop,C.apepWeeklyArt.prime,e.x-s.camera,y,h,mode,profile,false) end
+    local name,mirror=primePose(c,stage,w.stageTick,spec,w)
+    local art=C.apepWeeklyArt[name]
+    local h=art.box[4]*spec.primeScale
+    if stage=='rebirth' then h=h*math.min(1,(64+w.stageTick)/248)
+    elseif stage=='prime' and not c then h=h+math.floor(2*math.sin(w.clock/20)) end
+    b.pose=name
+    C.drawFieldDisplayArt(backdrop,art,e.x-s.camera,y,h,mode,profile,mirror or false)
    end
   end
   if v.defense or stage=='expose' and w.stageTick>=48 or stage=='rebirth' then
