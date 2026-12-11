@@ -447,24 +447,31 @@ return function(C)
  end
  -- WD03 from sheet 12. Tell [48,90): the mouth lights and a faint mark sits at the locked landing;
  -- the breath rises from t84. Active [90,234): mouth, a 16 px breath to the box, the falling column
- -- and the dense mark; the whole floor end stays inside the 76 x 90 hit box.
+ -- and the dense mark; the whole floor end stays inside the 76 x 90 hit box. The breath always runs
+ -- from the mouth toward the box; when the sweep lands behind the head it crosses under the body.
  -- Afterglow [234,252): the breath is drawn back toward the mouth and fades.
  local function drawBreathArt(f,c,t,mouthX,mouthY)
   if not c.left or t<c.move.lock or t>=234+breathFade then return end
   local x=c.beamX or (c.dir<0 and c.right or c.left)
   local art,inks,mark,reach
+  -- Only the floor end inside the hit box is bright. The mouth piece and the breath that
+  -- crosses to the box lie outside the hit, so they keep the faint omen ink (about 35%)
+  -- even while the box is active, and fade from that level in the afterglow.
+  local outside={omenInk,omenInk,omenInk}
   if t<90 then art,inks,mark,reach=breathArt.rise,breathInk.rise,'omen',clamp((t-83)/6,0,1)
   elseif t<234 then art,inks,mark,reach=breathArt.emit,breathInk.emit,'active',1
   else
    local q=(234+breathFade-t)/breathFade
    art,mark,reach=breathArt.decay,'fade',q
    inks={faded(decayInk[1],q),faded(decayInk[2],q),faded(decayInk[3],q)}
+   local a=string.format('%02x',clamp(math.floor(0x59*q+.5),1,0x59))
+   outside={decayInk[1]..a,decayInk[2]..a,decayInk[3]..a}
   end
   paintRows(f,breathArt.mark[mark],x-38,450,inks)
   if art.fall then paintRows(f,art.fall,x-16,390,inks) end
   local left=x<mouthX
   local start=art.start;local sw=#start[1]*2
-  paintRows(f,start,left and mouthX-sw or mouthX,mouthY-#start,inks,left)
+  paintRows(f,start,left and mouthX-sw or mouthX,mouthY-#start,outside,left)
   -- The repeated breath runs from the end of the mouth piece to the near side of the box.
   local from=mouthX+(left and -sw or sw)
   local edge=x+(left and 38 or -38)
@@ -474,7 +481,7 @@ return function(C)
    local lo,hi=math.min(from,to),math.max(from,to)
    for k=0,math.ceil((hi-lo)/tw)-1 do
     local tl=left and from-(k+1)*tw or from+k*tw
-    paintRows(f,tile,tl,mouthY-8,inks,left,lo,hi)
+    paintRows(f,tile,tl,mouthY-8,outside,left,lo,hi)
    end
   end
  end
