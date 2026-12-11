@@ -1,6 +1,6 @@
 {
   "normalAttackWithoutHealing": {
-    "seconds": 146.48,
+    "seconds": 148.77,
     "hp": 116,
     "transitions": 1,
     "falls": 0,
@@ -28,6 +28,11 @@
     "WA03": 24,
     "WA04": 25,
     "WA05": 22
+  },
+  "designLockTicks": {
+    "WA04": 42,
+    "WA05": 54,
+    "WA08": 60
   },
   "actualLeapAndLockedLanding": true,
   "tailFacingAndThreePieceCap": true,

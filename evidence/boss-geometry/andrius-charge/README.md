@@ -22,3 +22,7 @@
 左右それぞれ204コマの実ダメージ関数の引数を記録した。予告終了時に枠が囲んだ領域は、直後の24コマで一度でも攻撃判定が通った画素の集合と一致した。発動中は各コマの予告外へのはみ出し・内側の不足ともに0論理画素。最終前景で確認できた発動色は左向きで最少124画素相当、右向きで134画素相当。描画は最大5,499／5,504矩形、最小内部幅544px。旅人HP、旅人と狼の位置、ダメージ判定はR517と一致した。[左向きの判定重ね描き](packed-WA04-L-overlay.png)・[右向き](packed-WA04-R-overlay.png)・[コマ別記録](traces.json.gz)
 
 R517から負荷要求レベル「高」で書き出し、57本を読み戻した。変更を収録したLuaは `MapleLogic009`。フィールド50・週ボス16・通常敵7地点175コマを通過。空や地面に枠を重ねた原神ソロの最終確認は保留。[書き出しとSHA-256](MAPLE_R518-build.json)・[フィールド](field-regression.json)・[週ボス](weekly-regression.json)・[通常敵](ordinary-regression.json)
+
+## 設計のLOCK（42コマ）へ戻した後のWeb照合
+
+`content/weekly-boss-spawns.json` のWA04のLOCKを設計（`docs/weekly-boss-v1/ANDRIUS.md` WA04 t42）どおり24→42コマにした。進路の枠は42コマ目に初めて出て、それまでは旅人の位置で終点が変わる。判定（84〜107コマ、半径38・y442のカプセル）、ダメージ、狼の位置、旅人HPは左右204コマとも上の記録（R518のWeb）と一致した。枠の過剰・不足は0px、83コマ目の予告枠は発動中に判定が通った画素の集合と一致。再実行: `python -X utf8 tools/audit_wolf_charge_geometry.py --web-only evidence/boss-geometry/andrius-charge`。[集計](web-results.json)・[コマ別](web-traces.json.gz)。上の表とR518の画像・経路試験は24コマで予告していた版の記録で、42コマの版の収録Lua・経路試験・原神ソロは未確認。

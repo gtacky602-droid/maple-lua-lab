@@ -57,6 +57,8 @@ def capture(label,gil,out,check):
         s,w,actor=setup(core,vm,480,facing,480+facing*192,'WA04')
         if ctx:ctx.bindState(s)
         name='WA04-'+('L' if facing<0 else 'R')
+        # The capsule warning appears on the card's LOCK tick (design t42; R518 GIL used 24).
+        cue=int(w.cast.move.lock)
         ticks=[]
         occupied=np.zeros((540,960),dtype=bool)
         warningMask=None
@@ -78,7 +80,7 @@ def capture(label,gil,out,check):
             extra=int((vis & ~ref).sum())
             missing=int((ref & ~vis).sum())
             if check:
-                assert bool(boxes)==(24<=t<108),(label,facing,t,len(boxes))
+                assert bool(boxes)==(cue<=t<108),(label,facing,t,cue,len(boxes))
                 assert extra==missing==0,(label,facing,t,extra,missing)
             dst={'t':t,'hp':actor.hp,'position':[actor.x,actor.y,w.primary.x,w.primary.y],
                  'hits':hits,'drawnEdges':len(boxes),'extra':extra,'missing':missing}
@@ -86,14 +88,15 @@ def capture(label,gil,out,check):
                 runs,width=ctx.fitForeground(f,5504)[:2]
                 assert len(runs)<=5504
                 dst.update(rects=len(runs),width=width)
-                if t in (24,83,84,95,107,108):
+                if t in (cue,83,84,95,107,108):
                     image=rgba_foreground(runs,width)
                     image.crop((150,300,810,499)).save(out/f'{label}-{name}-{t}.png')
-                if check and 24<=t<108:
+                if check and cue<=t<108:
                     # The final composite can cover parts of the inner or outer rim.
                     visible=[r for r in runs.values() if r[5]==expected]
                     assert visible,(label,facing,t,'no edge survives compositing')
                     dst['fittedVisiblePixels']=round(sum(r[3]*r[4] for r in visible)*(width/960)**2)
+            dst['cue']=cue
             ticks.append(dst)
             if check and t in (84,95,107):
                 index=vis.astype('uint8')+ref.astype('uint8')*2
@@ -110,11 +113,32 @@ def capture(label,gil,out,check):
     return traces
 
 
+def web_only(out):
+    """Check the Web Lua alone (no GIL): warning from LOCK to t107, zero over/under px on 84..107."""
+    rows=capture('web',None,out,True)
+    report={'cases':{},'geometry':{'cases':len(rows),'failedFrames':0}}
+    for name,ticks in rows.items():
+        active=[r['t'] for r in ticks if r['hits']]
+        assert active==list(range(84,108)),(name,active)
+        cue=ticks[0]['cue']
+        report['cases'][name]={'failedTicks':0,'frames':len(ticks),'active':active,'cue':cue,
+             'firstWarning':min(r['t'] for r in ticks if r['drawnEdges']),'leadTicks':84-cue,
+             'maxExtraPx':max(r['extra'] for r in ticks),'maxMissingPx':max(r['missing'] for r in ticks)}
+    (out/'web-traces.json.gz').write_bytes(gzip.compress(json.dumps(rows,separators=(',',':')).encode(),mtime=0))
+    (out/'web-results.json').write_text(json.dumps(report,indent=2)+'\n',encoding='utf8')
+    print(report)
+
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument('before',type=Path);p.add_argument('after',type=Path);p.add_argument('out',type=Path)
+    p.add_argument('before',type=Path,nargs='?');p.add_argument('after',type=Path,nargs='?')
+    p.add_argument('out',type=Path)
+    p.add_argument('--web-only',action='store_true',help='check only the Web Lua; write web-results.json')
     a=p.parse_args()
     a.out.mkdir(parents=True,exist_ok=True)
+    if a.web_only:
+        return web_only(a.out)
+    if not (a.before and a.after):p.error('before and after GILs are required unless --web-only')
     results={}
     for label,gil in [('old',a.before),('packed',a.after),('web',None)]:
         results[label]=capture(label,gil,a.out,label!='old')
@@ -127,10 +151,10 @@ def main():
         active=[r['t'] for r in rows if r['hits']]
         assert active==list(range(84,108))
         report['cases'][name]={'failedTicks':0,'frames':len(rows),'active':active,
-             'cue':24,'leadSeconds':1,'minVisiblePixels':min(r['fittedVisiblePixels'] for r in rows if r['hits']),
+             'cue':rows[0]['cue'],'leadSeconds':(84-rows[0]['cue'])/60,'minVisiblePixels':min(r['fittedVisiblePixels'] for r in rows if r['hits']),
              'maxRects':max(r['rects'] for r in rows),'minWidth':min(r['width'] for r in rows)}
         board=Image.new('RGB',(2*660,4*216),'#202835')
-        for i,t in enumerate((24,84,95,108)):
+        for i,t in enumerate((rows[0]['cue'],84,95,108)):
             for j,label in enumerate(('old','packed')):
                 img=Image.open(a.out/f'{label}-{name}-{t}.png')
                 board.paste(img,(j*660,i*216+16),img)

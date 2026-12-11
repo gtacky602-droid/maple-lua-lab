@@ -42,7 +42,7 @@ assert strike(s,b,'fusion',damageElements=lua.table_from(['anemo','cryo']))==0
 
 # Locked active half-open boundaries, including the rear-facing tail.
 windows={}
-for id,lock,first,end in [('WA01',36,60,72),('WA02',48,72,84),('WA03',18,108,120),('WA04',24,84,108),('WA05',24,84,108)]:
+for id,lock,first,end in [('WA01',36,60,72),('WA02',48,72,84),('WA03',18,108,120),('WA04',42,84,108),('WA05',54,84,108)]:
  s,w,b,a=make();move(s,w,id);c=until(s,w,id,lock)
  fixed=c.left,c.right,c.dir;spot(a,900);until(s,w,id,first-1);hp=a.hp
  ticks(s,end-first+1);assert a.hp==hp and (c.left,c.right,c.dir)==fixed
@@ -51,6 +51,26 @@ for id,lock,first,end in [('WA01',36,60,72),('WA02',48,72,84),('WA03',18,108,120
  assert hp-a.hp==S.moves[id].damage,(id,hp,a.hp)
  windows[id]=hp-a.hp
  if id=='WA02':assert b.dir==-1 and c.left>c.origin
+
+# Design LOCK ticks: ANDRIUS.md WA04 t42 / WA05 t54 / WA08 t60 (QA.md keeps WA08 at t60).
+# The cue that shows the fixed position appears on the LOCK tick, not before it.
+locks={id:S.moves[id].lock for id in ['WA04','WA05','WA08']}
+assert locks=={'WA04':42,'WA05':54,'WA08':60},locks
+def drawn(s,color):return [d for d in C.frame(s,'sprite','h64c32').draws.values() if d.kind=='rect' and d.color==color]
+# WA04: the route follows the target until t42; the warned capsule and the dash keep that finish.
+s,w,b,a=make();move(s,w,'WA04');spot(a,300);c=until(s,w,'WA04',41)
+assert c.finish is None and not drawn(s,'#aff2ff')
+spot(a,700);ticks(s);assert c.tick==42 and c.finish==700 and drawn(s,'#aff2ff')
+spot(a,250);until(s,w,'WA04',83);assert c.finish==700 and drawn(s,'#aff2ff')
+until(s,w,'WA04',108);assert c.finish==700 and b.x==700
+# WA05: the facing-based outline is shown from t1; its bounds are recorded on the LOCK tick t54.
+s,w,b,a=make();b.dir=1;move(s,w,'WA05');c=until(s,w,'WA05',1);assert drawn(s,'#85e5ff')
+until(s,w,'WA05',53);assert c.left is None
+ticks(s);assert c.tick==54 and (c.left,c.right)==(c.origin-114.4,c.origin+176)
+# WA08: lanes and order lock at t60; the faint lane lines start there, blades still spawn at t96.
+s,w,b,a=make();b.dir=1;move(s,w,'WA08');c=until(s,w,'WA08',59)
+assert c.startX is None and not drawn(s,'#b9f4d966')
+ticks(s);assert c.tick==60 and c.startX is not None and drawn(s,'#b9f4d966') and len(c.bolts)==0
 
 s,w,b,a=make();move(s,w,'WA03');c=until(s,w,'WA03',18);landing=c.center
 spot(a,850);until(s,w,'WA03',90);assert abs(b.y-(480-158.4))<1e-6 and b.x!=c.origin
@@ -211,7 +231,7 @@ def solo():
   before=a.hp;ticks(s,left=direction<0,right=direction>0,jump=jump,attack=attack)
  else:raise AssertionError(('timeout',s.t,b.hp,a.hp))
 
-result=dict(normalAttackWithoutHealing=solo(),ordinaryWindBladeJumpsAndLandings=jump_landings,aiUpperLanding=True,aiMaxHorizontalStep=max_ai_step,provisionalOriginalResistancesAndMixedComponents=True,closeAttackWindows=windows,
+result=dict(normalAttackWithoutHealing=solo(),ordinaryWindBladeJumpsAndLandings=jump_landings,aiUpperLanding=True,aiMaxHorizontalStep=max_ai_step,provisionalOriginalResistancesAndMixedComponents=True,closeAttackWindows=windows,designLockTicks=locks,
  actualLeapAndLockedLanding=True,tailFacingAndThreePieceCap=True,oneSafeHP50Transition=True,
  transitionTwoDashesLandingAnd504Counter=True,upperFloorOrdinaryJumpAndRoarSafe=True,
  lowWaveMatchesFloorHeight=True,windBladesSpawns=[96,186,276],threeLockedRainPointsAndTwoFiniteEdges=True,
