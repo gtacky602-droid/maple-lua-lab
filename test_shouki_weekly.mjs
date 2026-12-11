@@ -122,15 +122,16 @@ async function fightAndReport(earned){
  assert.deepEqual([scene.key,scene.state],['godmakingHall','ready']);
  const opening=await frame();
  assert.deepEqual(opening.weeklyBoss.phaseHp.map(v=>v.max),[590,1040]);
- const upperParts=opening.draws.filter(d=>d.source==='shouki-idle-source-v1.png');
+ const upperParts=opening.draws.filter(d=>d.source==='shouki-weekly-robot-source-v1.png');
  assert.equal(upperParts.length,1);
  const [upper]=upperParts;
- assert.deepEqual(upper.box,[87,14,868,723]);
- assert.equal(upper.h,1160);
+ assert.deepEqual(upper.box,[53,7,331,237]);
+ assert.equal(upper.h,475.311);
  assert.equal(upper.y,480);
  assert.ok(opening.actors.every(a=>a.y===480));
- assert.ok(upper.y-upper.h<0);
- assert.ok(upper.x-upper.w/2<0&&upper.x+upper.w/2>960);
+ // The order-52 robot's upper body is cut at the floor and stays inside the arena.
+ assert.ok(upper.y-upper.h>0&&upper.y-upper.h<10);
+ assert.ok(upper.x-upper.anchorX*upper.w>120&&upper.x+(1-upper.anchorX)*upper.w<840);
  assert.equal(opening.draws[0],upper);
  assert.equal(opening.draws.filter(d=>d.kind==='text'&&['炎','風','雷A','水','氷','雷B'].includes(d.text)&&d.y<540).length,6);
  await page.locator('.game').screenshot({path:prefix+'-upper.png'});
@@ -222,8 +223,8 @@ async function fightAndReport(earned){
  await page.evaluate(()=>{window.shoukiMain=true;});
  await wait(()=>window.lab.frame.weeklyBoss?.shouki.canAim);
  const armored=await frame();
- const torso=armored.draws.find(d=>d.source==='shouki-idle-source-v1.png');
- assert.ok(torso?.h===1160&&torso.y===480&&torso.y-torso.h<0);
+ const torso=armored.draws.find(d=>d.source==='shouki-weekly-robot-source-v1.png');
+ assert.ok(armored.weeklyBoss.fullPose==='robot-hover'&&torso?.y===480&&torso.y-torso.h>0);
  assert.ok(armored.weeklyBoss.shouki.core.exposed);
  assert.ok(Math.abs(armored.weeklyBoss.shouki.core.y-(480-1160*113/723))<0.001);
  assert.ok(armored.weeklyBoss.shouki.core.y>21);
@@ -243,7 +244,7 @@ async function fightAndReport(earned){
  await page.evaluate(()=>{window.shoukiRealShot=true;});
  await wait(()=>window.lab.frame.weeklyBoss?.shouki.targets.length===4);
  const trial=await frame();
- assert.ok(trial.draws.some(d=>d.source==='shouki-idle-source-v1.png'&&d.h===1160&&d.y===480));
+ assert.ok(trial.weeklyBoss.fullPose==='robot-palms'&&trial.draws.some(d=>d.source==='shouki-weekly-robot-source-v1.png'&&d.y===480));
  assert.equal(trial.weeklyBoss.shouki.core.exposed,false);
  assert.ok(Math.abs(trial.weeklyBoss.shouki.core.y-(480-1160*113/723))<0.001);
  assert.ok(trial.weeklyBoss.shouki.core.y>21&&trial.weeklyBoss.shouki.targets.every(p=>p.y===480&&p.x>0&&p.x<960));
@@ -280,10 +281,10 @@ async function fightAndReport(earned){
  await wait(()=>window.lab.frame.paused);
  const down=await frame();
  assert.ok(down.weeklyBoss.damageable&&down.weeklyBoss.shouki.exposure>=590);
- const torsoParts=down.draws.filter(d=>d.source==='shouki-idle-source-v1.png');
+ const torsoParts=down.draws.filter(d=>d.source==='shouki-weekly-robot-source-v1.png');
  const downBounds={parts:torsoParts.length,top:Math.min(...torsoParts.map(d=>d.y-d.h)),
   bottom:Math.max(...torsoParts.map(d=>d.y))};
- assert.ok(downBounds.parts>1&&downBounds.top<0&&Math.abs(downBounds.bottom-480)<.001);
+ assert.ok(down.weeklyBoss.fullPose==='robot-kneel'&&downBounds.parts===1&&downBounds.top>0&&Math.abs(downBounds.bottom-480)<.001);
  assert.ok(down.events.some(e=>e.kind==='shouki:WN14:core-hit'));
  assert.equal(down.events.filter(e=>e.kind==='shouki:WN15:destroyed').length,timeoutRoute?6:4);
  const trialNotices=await page.evaluate(()=>window.shoukiTrialNotices);
@@ -364,7 +365,7 @@ async function fightAndReport(earned){
  await fs.writeFile(prefix+'-browser.json',JSON.stringify({entry:true,manualMatrix:true,twoPhases:true,
   reservedAndCancelled:true,keyboardTerminal:true,terminalHitArmor:true,manualTrialParts:timeoutRoute?6:4,
   terminalHitCore:true,exposureTicks:down.weeklyBoss.shouki.exposure,timeoutResult,trialNotices,
-  art:{upper:upper.h,upperWidth:upper.w,torsoSourceEnd:737,torsoBottom:upper.y,floor:480,waistClearance:480-upper.y,armored:torso.h,trial:1160,collapse:1160,
+  art:{upper:upper.h,upperWidth:upper.w,upperCutRow:244,torsoBottom:upper.y,floor:480,waistClearance:480-upper.y,armored:torso.h,trial:trial.draws.find(d=>d.source==='shouki-weekly-robot-source-v1.png').h,collapse:torsoParts[0].h,
    upperLeft:upper.x-upper.w/2,upperTop:upper.y-upper.h,armoredTop:torso.y-torso.h,
    machineBehindParty:true,shieldCore:armored.weeklyBoss.shouki.core,trialCore:trial.weeklyBoss.shouki.core,downBounds},
   clearReportRestore:true,remainingHp:finished.actors[0].hp,viewport390:true,scene,

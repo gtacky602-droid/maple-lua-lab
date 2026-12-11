@@ -45,7 +45,19 @@ def events(s,key):
     return [e for e in s.events.values() if e.kind=='shouki:'+key]
 
 def machine_art(s):
-    return [d for d in core.frame(s,'sprite').draws.values() if d.source=='shouki-idle-source-v1.png']
+    return [d for d in core.frame(s,'sprite').draws.values() if d.source=='shouki-weekly-robot-source-v1.png']
+
+
+AUDIT=json.loads((ROOT/'evidence/shouki-weekly-pose-audit.json').read_text(encoding='utf8'))
+
+
+def full_art(s,spec,pose):
+    # P2 draws the order-52 robot pose on its lowest pixel at the shared core scale.
+    d=art(s)
+    sprite=getattr(core.shoukiWeeklyArt,pose)
+    assert core.frame(s).weeklyBoss.fullPose==pose and list(d.box.values())==list(sprite.box.values())
+    assert abs(d.h-sprite.box[4]*spec.fullScale)<1e-9 and d.y==spec.floorY and d.x==spec.center
+    return d
 
 
 def art(s):
@@ -55,7 +67,8 @@ def assert_floor_pose(s, floor):
     parts=machine_art(s)
     assert len(parts)>1
     assert abs(max(d.y for d in parts)-floor)<.001
-    assert min(d.y-d.h for d in parts)<0
+    # The sinking upper body (WN07) keeps its top well above the waist line.
+    assert min(d.y-d.h for d in parts)<floor-300
 
 
 def attack(s,x,damage=12):
@@ -120,16 +133,21 @@ s,w,spec=arena()
 a=s.actors[1]
 assert len(s.enemies)==3 and all(e.sharedHealth.id==w.primary.id for e in w.hands.values())
 upper,=machine_art(s)
-assert list(upper.box.values())==[87,14,868,723]
-assert (upper.h,upper.y)==(1160,spec.floorY)
-assert upper.x-upper.w/2<0 and upper.x+upper.w/2>960 and upper.y-upper.h<0
+assert list(upper.box.values())==list(core.shoukiWeeklyArt.upper.box.values())
+assert (upper.h,upper.y)==(spec.artHeight,spec.floorY)
+# The order-52 robot's upper body (cut where it meets the floor) fills the arena behind the party.
+left=upper.x-upper.anchorX*upper.w
+assert 120<left and left+upper.w<840 and 0<upper.y-upper.h<10
+# Its chest core is drawn on the terminal aim point (coreLift above the floor).
+chest=upper.y-upper.h*(upper.box[2]+upper.box[4]-spec.openingPose.chestSourceY)/upper.box[4]
+assert abs(chest-(spec.floorY-spec.coreLift))<.01
 assert core.frame(s,'sprite').draws[1].source==upper.source
 original_upper=lua.table_from(json.loads((ROOT/'assets'/spec.openingPose.file).read_bytes()),recursive=True)
 for profile in ('legacy','h48c32','h32c16'):
     raw=lua.table_from({'draws':lua.table()})
     core.drawFieldDisplayArt(raw,original_upper,upper.x,upper.y,upper.h,'rect',profile,False)
     visible=[r for r in raw.draws.values() if r.x<961 and r.x+r.w>-1 and r.y<541 and r.y+r.h>-1]
-    assert 0<len(visible)<len(raw.draws)
+    assert 0<len(visible)==len(raw.draws)
     draws=core.frame(s,'rect',profile).draws
     machine=[draws[i] for i in range(1,len(visible)+1)]
     assert all(native(d)==native(r) for d,r in zip(machine,visible,strict=True))
@@ -210,12 +228,12 @@ place(a,b.x)
 ticks(core,s,1)
 assert w.charge==100 and not len(w.blocks)
 enter_p2(s,w,spec,100)
-armored=art(s)
-assert list(armored.box.values())==list(upper.box.values())
-assert (armored.h,armored.y,w.primary.hitTop)==(1160,480,315)
+armored=full_art(s,spec,'robot-hover')
+assert w.primary.hitTop==315
 core_hint=core.frame(s).weeklyBoss.shouki.core
 assert core_hint.exposed and core_hint.x==w.primary.x and abs(core_hint.y-(480-1160*113/723))<1e-7
-assert 21<core_hint.y<480 and armored.y-armored.h<0
+assert 21<core_hint.y<480 and armored.y-armored.h>0
+assert abs(AUDIT['poses']['robot-hover']['screen']['core'][1]-core_hint.y)<.1
 core_outline=[{k:d[k] for k in ('x','y','w','h','color','opacity') if d[k] is not None}
               for d in core.frame(s,'sprite').draws.values() if d.kind=='rect' and d.color=='#b9f2a9'
               and abs(d.x-core_hint.x)<=22 and abs(d.y-core_hint.y)<=22]
@@ -266,11 +284,10 @@ assert w.primary.hp==spec.p2Hp and w.shield==99
 attack(s,w.primary.x,10000)
 assert w.shield==99
 start_trial(s,w,spec)
-trial=art(s)
-assert (trial.h,trial.y)==(1160,480)
+trial=full_art(s,spec,'robot-palms')
 core_hint=core.frame(s).weeklyBoss.shouki.core
 assert not core_hint.exposed and abs(core_hint.y-(480-1160*113/723))<1e-7
-assert 21<core_hint.y<480 and trial.y-trial.h<0
+assert 21<core_hint.y<480 and trial.y-trial.h>0
 for i,target in enumerate(list(w.targets.values()),1):
     old=lua.table_from({'id':1,'x':target.x-30,'y':480,'dir':1,'range':110,'atk':100,'mult':1,'gain':0,
                         'limit':1,'element':'physical','color':'#fff','playerInputAt':w.trialOpened-.2})
@@ -290,7 +307,7 @@ ticks(core,s,120)
 assert w.stage=='collapse' and len(events(s,'WN14:core-hit'))==1
 ticks(core,s,60-w.stageTick)
 assert not w.primary.invulnerable and core.frame(s).weeklyBoss.shouki.exposure==600
-assert_floor_pose(s,spec.floorY)
+collapsed=full_art(s,spec,'robot-kneel')
 assert core.frame(s).weeklyBoss.shouki.core is None
 n=w.primary.hp
 attack(s,w.primary.x)
@@ -396,9 +413,9 @@ assert again.weeklySlots[uid].primary.hp==0 and again.story.quests[quest].status
 
 result={'live_durations':checked,'upper_hits_share_hp':True,'independent_floor_and_matrix_cooldown':True,
         'wind_and_heal':True,'paired_electro_six_seconds':True,'only_manual_actor_collects':True,
-        'art_heights':{'upper':upper.h,'armored':armored.h,'trial':trial.h,'collapse':1160},
-        'upper_width':upper.w,'upper_extends_past_edges':True,'machine_behind_party':True,
-        'upper_torso_ends_at_source_row':737,'upper_waist_y':upper.y,
+        'art_heights':{'upper':upper.h,'armored':armored.h,'trial':trial.h,'collapse':collapsed.h},
+        'upper_width':upper.w,'upper_extends_past_edges':False,'machine_behind_party':True,
+        'upper_cut_at_source_row':AUDIT['upper']['cutRow'],'upper_waist_y':upper.y,
         'floor_y':spec.floorY,'waist_clearance':spec.floorY-upper.y,'waist_aligned_in_all_profiles':True,
         'armoredCore':armored_core,'armoredOutline':core_outline,
         'chest_art_aim_and_collision_aligned':True,'combat_hit_heights_unchanged':True,
