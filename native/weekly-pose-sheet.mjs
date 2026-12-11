@@ -1,0 +1,102 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import zlib from 'node:zlib';
+import {nativeBytes} from './chapter-sheet-profiles.mjs';
+
+// Shared by the weekly key-pose installers (R539 on). A pose is main's
+// assets/<file>-sprites-v1.json. The native view draws weekly bodies in sprite mode, which reads
+// h48c32 (h64c32 is absent), and a few cards draw from h32c16 to keep the foreground budget.
+// Only those two grids are stored; legacy points at the h48c32 record so a rect-mode request
+// still has a grid. main's code that sizes a pose by profiles.legacy.height reads
+// art.legacyHeight instead, the legacy grid height of main's asset.
+
+export function encodeProfile(p) {
+  const keys=[...new Set(p.runs.map(r=>r[4]))].sort();
+  assert(keys.length>0 && keys.length<=255);
+  const index=new Map(keys.map((k,i)=>[k,i+1]));
+  const plane=new Uint8Array(p.width*p.height);
+  for (const [x,y,w,h,c] of p.runs) {
+    assert(x>=0 && y>=0 && x+w<=p.width && y+h<=p.height);
+    for (let yy=y;yy<y+h;yy++) for (let xx=x;xx<x+w;xx++) plane[yy*p.width+xx]=index.get(c);
+  }
+  const palette=Buffer.concat(keys.map(k=>{assert.match(k,/^#[0-9a-f]{6}$/);return Buffer.from(k.slice(1),'hex');}));
+  const data=zlib.deflateRawSync(Buffer.concat([palette,Buffer.from(plane)]),{level:9});
+  return `{${p.width},${p.height},${keys.length},"${nativeBytes(data)}"}`;
+}
+
+// One Lua chunk per pose: its two profile records and its makeArt entry in ctx[table].
+// files maps pose name -> asset file name. Ids count down from firstId, two per pose.
+export function poseChunks(lab, table, files, firstId) {
+  assert.match(table,/^[a-z][A-Za-z]+PoseArt$/);
+  const chunks=[];
+  let id=firstId;
+  for (const [pose,file] of Object.entries(files)) {
+    assert.match(pose,/^[a-z][a-zA-Z]*$/);
+    const sprite=JSON.parse(fs.readFileSync(path.join(lab,'assets',file)));
+    assert.equal(sprite.box.length,4);
+    const h48=id--, h32=id--;
+    const lines=[
+      `assert(profiles[${h48}]==nil and profiles[${h32}]==nil)`,
+      `profiles[${h48}]=${encodeProfile(sprite.profiles.h48c32)}`,
+      `profiles[${h32}]=${encodeProfile(sprite.profiles.h32c16)}`,
+      `${table}.${pose}=makeArt({source="${file}",anchorX=${sprite.anchorX},box={${sprite.box.join(',')}},legacyHeight=${sprite.profiles.legacy.height}},{legacy=${h48},h48c32=${h48},h32c16=${h32}})`,
+    ];
+    chunks.push({table,pose,text:lines.join('\n')});
+  }
+  return chunks;
+}
+
+// Append chunks to one MapleArt script. Chunks of several tables may share a script; each
+// table is kept on ctx so later art scripts and MapleInit005 can read it.
+export function installPoseProfiles(source, chunks) {
+  assert(chunks.length>0);
+  const at=source.lastIndexOf('\nend');
+  assert(at>0 && /^\s*end\s*$/.test(source.slice(at)));
+  const body=[];
+  for (const table of [...new Set(chunks.map(c=>c.table))]) {
+    const own=chunks.filter(c=>c.table===table);
+    for (const chunk of own) assert(!source.includes(`${table}.${chunk.pose}=`));
+    body.push(`do local ${table}=ctx.${table} or {}`,...own.map(c=>c.text),`ctx.${table}=${table} end`);
+  }
+  return source.slice(0,at)+'\n'+body.join('\n')+source.slice(at);
+}
+
+// Greedy placement under a byte ceiling: the art script with the most room takes chunks first.
+export function placeChunks(artScripts, chunks, ceiling) {
+  const bytes=t=>Buffer.byteLength(t);
+  const room=artScripts.map(s=>({name:s.name,size:bytes(s.source)})).sort((a,b)=>a.size-b.size);
+  const placement=new Map();
+  const pending=[...chunks];
+  for (const target of room) {
+    if (!pending.length) break;
+    let size=target.size;
+    const taken=[];
+    const cost=c=>bytes('\n'+c.text)+(taken.some(t=>t.table===c.table)?0:bytes(`\ndo local ${c.table}=ctx.${c.table} or {}\nctx.${c.table}=${c.table} end`));
+    while (pending.length && size+cost(pending[0])<=ceiling) { size+=cost(pending[0]);taken.push(pending.shift()); }
+    if (taken.length) placement.set(target.name,taken);
+  }
+  return {placement,pending};
+}
+
+export function replaceOnce(source, anchor, value) {
+  assert.equal(source.split(anchor).length,2,'Expected exactly one '+anchor);
+  return source.replace(anchor,()=>value);
+}
+
+// The text of one packed module inside a script, edited by fn and put back.
+export function editModule(source, name, fn) {
+  const begin=`modules["${name}"]=function()`;
+  const low=source.indexOf(begin);
+  assert(low>=0 && source.indexOf(begin,low+1)<0,name);
+  const next=source.indexOf('modules["',low+begin.length);
+  const high=next<0?source.length:next;
+  return source.slice(0,low)+fn(source.slice(low,high))+source.slice(high);
+}
+
+// MapleInit005: add the poses to the boss's art table, keeping what it already holds.
+export function installPoseReference(source, anchor, table, poses) {
+  assert(anchor.endsWith('}\n'));
+  const added=poses.map(p=>`["${p}"]=assert(ctx.${table}.${p})`).join(',');
+  return replaceOnce(source,anchor,anchor.slice(0,-2)+','+added+'}\n');
+}
