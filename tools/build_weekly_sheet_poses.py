@@ -81,6 +81,20 @@ BOSSES = {
         # The red scarf and its crimson tips must survive the key.
         key='connected',
     ),
+    'signora': dict(
+        idle='signora-idle-sprites.json',
+        grid=(4, 2),
+        # Order-32 sheet, cryo form only (the pyro form keeps its idle).  Names carry a prefix so the
+        # pose viewer's shared label table does not mix them with other bosses' keys.
+        poses=['frost-ready', 'frost-lift', 'frost-turn', 'frost-close', 'frost-pull', 'frost-point',
+               'frost-send', 'frost-lower'],
+        # The idle is the same standing figure (crown tips to the hem of the dress).
+        reference=['frost-ready'],
+        airborne=[],
+        accents=[],
+        # The crimson cape and wine-red lining must survive the key.
+        key='connected',
+    ),
 }
 
 

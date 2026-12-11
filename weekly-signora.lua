@@ -548,6 +548,44 @@ return function(C)
    return lean*raised+hem*(18*gather-22*cast),dip*raised
   end
  end
+ -- Cryo key poses from the order-32 sheet (evidence/signora-weekly-pose-audit.json). Each sprite's
+ -- legacy height is its height when the 112 px idle grid is drawn at 112 px and its pivot is the
+ -- sheet's hem line, so drawHeight*legacy/112 keeps the idle's scale and floor.
+ local function frostPose(c)
+  if not c then return 'frost-ready' end
+  local t,id,m=c.t,c.id,c.move
+  if t>=m.recovery then
+   if id=='WS01' then return 'frost-ready' end
+   return t-m.recovery<24 and 'frost-lower' or 'frost-ready'
+  end
+  -- Age of the latest contact window that has started.
+  local age
+  for _,win in ipairs(m.windows) do if t>=win[1] then age=t-win[1] end end
+  if id=='WS01' then
+   return t<42 and 'frost-lift' or t<90 and 'frost-turn' or 'frost-close'
+  elseif id=='WS02' then
+   -- Pull the hand back, point 24 ticks before each launch, send it for 12, lower after the last.
+   local last,nextAt
+   for _,at in ipairs(m.launches) do
+    if at<=t then last=at elseif not nextAt then nextAt=at end
+   end
+   if last and t-last<12 then return 'frost-send' end
+   if not nextAt then return 'frost-lower' end
+   return nextAt-t<=24 and 'frost-point' or 'frost-pull'
+  elseif id=='WS03' then
+   return age and age<12 and 'frost-close' or 'frost-turn'
+  elseif id=='WS04' then
+   return t<48 and 'frost-lift' or t<84 and 'frost-point' or t<147 and 'frost-send' or 'frost-turn'
+  elseif id=='WS05' then
+   return t<54 and 'frost-pull' or t<108 and 'frost-lift' or 'frost-close'
+  elseif id=='WS06' then
+   return t<66 and 'frost-turn' or 'frost-close'
+  elseif id=='WS07' then
+   return t<102 and 'frost-lift' or t<210 and 'frost-turn' or 'frost-close'
+  end
+  return 'frost-ready'
+ end
+ controller.bodyPose=frostPose
  local function iceShell(rect,x,y,height,damage,separating,tick)
   local step=height/12
   for i=0,11 do
@@ -837,8 +875,9 @@ return function(C)
    local forming=seal and ease(t/62) or 1
    local opening=not seal and ease(t/105) or 0
    if seal and forming<1 then
-    C.drawTallerHumanArt(f,C.signoraWeeklyArt.cryo,e.x-s.camera,e.y,
-     spec.artHeight-32*forming,mode,profile,e.dir>0,1-forming,w.clock/60)
+    local ready=C.signoraWeeklyArt['frost-ready']
+    C.drawTallerHumanArt(f,ready,e.x-s.camera,e.y,
+     (spec.artHeight-32*forming)*ready.profiles.legacy.height/112,mode,profile,e.dir>0,1-forming,w.clock/60)
    elseif not seal and t>=72 then
     local rising=ease((t-72)/73)
     C.drawTallerHumanArt(f,C.signoraWeeklyArt.pyro,e.x-s.camera,e.y,
@@ -858,8 +897,17 @@ return function(C)
     drawSealPressure(rect,actor(s),spec,seal,t)
    end
   elseif not e.underground then
-   C.drawTallerHumanArt(f,C.signoraWeeklyArt[element],e.x-s.camera,e.y,e.drawHeight,
-    mode,profile,e.dir>0,nil,w.clock/60,signoraPose(c),4)
+   if element=='cryo' then
+    -- The sheet poses carry the hand motion, so they are not bent again by signoraPose.
+    v.pose=frostPose(c)
+    local art=C.signoraWeeklyArt[v.pose]
+    C.drawTallerHumanArt(f,art,e.x-s.camera,e.y,e.drawHeight*art.profiles.legacy.height/112,
+     mode,profile,e.dir>0,nil,w.clock/60,nil,4)
+   else
+    v.pose='pyro'
+    C.drawTallerHumanArt(f,C.signoraWeeklyArt.pyro,e.x-s.camera,e.y,e.drawHeight,
+     mode,profile,e.dir>0,nil,w.clock/60,signoraPose(c),4)
+   end
   end
   if seal then
    local function drawMoth(party,offset)
