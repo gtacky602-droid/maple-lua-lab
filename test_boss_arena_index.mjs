@@ -39,7 +39,7 @@ try{
  await page.setViewportSize({width:390,height:844});
  assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'mobile overflow');
  await page.setViewportSize({width:1280,height:900});
- const raw=await read('assets/shouki-weekly-torso-sprites-v3.json');
+ const raw=await read('assets/shouki-weekly-robot-upper-sprites-v1.json');
  await page.locator('#palettePixels').check();
  for(const flip of [false,true]){
   await page.locator('#flip').setChecked(flip);
@@ -72,7 +72,7 @@ try{
   },{url,rects:armoredOutline}));
  }
  await page.selectOption('#shoukiForm','candidate');
- assert.equal(await page.evaluate(()=>window.charactersGallery.dimensions.find(x=>x.id==='shouki').h),360);
+ assert.equal(await page.evaluate(()=>window.charactersGallery.dimensions.find(x=>x.id==='shouki').h),298);
  await page.selectOption('#shoukiForm','opening');
  const picker=page.locator('#bossArena'),link=page.locator('#bossArenaLink');
  assert.deepEqual(await picker.locator('option').evaluateAll(a=>a.map(o=>o.value)),roster.map(b=>b.node));

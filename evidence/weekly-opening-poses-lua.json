@@ -245,34 +245,34 @@
     ],
     "png": {
       "x": 480,
-      "w": 1392.6417704011064,
+      "w": 663.8309746835442,
       "flip": false,
-      "source": "shouki-idle-source-v1.png",
+      "source": "shouki-weekly-robot-source-v1.png",
       "box": [
-        87,
-        14,
-        868,
-        723
+        53,
+        7,
+        331,
+        237
       ],
       "kind": "boss_sprite",
       "y": 480,
-      "anchorX": 0.5,
-      "h": 1160
+      "anchorX": 0.5015105740181269,
+      "h": 475.311
     },
     "behindRects": [],
     "heldRects": [],
     "profiles": {
       "legacy": {
-        "sourceRuns": 6224,
-        "drawnRuns": 3061
+        "sourceRuns": 20833,
+        "drawnRuns": 20833
       },
       "h48c32": {
-        "sourceRuns": 3741,
-        "drawnRuns": 1851
+        "sourceRuns": 12511,
+        "drawnRuns": 12511
       },
       "h32c16": {
-        "sourceRuns": 2287,
-        "drawnRuns": 1458
+        "sourceRuns": 5676,
+        "drawnRuns": 5676
       }
     }
   },
@@ -284,34 +284,34 @@
     ],
     "png": {
       "x": 480,
-      "w": 537.585692995529,
-      "flip": false,
-      "source": "apep-dark-idle-source-v1.png",
+      "w": 524.2105263157895,
+      "flip": true,
+      "source": "apep-weekly-dark-source-v1.png",
       "box": [
-        57,
-        166,
-        1670,
-        671
+        9,
+        138,
+        415,
+        171
       ],
       "kind": "boss_sprite",
       "y": 480,
-      "anchorX": 0.275748502994012,
-      "h": 216
+      "anchorX": 0.5084337349397591,
+      "h": 216.0
     },
     "behindRects": [],
     "heldRects": [],
     "profiles": {
       "legacy": {
-        "sourceRuns": 18603,
-        "drawnRuns": 18603
+        "sourceRuns": 20155,
+        "drawnRuns": 20155
       },
       "h48c32": {
-        "sourceRuns": 11910,
-        "drawnRuns": 11910
+        "sourceRuns": 18287,
+        "drawnRuns": 18287
       },
       "h32c16": {
-        "sourceRuns": 5320,
-        "drawnRuns": 5320
+        "sourceRuns": 7719,
+        "drawnRuns": 7719
       }
     }
   },

@@ -1,0 +1,483 @@
+{
+ "range": {
+  "minX": 168,
+  "maxX": 792
+ },
+ "forms": {
+  "dark": {
+   "sheet": "アペプ 形態1 暗色 待機＋8ポーズ（順53）.png",
+   "sheetSha256": "84d2c6866b96f04efa68f1e62efc658746370f16029e24bcd3a2cad61a7cb3bc",
+   "source": "apep-weekly-dark-source-v1.png",
+   "sourceSha256": "a237ed3e0de901bb61590bbba011fb420bbb7597778fbc177f4641c8990f134d",
+   "key": {
+    "background": [
+     251.0,
+     4.0,
+     251.0
+    ],
+    "loose": 60,
+    "pocket": 70,
+    "speck": 24,
+    "spillLimit": 12,
+    "edgeWidth": 2,
+    "blendMaxGreen": 100,
+    "borderBackground": 1188643,
+    "enclosedPockets": 7920,
+    "droppedSpecks": 0,
+    "despilledPixels": 39348,
+    "rimPixelsAboveSpill": 0,
+    "opaqueMagentaAbove48": 142
+   },
+   "idleHeight": 216,
+   "displayPerSheetPx": 1.263157894736842,
+   "poses": {
+    "dark-crawl": {
+     "crop": [
+      7,
+      136,
+      419,
+      175
+     ],
+     "pivot": [
+      213,
+      173
+     ],
+     "sourceHeight": 171,
+     "height": 216,
+     "drawHeight": 216.0,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 264.0,
+      "right": 257.7,
+      "left": 266.5
+     }
+    },
+    "dark-sweep": {
+     "crop": [
+      444,
+      100,
+      426,
+      212
+     ],
+     "pivot": [
+      196,
+      210
+     ],
+     "sourceHeight": 208,
+     "height": 263,
+     "drawHeight": 262.737,
+     "parts": 2,
+     "mirrored": false,
+     "screen": {
+      "top": 217.3,
+      "right": 288.0,
+      "left": 245.1
+     }
+    },
+    "dark-raise": {
+     "crop": [
+      883,
+      76,
+      422,
+      236
+     ],
+     "pivot": [
+      209,
+      234
+     ],
+     "sourceHeight": 232,
+     "height": 293,
+     "drawHeight": 293.053,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 186.9,
+      "right": 266.5,
+      "left": 261.5
+     }
+    },
+    "dark-slam": {
+     "crop": [
+      7,
+      492,
+      426,
+      209
+     ],
+     "pivot": [
+      205,
+      207
+     ],
+     "sourceHeight": 205,
+     "height": 259,
+     "drawHeight": 258.947,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 221.1,
+      "right": 276.6,
+      "left": 256.4
+     }
+    },
+    "dark-dive": {
+     "crop": [
+      456,
+      578,
+      388,
+      114
+     ],
+     "pivot": [
+      179,
+      112
+     ],
+     "sourceHeight": 110,
+     "height": 139,
+     "drawHeight": 138.947,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 341.1,
+      "right": 261.5,
+      "left": 223.6
+     }
+    },
+    "dark-surface": {
+     "crop": [
+      881,
+      448,
+      415,
+      260
+     ],
+     "pivot": [
+      222,
+      258
+     ],
+     "sourceHeight": 256,
+     "height": 323,
+     "drawHeight": 323.368,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 156.6,
+      "right": 241.3,
+      "left": 277.9
+     }
+    },
+    "dark-threat": {
+     "crop": [
+      8,
+      832,
+      407,
+      283
+     ],
+     "pivot": [
+      225,
+      281
+     ],
+     "sourceHeight": 279,
+     "height": 352,
+     "drawHeight": 352.421,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 127.6,
+      "right": 227.4,
+      "left": 281.7
+     }
+    },
+    "dark-charge": {
+     "crop": [
+      473,
+      900,
+      366,
+      215
+     ],
+     "pivot": [
+      176,
+      213
+     ],
+     "sourceHeight": 211,
+     "height": 267,
+     "drawHeight": 266.526,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 213.5,
+      "right": 237.5,
+      "left": 219.8
+     }
+    },
+    "dark-lie": {
+     "crop": [
+      881,
+      968,
+      418,
+      147
+     ],
+     "pivot": [
+      209,
+      145
+     ],
+     "sourceHeight": 143,
+     "height": 181,
+     "drawHeight": 180.632,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 299.4,
+      "right": 261.5,
+      "left": 261.5
+     }
+    }
+   }
+  },
+  "prime": {
+   "sheet": "アペプ 形態3 蘇生 待機＋8ポーズ（順54）.png",
+   "sheetSha256": "4949b49c5dcd127fe90a8cb20161fb27db1de339facc7b7e32d7a5f6d943e657",
+   "source": "apep-weekly-prime-source-v1.png",
+   "sourceSha256": "5348c245280f515091b7650743a65523bd25d372350c3dd877efc51b0f2107bb",
+   "key": {
+    "background": [
+     250.0,
+     6.0,
+     247.0
+    ],
+    "loose": 60,
+    "pocket": 70,
+    "speck": 24,
+    "spillLimit": 12,
+    "edgeWidth": 2,
+    "blendMaxGreen": 100,
+    "borderBackground": 1040283,
+    "enclosedPockets": 16737,
+    "droppedSpecks": 2,
+    "despilledPixels": 49486,
+    "rimPixelsAboveSpill": 0,
+    "opaqueMagentaAbove48": 237
+   },
+   "idleHeight": 248,
+   "displayPerSheetPx": 0.7272727272727273,
+   "poses": {
+    "prime-ready": {
+     "crop": [
+      58,
+      19,
+      334,
+      345
+     ],
+     "pivot": [
+      166,
+      343
+     ],
+     "sourceHeight": 341,
+     "height": 248,
+     "drawHeight": 248.0,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 232.0,
+      "right": 120.7,
+      "left": 119.3
+     }
+    },
+    "prime-revive": {
+     "crop": [
+      515,
+      25,
+      321,
+      340
+     ],
+     "pivot": [
+      134,
+      338
+     ],
+     "sourceHeight": 336,
+     "height": 244,
+     "drawHeight": 244.364,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 235.6,
+      "right": 134.5,
+      "left": 96.0
+     }
+    },
+    "prime-spread": {
+     "crop": [
+      881,
+      6,
+      411,
+      359
+     ],
+     "pivot": [
+      204,
+      357
+     ],
+     "sourceHeight": 355,
+     "height": 258,
+     "drawHeight": 258.182,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 221.8,
+      "right": 149.1,
+      "left": 146.9
+     }
+    },
+    "prime-strike": {
+     "crop": [
+      54,
+      432,
+      377,
+      307
+     ],
+     "pivot": [
+      230,
+      305
+     ],
+     "sourceHeight": 303,
+     "height": 220,
+     "drawHeight": 220.364,
+     "parts": 1,
+     "mirrored": true,
+     "screen": {
+      "top": 259.6,
+      "right": 105.5,
+      "left": 165.8
+     }
+    },
+    "prime-sink": {
+     "crop": [
+      496,
+      504,
+      332,
+      236
+     ],
+     "pivot": [
+      160,
+      234
+     ],
+     "sourceHeight": 232,
+     "height": 169,
+     "drawHeight": 168.727,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 311.3,
+      "right": 123.6,
+      "left": 114.9
+     }
+    },
+    "prime-reach": {
+     "crop": [
+      915,
+      391,
+      350,
+      349
+     ],
+     "pivot": [
+      179,
+      347
+     ],
+     "sourceHeight": 345,
+     "height": 251,
+     "drawHeight": 250.909,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 229.1,
+      "right": 122.9,
+      "left": 128.7
+     }
+    },
+    "prime-wrap": {
+     "crop": [
+      91,
+      806,
+      254,
+      334
+     ],
+     "pivot": [
+      132,
+      332
+     ],
+     "sourceHeight": 330,
+     "height": 240,
+     "drawHeight": 240.0,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 240.0,
+      "right": 87.3,
+      "left": 94.5
+     }
+    },
+    "prime-slump": {
+     "crop": [
+      490,
+      837,
+      330,
+      303
+     ],
+     "pivot": [
+      166,
+      301
+     ],
+     "sourceHeight": 299,
+     "height": 217,
+     "drawHeight": 217.455,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 262.5,
+      "right": 117.8,
+      "left": 119.3
+     }
+    },
+    "prime-fall": {
+     "crop": [
+      872,
+      916,
+      429,
+      227
+     ],
+     "pivot": [
+      222,
+      225
+     ],
+     "sourceHeight": 223,
+     "height": 162,
+     "drawHeight": 162.182,
+     "parts": 1,
+     "mirrored": false,
+     "screen": {
+      "top": 317.8,
+      "right": 149.1,
+      "left": 160.0
+     }
+    }
+   }
+  }
+ },
+ "darkSurface": {
+  "poses": [
+   "dark-surface",
+   "dark-threat",
+   "dark-sweep"
+  ],
+  "reach": 288,
+  "minX": 288,
+  "maxX": 672
+ },
+ "primeVine": {
+  "tip": [
+   105.5,
+   75.3
+  ],
+  "outline": "#0c0c0c",
+  "stem": "#3c5424",
+  "leaf": "#cce43c",
+  "vein": "#54843c",
+  "samples": 60644
+ }
+}

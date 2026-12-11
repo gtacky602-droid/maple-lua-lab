@@ -90,13 +90,40 @@
     "glaive-rise": "raiden-weekly-glaive-rise-sprites-v1.json"
   },
   "shoukiWeeklyArt": {
-    "full": "shouki-idle-sprites.json",
-    "upper": "shouki-weekly-torso-sprites-v3.json"
+    "full": "shouki-weekly-robot-hover-sprites-v1.json",
+    "upper": "shouki-weekly-robot-upper-sprites-v1.json",
+    "robot-hover": "shouki-weekly-robot-hover-sprites-v1.json",
+    "robot-lift": "shouki-weekly-robot-lift-sprites-v1.json",
+    "robot-stomp": "shouki-weekly-robot-stomp-sprites-v1.json",
+    "robot-palms": "shouki-weekly-robot-palms-sprites-v1.json",
+    "robot-raise": "shouki-weekly-robot-raise-sprites-v1.json",
+    "robot-slam": "shouki-weekly-robot-slam-sprites-v1.json",
+    "robot-spread": "shouki-weekly-robot-spread-sprites-v1.json",
+    "robot-kneel": "shouki-weekly-robot-kneel-sprites-v1.json",
+    "robot-rise": "shouki-weekly-robot-rise-sprites-v1.json"
   },
   "apepWeeklyArt": {
-    "dark": "apep-dark-idle-sprites.json",
-    "prime": "apep-prime-idle-sprites.json",
-    "seed": "dendro-fungus-idle-sprites.json"
+    "dark": "apep-weekly-dark-crawl-sprites-v1.json",
+    "prime": "apep-weekly-prime-ready-sprites-v1.json",
+    "seed": "dendro-fungus-idle-sprites.json",
+    "dark-crawl": "apep-weekly-dark-crawl-sprites-v1.json",
+    "dark-sweep": "apep-weekly-dark-sweep-sprites-v1.json",
+    "dark-raise": "apep-weekly-dark-raise-sprites-v1.json",
+    "dark-slam": "apep-weekly-dark-slam-sprites-v1.json",
+    "dark-dive": "apep-weekly-dark-dive-sprites-v1.json",
+    "dark-surface": "apep-weekly-dark-surface-sprites-v1.json",
+    "dark-threat": "apep-weekly-dark-threat-sprites-v1.json",
+    "dark-charge": "apep-weekly-dark-charge-sprites-v1.json",
+    "dark-lie": "apep-weekly-dark-lie-sprites-v1.json",
+    "prime-ready": "apep-weekly-prime-ready-sprites-v1.json",
+    "prime-revive": "apep-weekly-prime-revive-sprites-v1.json",
+    "prime-spread": "apep-weekly-prime-spread-sprites-v1.json",
+    "prime-strike": "apep-weekly-prime-strike-sprites-v1.json",
+    "prime-sink": "apep-weekly-prime-sink-sprites-v1.json",
+    "prime-reach": "apep-weekly-prime-reach-sprites-v1.json",
+    "prime-wrap": "apep-weekly-prime-wrap-sprites-v1.json",
+    "prime-slump": "apep-weekly-prime-slump-sprites-v1.json",
+    "prime-fall": "apep-weekly-prime-fall-sprites-v1.json"
   },
   "narwhalWeeklyArt": {
     "whale": "narwhal-idle-sprites.json",

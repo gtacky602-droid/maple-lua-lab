@@ -314,11 +314,137 @@ act(s,'story_report:'+quest)
 restored=core.restore(lua.table_from(save(s),recursive=True))
 assert restored.story.quests[quest].status=='complete' and restored.weeklySlots[uid].primary.hp==0
 
+# The order-53 (dark, head right) and order-54 (revived, front) key poses.
+audit=json.loads((ROOT/'evidence/apep-weekly-pose-audit.json').read_text(encoding='utf8'))['forms']
+
+
+def body(s):
+    f=core.frame(s,'sprite')
+    art=[d for d in f.draws.values() if d.kind=='boss_sprite' and str(d.source).startswith('apep-weekly-')]
+    assert len(art)<=1
+    return f.weeklyBoss,(art[0] if art else None)
+
+
+def drawn(d,form,pose):
+    row=audit[form]
+    scale=row['displayPerSheetPx']
+    assert d.source==row['source'], (d.source,form)
+    assert abs(d.h-row['poses'][pose]['sourceHeight']*scale)<3, (pose,d.h)
+    left=d.x-(1-d.anchorX if d.flip else d.anchorX)*d.w
+    return left,left+d.w
+
+
+s,w,spec=arena()
+b,d=body(s)
+assert b.pose=='dark-crawl' and abs(d.h-spec.artHeight)<=1
+assert d.flip, 'the dark form faces left (toward the hero) before the first cast'
+dark={}
+for key,samples in {'WP01':{20:'dark-threat',60:'dark-charge',90:'dark-sweep'},
+                    'WP02':{50:'dark-raise',75:'dark-slam',104:'dark-raise',111:'dark-slam'},
+                    'WP03':{30:'dark-dive',160:'dark-surface',219:'dark-sweep'},
+                    'WP04':{40:'dark-threat',123:'dark-charge'}}.items():
+    for side,x in (('left',120),('right',840)):
+        s,w,spec=arena()
+        place(s.actors[1],x);s.actors[1].inv=1e9
+        c=move(s,w,spec,key)
+        for t,pose in samples.items():
+            while c.t<t: ticks(core,s,1)
+            b,d=body(s)
+            assert b.pose==pose,(key,t,b.pose)
+            left,right=drawn(d,'dark',pose)
+            # The sheet faces right: mirrored exactly when the cast faces left.
+            assert d.flip==(c.dir<0),(key,side,t)
+            if pose in ('dark-sweep','dark-slam'):
+                # The striking limbs reach past the far side of the hit band.
+                front=right-w.primary.x if c.dir>0 else w.primary.x-left
+                assert front>200,(key,side,t,front)
+            dark[f'{key}:{side}:{t}']=dict(pose=pose,flip=bool(d.flip),left=round(left,1),right=round(right,1),top=round(d.y-d.h,1))
+# WP03 resurfaces the dark body only where its longest poses stay on screen.
+whole=json.loads((ROOT/'evidence/apep-weekly-pose-audit.json').read_text(encoding='utf8'))
+assert list(spec['darkSurface'].values())==[whole['darkSurface']['minX'],whole['darkSurface']['maxX']]==[288,672]
+edges={}
+for side,x,target in (('left',35,288),('right',925,672)):
+    s,w,spec=arena()
+    place(s.actors[1],x);s.actors[1].inv=1e9
+    c=move(s,w,spec,'WP03')
+    while c.t<240:
+        ticks(core,s,1)
+        if c.t>=150:
+            b,d=body(s)
+            assert w.primary.x==target==c.target,(side,w.primary.x)
+            left,right=drawn(d,'dark',b.pose)
+            assert left>=-.01 and right<=960.01,(side,c.t,b.pose,left,right)
+            edges[f'{side}:{b.pose}']=dict(x=target,left=round(left,1),right=round(right,1))
+
+s,w,spec=arena()
+prime(s,w,spec)
+b,d=body(s)
+assert b.pose=='prime-ready' and not d.flip and abs(d.h-248)<=2
+revived={}
+for key,samples in {'WP14':{60:'prime-spread',100:'prime-reach'},
+                    'WP15':{90:'prime-reach',109:'prime-strike',140:'prime-spread'},
+                    'WP01_PRIME':{60:'prime-reach',90:'prime-strike',150:'prime-strike'},
+                    'WP04':{40:'prime-spread',123:'prime-sink'}}.items():
+    for side,x in (('left',120),('right',840)):
+        s,w,spec=arena()
+        prime(s,w,spec)
+        place(s.actors[1],x);s.actors[1].inv=1e9
+        c=move(s,w,spec,key)
+        for t,pose in samples.items():
+            while c.t<t: ticks(core,s,1)
+            b,d=body(s)
+            assert b.pose==pose,(key,t,b.pose)
+            left,right=drawn(d,'prime',pose)
+            if pose=='prime-strike':
+                # Drawn leaning right; mirrored toward the side it strikes.
+                assert d.flip==(side=='left'),(key,side,t)
+            else:
+                assert not d.flip
+            revived[f'{key}:{side}:{t}']=dict(pose=pose,flip=bool(d.flip),left=round(left,1),right=round(right,1),top=round(d.y-d.h,1))
+# The strike's vine reaches the far end of the active band, on the band's side, only while it is active.
+vines={}
+for key in ('WP01_PRIME','WP02_SHORT'):
+    for side,x in (('left',120),('right',840)):
+        s,w,spec=arena()
+        prime(s,w,spec)
+        place(s.actors[1],x);s.actors[1].inv=1e9
+        c=move(s,w,spec,key)
+        seen=0
+        while c.t<c.move.recovery:
+            ticks(core,s,1)
+            b,_=body(s)
+            active=[i for i,win in enumerate(c.move.windows.values(),1) if win[1]<=c.t<win[2]]
+            if not active or b.pose!='prime-strike':
+                assert b.apepVine is None,(key,c.t)
+                continue
+            v=b.apepVine
+            band=[h for h in b.warnings.values() if h.at<=c.t][-1]
+            far=band.hi if c.dir>0 else band.lo
+            assert v.x2==far and (v.x2-w.primary.x)*c.dir>0 and (v.x1-w.primary.x)*c.dir>0,(key,side,c.t)
+            assert abs(abs(v.x1-w.primary.x)-spec['primeVine']['tip'][1])<.01
+            seen+=1
+            vines[f'{key}:{side}']=dict(start=round(v.x1,1),end=v.x2,reachBefore=round(abs(v.x1-w.primary.x),1),reachAfter=abs(far-w.primary.x))
+        assert seen,(key,side)
+
+s,w,spec=arena()
+prime(s,w,spec)
+w.normal=2;w.rest=0
+ticks(core,s,31)
+assert w.stage=='shelter' and body(s)[0].pose=='prime-wrap'
+while w.stage=='shelter':
+    if w.wave.t==200: assert body(s)[0].pose=='prime-sink'
+    ticks(core,s,1)
+ticks(core,s,100)
+assert w.stage=='weak' and body(s)[0].pose=='prime-fall'
+ticks(core,s,spec.moves.WP18.recovery-100)
+assert body(s)[0].pose=='prime-slump'
+
 result={'live_timings':checked,'shared_hitbox':True,'same_tick_progress_and_retry':True,'max_live':peak,
         'waves_not_duplicated':True,'guard_and_breeder_never_overlap':True,'prey_without_points':True,
         'obstacle_walk_jump_break':True,'burst_cancelled_by_kill_and_cleanup':True,'domes_through_final_pulse':True,
         'ally_climbs_down_to_shelter':True,'height_boundary_and_final_wave_notice':True,
         'exposed_ticks':480,'outside_damage_and_lethal_cleanup':True,
-        'route_report_and_save':True}
+        'route_report_and_save':True,'dark_poses':dark,'revived_poses':revived,
+        'dark_surface_edges':edges,'strike_vines':vines}
 (ROOT/'evidence/apep-weekly-lua.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
 print('Apep Lua: shared health, six roles, defense settlement, walls and domes, clear and restore passed')

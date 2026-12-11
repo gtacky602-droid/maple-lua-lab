@@ -14,9 +14,9 @@ def draw_preview(frame,arms):
     canvas=Image.new('RGB',(960,540),'#262038')
     ink=ImageDraw.Draw(canvas)
     ink.rectangle((0,480,960,540),fill='#4e4450')
-    torso=Image.open(ROOT/'assets/shouki-idle-source-v1.png').convert('RGBA')
+    torso=Image.open(ROOT/'assets/shouki-weekly-robot-source-v1.png').convert('RGBA')
     for d in native(frame.draws):
-        if d.get('source')!='shouki-idle-source-v1.png':continue
+        if d.get('source')!='shouki-weekly-robot-source-v1.png':continue
         x,y,w,h=d['box']
         piece=torso.crop((x,y,x+w,y+h))
         left=round(d['x']-d.get('anchorX',.5)*d['w']);top=round(d['y']-d['h'])
