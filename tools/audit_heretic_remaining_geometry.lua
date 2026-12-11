@@ -7,7 +7,7 @@
 return function(C,loadModule)
  local function noop() end
  local frame={hit={},damageCalls=0,impactCalls=0}
- local ctx=setmetatable({drawTallerHumanArt=noop,hereticWeeklyArt={idle={}},combatNumber=noop,
+ local ctx=setmetatable({drawTallerHumanArt=noop,hereticWeeklyArt=setmetatable({},{__index=function() return {profiles={legacy={height=150}}} end}),combatNumber=noop,
   combatEvent=function(s,kind,actor,target,value)
    s.events[#s.events+1]={kind=kind,actor=actor,target=target,value=value}
   end,

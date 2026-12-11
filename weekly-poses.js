@@ -41,7 +41,7 @@ const names={
  'perch-body':'着地・胴体','breath-body':'ブレス・胴体',ready:'待機',swipe:'前脚',tail:'尾',leap:'跳躍',run:'疾走',land:'着地',rise:'立ち上がり',howl:'遠吠え',
  meter:'計器',sight:'照準',pendulum:'振り子',swing:'振り',stand:'直立',reset:'復帰',closed:'閉鎖',open:'展開',shuttle:'杼',broken:'破損',
  human:'人型',foul:'魔王武装',idle:'待機',cryo:'氷形態',pyro:'炎形態',armored:'装甲形態',normal:'通常形態',full:'全身候補',upper:'本編・くびれから上',
- low:'低い待機',point:'指差し',palm:'開掌',float:'浮上',lean:'後傾',drop:'帰還後の低下',staff:'杖',
+ low:'低い待機',point:'指差し',palm:'開掌',float:'浮上',lean:'後傾',drop:'帰還後の低下',staff:'杖',direct:'前方指示',spread:'両腕を開く',raise:'剣を上げる',hold:'模型を抱える',collapse:'崩れる',
  dark:'暗色形態',prime:'後半形態',seed:'種子',whale:'鯨',shadow:'影',single:'片鎌',double:'凶月',king:'キング',queen:'クイーン'
 };
 function label(key){

@@ -28,7 +28,7 @@ for boss in (v for v in specs if v.get('openingPose')):
     (work/(key+'-save.json')).write_text(json.dumps(validate_save(native(core.checkpoint(state)))), 'utf8')
     core.enterStoryNode(state, boss['node'])
     frame = core.frame(state, 'sprite', 'legacy')
-    art = {'apep':core.apepWeeklyArt.dark,'heretic':core.hereticWeeklyArt.idle,'primal_fire':core.primalWeeklyArt.ready,
+    art = {'apep':core.apepWeeklyArt.dark,'heretic':core.hereticWeeklyArt.palm,'primal_fire':core.primalWeeklyArt.ready,
            'knave':core.knaveWeeklyArt.single,'narwhal':core.narwhalWeeklyArt.whale,'shouki':core.shoukiWeeklyArt.upper, 'andrius':core.andriusWeeklyArt['normal-ready'],
            'dvalin':core.dvalinWeeklyArt.hover, 'signora':core.signoraWeeklyArt.cryo, 'raiden':core.raidenWeeklyArt.normal,
            'childe':core.childeWeeklyArt.human,'azhdaha':core.azhdahaWeeklyArt.idle,'false_moon':core.falseMoonWeeklyArt.low}[key]
