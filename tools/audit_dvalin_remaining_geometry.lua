@@ -4,7 +4,8 @@
 --  * C.hitFieldArea / C.hitFieldCapsule arguments (body-overlap zones),
 --  * the inline wind-bolt test, by swapping s.actors for probe feet during finish,
 --  * the inline floor-hazard test, with probe feet on the floor line.
--- Drawings come from dragon.observe draw commands.
+-- Drawings come from dragon.observe draw commands. Omen and afterglow inks are the
+-- module's own dragon.vfxInks (an afterglow is a listed base colour with an alpha byte).
 return function(C,loadModule)
  local function noop() end
  local frame
@@ -62,7 +63,7 @@ return function(C,loadModule)
    list[#list+1]={x=px,y=py,hp=100,maxhp=100,id=serial,ground=ground,probe=true}
   end
   return function(n)
-   frame={area={},capsule={},probe={},orb={},fill={},pale={},purple={},purpleCue={}}
+   frame={area={},capsule={},probe={},orb={},fill={},pale={},purple={},purpleCue={},omen={},fade={}}
    s.t=n/60
    dragon.prepare(s,w,spec,nil,1/60)
    local c=w.cast
@@ -126,7 +127,9 @@ return function(C,loadModule)
      if d.color=='#51ddda44' then frame.fill[#frame.fill+1]=r
      elseif d.color=='#e3ffff' or d.color=='#e3ffff22' or d.color=='#e3ffff66' then frame.pale[#frame.pale+1]=r
      elseif d.color=='#c775f1' then frame.purple[#frame.purple+1]=r
-     elseif d.color=='#c775f166' then frame.purpleCue[#frame.purpleCue+1]=r end
+     elseif d.color=='#c775f166' then frame.purpleCue[#frame.purpleCue+1]=r
+     elseif dragon.vfxInks.omen[d.color] then frame.omen[#frame.omen+1]=r
+     elseif dragon.vfxInks.fade[d.color:sub(1,7)] and #d.color==9 then frame.fade[#frame.fade+1]=r end
     end
    end
    frame.move=id;frame.tick=tick
