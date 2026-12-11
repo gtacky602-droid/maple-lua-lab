@@ -41,7 +41,7 @@ const names={
  'perch-body':'着地・胴体','breath-body':'ブレス・胴体',ready:'待機',swipe:'前脚',tail:'尾',leap:'跳躍',run:'疾走',land:'着地',rise:'立ち上がり',howl:'遠吠え',
  meter:'計器',sight:'照準',pendulum:'振り子',swing:'振り',stand:'直立',reset:'復帰',closed:'閉鎖',open:'展開',shuttle:'杼',broken:'破損',
  human:'人型',foul:'魔王武装',idle:'待機',cryo:'氷形態',pyro:'炎形態',armored:'装甲形態',normal:'通常形態',full:'全身候補',upper:'本編・くびれから上',
- low:'低い待機',point:'指差し',palm:'開掌',float:'浮上',lean:'後傾',drop:'帰還後の低下',staff:'杖',direct:'前方指示',spread:'両腕を開く',raise:'剣を上げる',hold:'模型を抱える',collapse:'崩れる',shoulder:'肩を上げる',hip:'腰を横へ寄せる',coil:'後脚へ溜める',horn:'角を前へ',brow:'額を下げる',recoil:'首の反動','bow-ready':'弓を下げた待機','bow-raise':'弓を起こす','bow-draw':'引き切る','bow-loose':'弦を離す','bow-redraw':'再度引く','bow-lower':'弓を下げる','frost-ready':'氷・待機','frost-lift':'手を上げる','frost-turn':'掌を返す','frost-close':'指を閉じる','frost-pull':'手を体側へ引く','frost-point':'指で射出方向を示す','frost-send':'槍を送り出す','frost-lower':'腕を下げる',
+ low:'低い待機',point:'指差し',palm:'開掌',float:'浮上',lean:'後傾',drop:'帰還後の低下',staff:'杖',direct:'前方指示',spread:'両腕を開く',raise:'剣を上げる',hold:'模型を抱える',collapse:'崩れる',shoulder:'肩を上げる',hip:'腰を横へ寄せる',coil:'後脚へ溜める',horn:'角を前へ',brow:'額を下げる',recoil:'首の反動','bow-ready':'弓を下げた待機','bow-raise':'弓を起こす','bow-draw':'引き切る','bow-loose':'弦を離す','bow-redraw':'再度引く','bow-lower':'弓を下げる','frost-ready':'氷・待機','frost-lift':'手を上げる','frost-turn':'掌を返す','frost-close':'指を閉じる','frost-pull':'手を体側へ引く','frost-point':'指で射出方向を示す','frost-send':'槍を送り出す','frost-lower':'腕を下げる','glaive-ready':'納刀の構え','glaive-sweep':'横薙ぎ','glaive-turn':'逆手へ返す','glaive-spin':'頭上で軸を回す','glaive-final':'最後の払い','glaive-lower':'刃先を下ろす',
  dark:'暗色形態',prime:'後半形態',seed:'種子',whale:'鯨',shadow:'影',single:'片鎌',double:'凶月',king:'キング',queen:'クイーン'
 };
 function label(key){

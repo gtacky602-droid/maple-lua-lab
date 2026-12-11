@@ -1,0 +1,188 @@
+{
+ "sheet": "raiden-sheet.png",
+ "sheetSha256": "7d4f5c4c7f01a5e8a9bddec2cdd25278ef9250f55d386234990d5f41b0b6c850",
+ "source": "raiden-weekly-poses-source-v1.png",
+ "sourceSha256": "29d3e15021ced9ca6bf85da30c0e2b87d054985762d46c16c54e25a4fc028488",
+ "key": {
+  "backgroundMagenta": 48,
+  "spillLimit": 12,
+  "edgeWidth": 2,
+  "background": 1226117,
+  "despilledEdgePixels": 15754,
+  "edgePixelsAboveSpill": 0,
+  "opaquePixelsAboveBackground": 75661,
+  "droppedSpecks": 0,
+  "mode": "connected",
+  "coreDistance": 40
+ },
+ "idle": {
+  "source": "raiden-weekly-normal-source-v1.png",
+  "box": [
+   216,
+   94,
+   704,
+   1125
+  ],
+  "bodyTop": 94,
+  "bodyBottom": 1219,
+  "bodySourcePx": 1125,
+  "displayPerSourcePx": 0.09955555555555555,
+  "bodyDisplayPx": 112.0,
+  "legacyHeight": 112,
+  "anchorX": 0.5667613636363636
+ },
+ "floors": {
+  "0": 459,
+  "1": 968
+ },
+ "referencePoses": [
+  "glaive-lower"
+ ],
+ "referenceMetric": "height",
+ "sheetBodyPx": 394.0,
+ "fit": null,
+ "reachFit": {
+  "minX": 98,
+  "maxX": 862,
+  "margin": 2,
+  "drawPerLegacy": 1.125,
+  "farthestSheetPx": 323.0,
+  "matchedScale": 0.28426395939086296,
+  "factor": 0.9293822792274803
+ },
+ "displayPerSheetPx": 0.26418988648090813,
+ "poses": {
+  "glaive-ready": {
+   "crop": [
+    0,
+    0,
+    512,
+    512
+   ],
+   "pivot": [
+    294,
+    459
+   ],
+   "height": 87,
+   "sheetBox": [
+    31,
+    129,
+    410,
+    330
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.0021
+  },
+  "glaive-sweep": {
+   "crop": [
+    512,
+    0,
+    512,
+    512
+   ],
+   "pivot": [
+    324,
+    459
+   ],
+   "height": 99,
+   "sheetBox": [
+    513,
+    83,
+    451,
+    376
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00338
+  },
+  "glaive-turn": {
+   "crop": [
+    1024,
+    0,
+    512,
+    512
+   ],
+   "pivot": [
+    297,
+    459
+   ],
+   "height": 99,
+   "sheetBox": [
+    1036,
+    83,
+    439,
+    376
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00338
+  },
+  "glaive-spin": {
+   "crop": [
+    0,
+    512,
+    512,
+    512
+   ],
+   "pivot": [
+    282,
+    456
+   ],
+   "height": 109,
+   "sheetBox": [
+    44,
+    556,
+    423,
+    412
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00141
+  },
+  "glaive-final": {
+   "crop": [
+    512,
+    512,
+    512,
+    512
+   ],
+   "pivot": [
+    286,
+    456
+   ],
+   "height": 98,
+   "sheetBox": [
+    518,
+    596,
+    431,
+    372
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00284
+  },
+  "glaive-lower": {
+   "crop": [
+    1024,
+    512,
+    512,
+    512
+   ],
+   "pivot": [
+    280,
+    456
+   ],
+   "height": 104,
+   "sheetBox": [
+    1049,
+    574,
+    389,
+    394
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00087
+  }
+ }
+}
