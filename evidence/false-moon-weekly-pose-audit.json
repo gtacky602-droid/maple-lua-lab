@@ -1,0 +1,213 @@
+{
+ "sheet": "偽月の異端者 共通7ポーズ（順28）.png",
+ "sheetSha256": "e3bafb2ed31291f36cbc8536f075b5cb68c48987526e415f80aede1e80b61f98",
+ "source": "false-moon-weekly-poses-source-v1.png",
+ "sourceSha256": "8d2ae82ce98e703f3d05b4f84fab7a2ae8aec4dd95bc45b214b1cfef8409d138",
+ "key": {
+  "backgroundMagenta": 48,
+  "spillLimit": 12,
+  "edgeWidth": 2,
+  "background": 1248216,
+  "despilledEdgePixels": 11492,
+  "edgePixelsAboveSpill": 0,
+  "opaquePixelsAboveBackground": 0,
+  "droppedSpecks": 0
+ },
+ "idle": {
+  "source": "false-moon-weekly-idle-source-v1.png",
+  "box": [
+   215,
+   63,
+   862,
+   1198
+  ],
+  "bodyTop": 153,
+  "bodyBottom": 1261,
+  "bodySourcePx": 1108,
+  "displayPerSourcePx": 0.12353923205342238,
+  "bodyDisplayPx": 136.881469115192,
+  "legacyHeight": 148,
+  "anchorX": 0.3433874709976798
+ },
+ "floors": {
+  "0": 399,
+  "1": 843
+ },
+ "referencePoses": [
+  "point",
+  "palm"
+ ],
+ "sheetBodyPx": 359.0,
+ "displayPerSheetPx": 0.3812854292902284,
+ "poses": {
+  "low": {
+   "crop": [
+    0,
+    0,
+    444,
+    444
+   ],
+   "pivot": [
+    220,
+    399
+   ],
+   "height": 126,
+   "sheetBox": [
+    125,
+    69,
+    202,
+    330
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.0014
+  },
+  "point": {
+   "crop": [
+    444,
+    0,
+    443,
+    444
+   ],
+   "pivot": [
+    210,
+    399
+   ],
+   "height": 137,
+   "sheetBox": [
+    550,
+    40,
+    261,
+    359
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00087
+  },
+  "palm": {
+   "crop": [
+    887,
+    0,
+    443,
+    444
+   ],
+   "pivot": [
+    211,
+    399
+   ],
+   "height": 137,
+   "sheetBox": [
+    993,
+    40,
+    257,
+    359
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00087
+  },
+  "guard": {
+   "crop": [
+    1330,
+    0,
+    444,
+    444
+   ],
+   "pivot": [
+    212,
+    399
+   ],
+   "height": 140,
+   "sheetBox": [
+    1446,
+    32,
+    174,
+    367
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00049
+  },
+  "float": {
+   "crop": [
+    0,
+    444,
+    444,
+    443
+   ],
+   "pivot": [
+    221,
+    399
+   ],
+   "height": 150,
+   "sheetBox": [
+    89,
+    449,
+    257,
+    394
+   ],
+   "liftSheetPx": 16,
+   "liftDisplayPx": 6.101,
+   "scaleError": -0.00151
+  },
+  "lean": {
+   "crop": [
+    444,
+    444,
+    443,
+    443
+   ],
+   "pivot": [
+    198,
+    399
+   ],
+   "height": 143,
+   "sheetBox": [
+    518,
+    468,
+    290,
+    375
+   ],
+   "liftSheetPx": 1,
+   "liftDisplayPx": 0.381,
+   "scaleError": 0.00013
+  },
+  "drop": {
+   "crop": [
+    887,
+    444,
+    443,
+    443
+   ],
+   "pivot": [
+    218,
+    399
+   ],
+   "height": 114,
+   "sheetBox": [
+    987,
+    544,
+    225,
+    299
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -4e-05
+  }
+ },
+ "staff": {
+  "source": "false-moon-weekly-staff-source-v1.png",
+  "sourceSha256": "28cc14d4b61da33ca5c72647855b3e60873c46192ecdbde5f15b25afd42678ff",
+  "crop": [
+   215,
+   63,
+   862,
+   1198
+  ],
+  "pivot": [
+   296,
+   1198
+  ],
+  "height": 148
+ }
+}

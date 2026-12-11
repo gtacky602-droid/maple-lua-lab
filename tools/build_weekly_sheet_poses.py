@@ -1,0 +1,228 @@
+"""Key a magenta ChatGPT pose sheet and compile each cell at the idle sprite's scale and floor.
+
+With --sheet the original sheet is keyed into assets/<boss>-weekly-poses-source-v1.png and every
+crop, floor pivot and height is measured into evidence/<boss>-weekly-pose-audit.json.  Without it
+the retained atlas is checked against that audit and the sprites are recompiled, as the Andrius and
+Dvalin builders do.
+"""
+import argparse
+import hashlib
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+from PIL import Image
+from scipy import ndimage
+
+ROOT = Path(__file__).resolve().parents[1]
+ASSETS = ROOT / 'assets'
+
+# Pixels at least this far toward magenta (min(R,B)-G) are background; the sheets use #FF00FF.
+BACKGROUND = 48
+# Edge pixels keep at most this much magenta after despill, so no pink rim survives quantization.
+SPILL = 12
+EDGE = 2
+
+BOSSES = {
+    'false-moon': dict(
+        idle='false-moon-weekly-idle-sprites-v1.json',
+        grid=(4, 2),
+        poses=['low', 'point', 'palm', 'guard', 'float', 'lean', 'drop'],
+        # The idle draws its body and staff at 148 px; the body alone (hair top to sole) is the
+        # scale reference.  The upright point/palm cells carry the same body in the sheet.
+        reference=['point', 'palm'],
+        airborne=['float', 'lean'],
+        accents=[],
+        # The idle carries the floating staff beside the body; lift it out so every pose keeps it
+        # at the same place relative to the feet.
+        staff=True,
+    ),
+    'heretic': dict(
+        idle='heretic-weekly-idle-sprites-v1.json',
+        grid=(3, 3),
+        poses=['palm', 'direct', 'fist', 'spread', 'throw', 'raise', 'hold', 'collapse', 'rise'],
+        reference=['direct'],
+        airborne=['throw'],
+        accents=[],
+    ),
+    'azhdaha': dict(
+        idle='azhdaha-idle-sprites.json',
+        grid=(4, 2),
+        poses=['shoulder', 'hip', 'coil', 'tail', 'horn', 'brow', 'recoil', 'brace'],
+        reference=['shoulder'],
+        airborne=[],
+        accents=[],
+    ),
+}
+
+
+def sha(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def key_sheet(sheet):
+    rgb = np.asarray(Image.open(sheet).convert('RGB')).astype(int)
+    r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
+    magenta = np.minimum(r, b) - g
+    fg = magenta <= BACKGROUND
+    # Drop specks that are not part of a figure.
+    labels, count = ndimage.label(fg, structure=np.ones((3, 3)))
+    sizes = ndimage.sum(fg, labels, range(1, count + 1))
+    keep = np.isin(labels, [i + 1 for i, s in enumerate(sizes) if s >= 64])
+    near = keep & ndimage.binary_dilation(~keep, structure=np.ones((3, 3)), iterations=EDGE)
+    out = rgb.copy()
+    excess = np.clip(magenta - SPILL, 0, None) * near
+    out[..., 0] -= excess
+    out[..., 2] -= excess
+    out = np.clip(out, 0, 255)
+    alpha = np.where(keep, 255, 0)
+    rgba = np.dstack([out, alpha]).astype(np.uint8)
+    after = np.minimum(out[..., 0], out[..., 2]) - out[..., 1]
+    stats = dict(
+        background=int((~keep).sum()),
+        despilledEdgePixels=int((excess > 0).sum()),
+        edgePixelsAboveSpill=int(((after > SPILL) & near).sum()),
+        opaquePixelsAboveBackground=int(((after > BACKGROUND) & keep).sum()),
+        droppedSpecks=int(sum(1 for s in sizes if s < 64)),
+    )
+    return Image.fromarray(rgba, 'RGBA'), keep, stats
+
+
+def body_height(idle):
+    """Measure the idle body (largest component) in its source and in display pixels."""
+    art = json.loads((ASSETS / idle).read_bytes())
+    src = np.asarray(Image.open(ASSETS / art['source']).convert('RGBA'))[..., 3] >= 128
+    labels, _ = ndimage.label(src, structure=np.ones((3, 3)))
+    sizes = np.bincount(labels.ravel())
+    sizes[0] = 0
+    body = labels == sizes.argmax()
+    rows = np.flatnonzero(body.any(1))
+    box = art['box']
+    display = art['profiles']['legacy']['height'] / box[3]
+    return dict(source=art['source'], box=box, bodyTop=int(rows[0]), bodyBottom=int(rows[-1] + 1),
+                bodySourcePx=int(rows[-1] + 1 - rows[0]), displayPerSourcePx=display,
+                bodyDisplayPx=(rows[-1] + 1 - rows[0]) * display, legacyHeight=art['profiles']['legacy']['height'],
+                anchorX=art.get('anchorX', .5))
+
+
+def measure(boss, sheet):
+    cfg = BOSSES[boss]
+    keyed, mask, stats = key_sheet(sheet)
+    name = f'{boss}-weekly-poses-source-v1.png'
+    keyed.save(ASSETS / name, optimize=True)
+    cols, rows = cfg['grid']
+    height, width = mask.shape
+    labels, _ = ndimage.label(mask, structure=np.ones((3, 3)))
+    cells = {}
+    for i, pose in enumerate(cfg['poses']):
+        cx, cy = i % cols, i // cols
+        x0, x1 = round(cx * width / cols), round((cx + 1) * width / cols)
+        y0, y1 = round(cy * height / rows), round((cy + 1) * height / rows)
+        cell = mask[y0:y1, x0:x1]
+        ys, xs = np.nonzero(cell)
+        if len(ys) == 0:
+            raise ValueError(f'empty cell for {pose}')
+        # Every opaque component inside the cell belongs to this pose.
+        touched = set(np.unique(labels[y0:y1, x0:x1])) - {0}
+        for lab in touched:
+            yy, xx = np.nonzero(labels == lab)
+            if xx.min() < x0 or xx.max() >= x1 or yy.min() < y0 or yy.max() >= y1:
+                raise ValueError(f'{pose} crosses its cell border')
+        cells[pose] = dict(cell=[x0, y0, x1 - x0, y1 - y0], top=int(y0 + ys.min()), bottom=int(y0 + ys.max() + 1),
+                           left=int(x0 + xs.min()), right=int(x0 + xs.max() + 1), row=cy)
+    # One floor per sheet row: the lowest sole of the grounded poses in that row.
+    floors = {}
+    for pose, c in cells.items():
+        if pose not in cfg['airborne']:
+            floors[c['row']] = max(floors.get(c['row'], 0), c['bottom'])
+    for r in range(rows):
+        if r not in floors and any(c['row'] == r for c in cells.values()):
+            # A row of airborne poses only: carry the first row's floor down by the cell pitch.
+            floors[r] = floors[0] + round(r * height / rows)
+    idle = body_height(cfg['idle'])
+    reference = [floors[cells[p]['row']] - cells[p]['top'] for p in cfg['reference']]
+    sheet_body = sum(reference) / len(reference)
+    scale = idle['bodyDisplayPx'] / sheet_body
+    poses = {}
+    for pose, c in cells.items():
+        floor = floors[c['row']]
+        x0, y0, w, h = c['cell']
+        # Horizontal anchor: midpoint of the lowest 3.5 percent of the figure (the support feet).
+        band = max(2, round((c['bottom'] - c['top']) * .035))
+        ys, xs = np.nonzero(mask[c['bottom'] - band:c['bottom'], x0:x0 + w])
+        foot = (xs.min() + xs.max() + 1) / 2
+        box_h = floor - c['top']
+        target = box_h * scale
+        legacy = round(target)
+        poses[pose] = dict(crop=[x0, y0, w, h], pivot=[int(round(foot)), int(floor - y0)], height=legacy,
+                           sheetBox=[c['left'], c['top'], c['right'] - c['left'], box_h],
+                           liftSheetPx=int(floor - c['bottom']), liftDisplayPx=round((floor - c['bottom']) * scale, 3),
+                           scaleError=round(legacy / target - 1, 5))
+    audit = dict(sheet=Path(sheet).name, sheetSha256=sha(sheet), source=name, sourceSha256=sha(ASSETS / name),
+                 key=dict(backgroundMagenta=BACKGROUND, spillLimit=SPILL, edgeWidth=EDGE, **stats),
+                 idle=idle, floors={str(k): v for k, v in sorted(floors.items())},
+                 referencePoses=cfg['reference'], sheetBodyPx=sheet_body, displayPerSheetPx=scale,
+                 poses=poses)
+    if cfg.get('staff'):
+        audit['staff'] = staff_source(boss)
+    out = ROOT / f'evidence/{boss}-weekly-pose-audit.json'
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps(audit, ensure_ascii=False, indent=1) + '\n', encoding='utf8')
+    return audit
+
+
+def staff_source(boss):
+    """Copy the idle's non-body components (the detached staff) onto an otherwise empty canvas."""
+    cfg = BOSSES[boss]
+    art = json.loads((ASSETS / cfg['idle']).read_bytes())
+    rgba = np.asarray(Image.open(ASSETS / art['source']).convert('RGBA')).copy()
+    solid = rgba[..., 3] >= 128
+    labels, _ = ndimage.label(solid, structure=np.ones((3, 3)))
+    sizes = np.bincount(labels.ravel())
+    sizes[0] = 0
+    body = ndimage.binary_dilation(labels == sizes.argmax(), iterations=1)
+    rgba[body] = 0
+    name = f'{boss}-weekly-staff-source-v1.png'
+    Image.fromarray(rgba, 'RGBA').save(ASSETS / name, optimize=True)
+    x, y, w, h = art['box']
+    pivot = [round(art['anchorX'] * w), h]
+    return dict(source=name, sourceSha256=sha(ASSETS / name), crop=[x, y, w, h], pivot=pivot,
+                height=art['profiles']['legacy']['height'])
+
+
+def compile_poses(boss):
+    cfg = BOSSES[boss]
+    audit = json.loads((ROOT / f'evidence/{boss}-weekly-pose-audit.json').read_text(encoding='utf8'))
+    if sha(ASSETS / audit['source']) != audit['sourceSha256']:
+        raise ValueError('Atlas differs from audited input: ' + audit['source'])
+    for pose, row in audit['poses'].items():
+        accents = [a for c in cfg['accents'] for a in ('--accent-color', c)]
+        subprocess.run([sys.executable, str(ROOT / 'compile_boss_assets.py'), '--source', audit['source'],
+                        '--output', f'{boss}-weekly-{pose}-sprites-v1.json', '--height', str(row['height']),
+                        '--crop', *map(str, row['crop']), '--pivot', *map(str, row['pivot']), *accents],
+                       cwd=ROOT, check=True)
+    if 'staff' in audit:
+        row = audit['staff']
+        if sha(ASSETS / row['source']) != row['sourceSha256']:
+            raise ValueError('Staff differs from audited input: ' + row['source'])
+        subprocess.run([sys.executable, str(ROOT / 'compile_boss_assets.py'), '--source', row['source'],
+                        '--output', f'{boss}-weekly-staff-sprites-v1.json', '--height', str(row['height']),
+                        '--crop', *map(str, row['crop']), '--pivot', *map(str, row['pivot'])],
+                       cwd=ROOT, check=True)
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument('boss', choices=sorted(BOSSES))
+    p.add_argument('--sheet', type=Path, help='original magenta sheet; re-keys and re-measures')
+    a = p.parse_args()
+    if a.sheet:
+        audit = measure(a.boss, a.sheet)
+        print(json.dumps({k: audit[k] for k in ('key', 'floors', 'sheetBodyPx', 'displayPerSheetPx')}, indent=1))
+    compile_poses(a.boss)
+
+
+if __name__ == '__main__':
+    main()

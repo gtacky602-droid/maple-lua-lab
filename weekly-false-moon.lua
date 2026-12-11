@@ -506,6 +506,33 @@ return function(C,M)
   end
   return 0,0,0,0
  end
+ -- Key poses from the order-28 sheet (evidence/false-moon-weekly-pose-audit.json). Each sprite's
+ -- legacy height is its display height when the idle is drawn at 148 px, and its floor pivot is the
+ -- sheet's ground line, so h/148 keeps the scale and the feet of every pose on the idle's floor.
+ local function bodyPose(w,c)
+  if not c then return 'low' end
+  local k,t,m=c.key,c.t,c.move
+  if k=='WM16' then return t>=m.exposure[1] and t<m.exposure[2] and 'drop' or 'float' end
+  if k=='WM14' then return 'float' end
+  if k=='WM17' then return t<m.heal_tick and 'lean' or 'low' end
+  if w.phase=='exposure' then return 'drop' end
+  if t>=m.recovery then return 'low' end
+  if k=='WM08' then return t<m.windows[2][2] and 'float' or 'low' end
+  if rules[k] then return t<m.rule_window[2] and 'guard' or 'point' end
+  if k=='WM04' then
+   for _,win in ipairs(m.windows) do
+    if t>=win[1] and t<win[2]+14 then return 'point' end
+   end
+   return 'guard'
+  end
+  if k=='WM01' then return t<72 and 'palm' or 'low' end
+  if k=='WM11' then return t<90 and 'palm' or 'low' end
+  if k=='WM13' then return t<120 and 'palm' or 'low' end
+  if k=='WM05' or k=='WM06' then return 'palm' end
+  if k=='WM02' or k=='WM03' or k=='WM07' then return 'point' end
+  return 'low'
+ end
+ controller.bodyPose=bodyPose
  function controller.observe(f,s,w,spec,mode,profile)
   local b,e,c=f.weeklyBoss,w.primary,w.cast
   b.label=c and c.move.title or '構え直し';b.formName=labels[w.stage]
@@ -535,16 +562,22 @@ return function(C,M)
    local radius=68-15*dip-23*gather+34*hit
    orbits(rear,e.x-(e.dir>0 and lean or -lean)*.4,y-109-hover+23*fall+9*settle,
     orbitAge+hit*38,radius,15*gather-22*hit-12*rewind,ringSpin)
-   local pose
+   local warp
    if fall+gather+hit+settle+rewind>0 then
-    pose=function(u,v)
+    warp=function(u,v)
      local above=math.min(1,(1-v)*1.5)
      local cloth=rewind*math.sin(orbitAge/9)*20*v*(1-v)
      return lean*above+(u-.5)*(15*gather-18*hit)*above+cloth,
       (9*gather-12*hit+6*settle+13*fall)*above
     end
    end
-   C.drawTallerHumanArt(back,art,e.x-s.camera,e.y-hover,148-12*dip,mode,profile,e.dir>0,nil,w.clock/60,pose,4)
+   -- The drop pose now carries the exposure crouch, so the old 12 px shrink is not stacked on it.
+   local height=148
+   v.pose=bodyPose(w,c)
+   local body=C.falseMoonWeeklyArt[v.pose]
+   -- The staff is the idle's own detached staff, kept at its idle place beside the feet.
+   C.drawTallerHumanArt(back,C.falseMoonWeeklyArt.staff,e.x-s.camera,e.y-hover,height,mode,profile,e.dir>0,nil,w.clock/60,warp,4)
+   C.drawTallerHumanArt(back,body,e.x-s.camera,e.y-hover,body.profiles.legacy.height*height/148,mode,profile,e.dir>0,nil,w.clock/60,warp,4)
   end
   for i,shadow in ipairs(w.shadows) do
    v.shadows[#v.shadows+1]={x=shadow.x,hp=shadow.hp,max=shadow.maxhp,id=shadow.id}
