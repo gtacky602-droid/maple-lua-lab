@@ -116,7 +116,7 @@ async function fightAndReport(earned){
  assert.deepEqual([scene.key,scene.state],['oasisHeart','ready']);
  const opening=await frame();
  assert.deepEqual(opening.weeklyBoss.phaseHp.map(v=>v.max),[560,1020]);
- assert.equal(opening.draws[0].source,'apep-dark-idle-source-v1.png');
+ assert.equal(opening.draws[0].source,'apep-weekly-dark-source-v1.png');
  await page.locator('.game').screenshot({path:prefix+'-dark.png'});
  if(releaseOpening)await releaseOpening();
  await canvas.click();
@@ -242,7 +242,7 @@ async function fightAndReport(earned){
  await wait(()=>window.lab.frame.paused);
  const dome=await frame();
  assert.equal(dome.weeklyBoss.apep.domes.filter(d=>d.open).length,3);
- assert.equal(dome.draws[0].source,'apep-prime-idle-source-v1.png');
+ assert.equal(dome.draws[0].source,'apep-weekly-prime-source-v1.png');
  const pulse=dome.weeklyBoss.apep.finalPulse;
  assert.equal(pulse.protected,!outside);
  assert.equal(pulse.damage,outside?54:0);
