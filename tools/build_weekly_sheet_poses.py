@@ -95,6 +95,24 @@ BOSSES = {
         # The crimson cape and wine-red lining must survive the key.
         key='connected',
     ),
+    'raiden': dict(
+        idle='raiden-weekly-normal-sprites-v1.json',
+        grid=(3, 2),
+        # Order-33 sheet, normal form with the polearm drawn in.  turn and lower face right, the
+        # others left; weekly-raiden.lua mirrors per pose so the face always looks forward.
+        poses=['glaive-ready', 'glaive-sweep', 'glaive-turn', 'glaive-spin', 'glaive-final', 'glaive-lower'],
+        # The upright lowered-blade stance stands like the idle (hair top to sole, blade below).
+        reference=['glaive-lower'],
+        airborne=[],
+        accents=[],
+        key='connected',
+        # The blade's violet shading lies within 90 of #FF00FF; the sheet background itself stays
+        # within 17, so a tighter core keeps the blade whole.
+        core=40,
+        # weekly-raiden.lua walks the normal form within x 98..862 and draws it at artHeight 126 for
+        # the 112 px idle grid; the horizontal blade of the sweep must stay on screen from there.
+        reachFit=dict(minX=98, maxX=862, margin=2, drawPerLegacy=126 / 112),
+    ),
 }
 
 
@@ -102,7 +120,7 @@ def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
-def key_sheet(sheet, mode='global', speck=None):
+def key_sheet(sheet, mode='global', speck=None, core_distance=CORE):
     rgb = np.asarray(Image.open(sheet).convert('RGB')).astype(int)
     r, g, b = rgb[..., 0], rgb[..., 1], rgb[..., 2]
     magenta = np.minimum(r, b) - g
@@ -115,7 +133,7 @@ def key_sheet(sheet, mode='global', speck=None):
         # where R and B stay balanced like the magenta they mix with.
         corners = np.array([rgb[0, 0], rgb[0, -1], rgb[-1, 0], rgb[-1, -1]])
         bg = np.median(corners, axis=0)
-        core = np.sqrt(((rgb - bg) ** 2).sum(-1)) < CORE
+        core = np.sqrt(((rgb - bg) ** 2).sum(-1)) < core_distance
         rim = ndimage.binary_dilation(core, structure=np.ones((3, 3)), iterations=EDGE) & ~core
         fg = ~(core | (rim & (magenta > BACKGROUND) & (np.abs(r - b) < BALANCE)))
         speck = speck or 16
@@ -141,6 +159,7 @@ def key_sheet(sheet, mode='global', speck=None):
         opaquePixelsAboveBackground=int(((after > BACKGROUND) & keep & balanced).sum()),
         droppedSpecks=int(sum(1 for s in sizes if s < speck)),
         mode=mode,
+        **({"coreDistance": core_distance} if core_distance != CORE else {}),
     )
     return Image.fromarray(rgba, 'RGBA'), keep, stats
 
@@ -172,7 +191,7 @@ def body_height(idle):
 
 def measure(boss, sheet):
     cfg = BOSSES[boss]
-    keyed, mask, stats = key_sheet(sheet, cfg.get('key', 'global'), cfg.get('speck'))
+    keyed, mask, stats = key_sheet(sheet, cfg.get('key', 'global'), cfg.get('speck'), cfg.get('core', CORE))
     name = f'{boss}-weekly-poses-source-v1.png'
     keyed.save(ASSETS / name, optimize=True)
     cols, rows = cfg['grid']
@@ -218,18 +237,8 @@ def measure(boss, sheet):
         reference = [floors[cells[p]['row']] - cells[p]['top'] for p in cfg['reference']]
         sheet_body = sum(reference) / len(reference)
         scale = idle['bodyDisplayPx'] / sheet_body
-    fit = cfg.get('fit')
-    if fit:
-        # The arena draws legacy*drawPerLegacy px above floorY.  Shrink every pose by one factor so the
-        # tallest one (leaf tips included) stays margin px inside the top of the 540 px view.
-        tallest = max(floors[c['row']] - c['top'] for c in cells.values())
-        room = (fit['floorY'] - fit['margin']) / fit['drawPerLegacy']
-        fit = dict(fit, matchedScale=scale, factor=min(1, room / (tallest * scale)))
-        scale *= fit['factor']
-    poses = {}
     for pose, c in cells.items():
-        floor = floors[c['row']]
-        x0, y0, w, h = c['cell']
+        x0, w = c['cell'][0], c['cell'][2]
         # Horizontal anchor: midpoint of the lowest 3.5 percent of the figure (the support feet).
         band = max(2, round((c['bottom'] - c['top']) * .035))
         ys, xs = np.nonzero(mask[c['bottom'] - band:c['bottom'], x0:x0 + w])
@@ -238,6 +247,29 @@ def measure(boss, sheet):
             # A lone trailing foot is not a support point; keep the figure's middle over the anchor.
             foot = (c['left'] + c['right']) / 2 - x0
         c['foot'] = foot
+    fit = cfg.get('fit')
+    if fit:
+        # The arena draws legacy*drawPerLegacy px above floorY.  Shrink every pose by one factor so the
+        # tallest one (leaf tips included) stays margin px inside the top of the 540 px view.
+        tallest = max(floors[c['row']] - c['top'] for c in cells.values())
+        room = (fit['floorY'] - fit['margin']) / fit['drawPerLegacy']
+        fit = dict(fit, matchedScale=scale, factor=min(1, room / (tallest * scale)))
+        scale *= fit['factor']
+    reach = cfg.get('reachFit')
+    if reach:
+        # Walking range [minX, maxX] and drawn at legacy*drawPerLegacy.  Shrink every pose by one factor
+        # so the farthest blade tip, on either side and in either facing, stays margin px on screen.
+        far = max(max(c['right'] - c['cell'][0] - c['foot'], c['cell'][0] + c['foot'] - c['left'])
+                  for c in cells.values())
+        room = min(reach['minX'], 960 - reach['maxX']) - reach['margin']
+        reach = dict(reach, farthestSheetPx=float(far), matchedScale=scale,
+                     factor=min(1, room / (far * scale * reach['drawPerLegacy'])))
+        scale *= reach['factor']
+    poses = {}
+    for pose, c in cells.items():
+        floor = floors[c['row']]
+        x0, y0, w, h = c['cell']
+        foot = c['foot']
         box_h = floor - c['top']
         target = box_h * scale
         legacy = round(target)
@@ -259,7 +291,7 @@ def measure(boss, sheet):
                  key=dict(backgroundMagenta=BACKGROUND, spillLimit=SPILL, edgeWidth=EDGE, **stats),
                  idle=idle, floors={str(k): v for k, v in sorted(floors.items())},
                  referencePoses=cfg['reference'], referenceMetric=cfg.get('metric', 'height'), sheetBodyPx=sheet_body,
-                 fit=fit, displayPerSheetPx=scale,
+                 fit=fit, **({'reachFit': reach} if reach else {}), displayPerSheetPx=scale,
                  poses=poses)
     if cfg.get('staff'):
         audit['staff'] = staff_source(boss)
