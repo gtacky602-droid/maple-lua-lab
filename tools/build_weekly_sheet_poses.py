@@ -165,6 +165,34 @@ BOSSES = {
         # idle grid; the blade held out in front must stay on screen from there.
         reachFit=dict(minX=82, maxX=878, margin=2, drawPerLegacy=112 / 112),
     ),
+    'knave-double': dict(
+        idle='knave-weekly-double-sprites-v1.json',
+        grid=(4, 2),
+        # Order-38 sheet, double-scythe form (WK11 from t96 and every P2 card).  The wings are part of
+        # every cell, as in the idle.  Every cell faces right like the idle and every swing reaches to
+        # the facing side.  dual-open has both hands empty (the blades are in flight); dual-kick is a
+        # flying kick without the scythes; dual-raise holds both scythes up in the air.
+        poses=['dual-ready', 'dual-right', 'dual-left', 'dual-cross', 'dual-finish', 'dual-open', 'dual-kick',
+               'dual-raise'],
+        # The idle is the same standing figure with both scythes and wings open; scale hair top to sole
+        # like the single form (the wing tips are drawn a little differently).
+        reference=['dual-ready'],
+        metric='hair',
+        hairTop=dict(idle=[440, 180, 860, 420], sheet={'dual-ready': [140, 70, 300, 150]}),
+        # dual-finish stands on its back shoe only (x 54..107, sole 840; the front foot is behind the
+        # blades, whose tips dip 18 px under the sole).  Its pivot is put 84 px ahead of that shoe, the
+        # mean back-shoe-to-pivot distance of the two lunging sweeps (dual-right 80, dual-left 88.5).
+        # dual-kick is drawn in the air: it keeps the row's sole line (840) and the middle of its box.
+        soles={'dual-finish': [840, 54, 275], 'dual-kick': [840, 910, 1238]},
+        airborne=['dual-raise'],
+        accents=[],
+        # The crimson scythes, wings and coat lining must survive the key.
+        key='connected',
+        fitColumns=True,
+        # weekly-knave.lua keeps the body within x 82..878 and draws the double form at its 136 px legacy
+        # height; the blades held out in front must stay on screen from there.
+        reachFit=dict(minX=82, maxX=878, margin=2, drawPerLegacy=136 / 136),
+    ),
 }
 
 
