@@ -524,10 +524,13 @@ return function(C)
    f.draws[#f.draws+1]={kind='rect',x=x-s.camera,y=y,w=width,h=height,color=color,opacity=opacity}
   end
  end
+ -- (x,y) is the centre of the sigil orb the pose holds. The sheet draws the orb, so the
+ -- code draws no hilt over it: the first blade step is centred 20 px out along the blade,
+ -- on the orb's outer point, so the eye in the middle of the orb stays visible.
  local function blade(rect,x,y,dir,lift,color,shade,length)
-  rect(x-10,y-5,20,11,shade);rect(x-3,y-7,7,15,color)
+  local gap=20/math.sqrt(25+16*lift*lift)-1
   for n=1,length do
-   local a,b=x+dir*n*5,y-lift*n*4
+   local a,b=x+dir*(n+gap)*5,y-lift*(n+gap)*4
    local width=n<3 and 9 or n<length-2 and 13 or (length-n)*4+3
    rect(a-4,b-width/2,9,width,shade)
    rect(a-3,b-width/2,7,3,color)
@@ -649,7 +652,7 @@ return function(C)
  end
  -- Body pose for each card stage (LORD_OF_ERODED_PRIMAL_FIRE.md sections 5 and 6). An entry
  -- starts at its tick; from the card's recovery the body returns to the flame-sword stance.
- -- Only the body picture changes: hit timing, zones and the swords and wings stay as they were.
+ -- Hit timing and zones do not change with the pose; the swords follow the pose's sigil orbs.
  local poseSteps={
   WG01={{0,'raise'},{42,'spread'}},
   WG02={{0,'raise'},{108,'swing'}},
@@ -669,6 +672,27 @@ return function(C)
   WG16={{0,'swallow'}},
   WG17={{0,'collapse'},{540,'rise'}},
  }
+ -- Centres of the orange (left hand) and violet (right hand) sigil orbs in each pose cell of
+ -- the 12-pose sheet, in sheet pixels (tools/build_primal_weekly_art.py, 362 px cells, coil
+ -- bottom pinned at cell point 196,334). The swords are held at these orbs.
+ local handAnchors={
+  ready={70.6,125.8,249.4,201.3},swing={52.9,184.7,299.5,176.5},raise={77.8,95.3,285.5,131.5},
+  thrust={29.3,170.8,302.4,180.8},spread={57.6,159.4,305.5,161.4},cross={100.8,156.2,188.5,171.2},
+  wings={41.4,165.5,320.3,166.4},mist={80.6,158.7,275.6,166.4},join={136.3,168,180.9,169.3},
+  swallow={71.3,130.8,273.6,181},collapse={45.5,282.9,223.1,276.8},rise={75.4,161.4,274.6,182.4},
+ }
+ C.primalHandAnchors=handAnchors
+ -- Screen point of one hand of `pose` drawn by drawBracedBoss at (x,y) with box height h:
+ -- the same pixel scale, pivot and lean/dip shear as the body picture.
+ function C.primalHand(pose,side,x,y,h,lean,dip)
+  local art=C.primalWeeklyArt[pose]
+  local hand=handAnchors[pose]
+  local scale=h/art.box[4]
+  local i=side<0 and 1 or 3
+  local dx,dy=(hand[i]-196)*scale,(hand[i+1]-334)*scale
+  local sx,sy=C.stygianGrip(lean,dip,h,-dy)
+  return x+dx+sx,y+dy+sy
+ end
  function C.primalBodyPose(c)
   local steps=c and poseSteps[c.key]
   if not steps or (c.key~='WG17' and c.t>=c.move.recovery) then return 'ready' end
@@ -713,7 +737,8 @@ return function(C)
   local art=C.primalWeeklyArt.idle
   -- All twelve poses share the sheet's coil bottom and pixel scale, so each is drawn at
   -- its own box height relative to the flame-sword stance and is not squashed by the slump.
-  local body=C.primalWeeklyArt[C.primalBodyPose(c)]
+  local pose=C.primalBodyPose(c)
+  local body=C.primalWeeklyArt[pose]
   local bodyHeight=(spec.artHeight+breath)*body.box[4]/C.primalWeeklyArt.ready.box[4]
   local opacity=mist and .53 or 1
   local wind,fire,settle=poseBeat(c,0)
@@ -722,14 +747,16 @@ return function(C)
   local dip=15*wind-15*fire+11*settle+14*slump
   wings(rear,art,e.x,e.y,height,w.clock,lift,opacity,c,slump)
   C.drawBracedBoss(back,body,e.x-s.camera,e.y,bodyHeight,mode,profile,lean,dip,opacity)
-  local dx,dy=C.stygianGrip(lean,dip,height,125)
-  blade(rear,e.x-82+dx,e.y-125+36*slump+dy,-1,lift+.54*wind-.77*fire+.18*settle,ember,'#af4f38',13)
+  -- Swords follow the sigil orbs of the pose drawn this tick. They are not attack drawing:
+  -- the hit areas are the zone outlines, orb boxes and ground patches drawn further below.
+  local hx,hy=C.primalHand(pose,-1,e.x,e.y,bodyHeight,lean,dip)
+  blade(rear,hx,hy,-1,lift+.54*wind-.77*fire+.18*settle,ember,'#af4f38',13)
   local grow=c and c.key=='WG08' and clamp(math.floor((c.t-216)/5),0,13) or 0
   if w.form==2 or grow>0 then
    local length=c and c.key=='WG16' and math.max(1,13-math.floor(c.t/7)) or w.form==2 and 13 or grow
    local later,release,returning=poseBeat(c,8)
-   local sx,sy=C.stygianGrip(lean,dip,height,108)
-   blade(rear,e.x+46+sx,e.y-108+32*slump+sy,1,lift+.43*later-.66*release+.17*returning,violet,'#7047b2',length)
+   local vx,vy=C.primalHand(pose,1,e.x,e.y,bodyHeight,lean,dip)
+   blade(rear,vx,vy,1,lift+.43*later-.66*release+.17*returning,violet,'#7047b2',length)
   end
   local trialZones=c and (c.key=='WG14' or c.key=='WG15') and warnings(w,spec,c)
   if trialZones then
