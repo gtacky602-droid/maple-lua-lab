@@ -17,7 +17,9 @@ def stygian_parts(root):
                      for kind in ('coat','battle','strike')} | {'sword':'capitano-ice-sword-sprites-v1.json'},
         'Xbalanque': {kind:facings(f'xbalanque-{kind}-{{side}}-sprites-v1.json')
                       for kind in ('idle','guard','punch')},
-        'Rerir': facings('rerir-idle-{side}-sprites-v1.json'),
+        # Idle plus the seven order-36 key poses (tools/build_stygian_rerir_poses.py).
+        'Rerir': {kind:facings(f'rerir-{kind}-{{side}}-sprites-v1.json')
+                  for kind in ('idle','claw-raise','claw-strike','kick','lunge','spear','slam','orb')},
         'Ronova': facings('ronova-idle-{side}-sprites-v1.json') | {'wings':'ronova-wings-sprites-v1.json'},
         'Farka': {side:layer['body'] for side,layer in farka['facings'].items()} | {'sword':farka['sword']['file']},
     }
