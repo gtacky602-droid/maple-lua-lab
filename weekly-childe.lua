@@ -464,6 +464,40 @@ return function(C)
    rect(x+dir*22-2,y-2,4,5,'#e9fbff')
   end
  end
+ -- Bow key poses from the order-31 sheet (evidence/childe-weekly-pose-audit.json), first form only.
+ -- Each sprite's legacy height is its height when the 100 px idle grid is drawn at 100 px and its
+ -- pivot is the sheet's ground line, so drawHeight*legacy/100 keeps the idle's scale and floor.
+ -- nil keeps the weaponless idle (WC04's water blade, the P1->P2 change after the bow is lowered,
+ -- the second form) or the foul body (third form).
+ local function bowPose(w,c)
+  if w.shift then return w.shift.next==2 and w.shift.tick<36 and 'bow-lower' or nil end
+  if w.form~=1 then return end
+  if not c then return 'bow-ready' end
+  local t,id,windows=c.tick,c.id,c.move.windows
+  if t>=c.recovery then return t-c.recovery<30 and 'bow-lower' or 'bow-ready' end
+  -- Index and age of the latest contact window that has started.
+  local shot,age=0,0
+  for i,win in ipairs(windows) do if t>=win[1] then shot,age=i,t-win[1] end end
+  if id=='WC01' then
+   if t<36 then return 'bow-raise' end
+   if shot==0 then return 'bow-draw' end
+   return (age<12 or shot==#windows) and 'bow-loose' or 'bow-redraw'
+  elseif id=='WC02' then
+   return t<24 and 'bow-raise' or t<54 and 'bow-draw' or 'bow-loose'
+  elseif id=='WC03' then
+   return shot>0 and age<12 and 'bow-loose' or 'bow-lower'
+  elseif id=='WC04' then
+   if t<30 then return 'bow-lower' end
+   return
+  elseif id=='WC05' then
+   return t<24 and 'bow-raise' or t<120 and 'bow-draw' or 'bow-loose'
+  elseif id=='WC06' then
+   if t<120 then return 'bow-raise' end
+   return t<180 and 'bow-redraw' or 'bow-loose'
+  end
+  return 'bow-ready'
+ end
+ controller.bodyPose=bowPose
  function controller.observe(f,s,w,spec,mode,profile)
   local e,c=w.primary,w.cast
   local bed=f.weeklyBoss
@@ -561,16 +595,22 @@ return function(C)
    end
   end
   local lean,dip,pull,release=childePose(w,c)
-  local bodyArt=C.childeWeeklyArt[w.form==3 and 'foul' or 'human']
-  local pose=waterSweepPose(c)
-  if not pose and math.abs(lean)+math.abs(dip)>.05 then
+  local bow=bowPose(w,c)
+  bed.pose=bow or (w.form==3 and 'foul' or 'human')
+  local bodyArt=C.childeWeeklyArt[bed.pose]
+  local height=bow and e.drawHeight*bodyArt.profiles.legacy.height/100 or e.drawHeight
+  -- The sheet poses carry the draw and release themselves, so they are not bent again.
+  local pose=not bow and waterSweepPose(c) or nil
+  if not bow and not pose and math.abs(lean)+math.abs(dip)>.05 then
    pose=function(u,v)
     local x,y=C.stygianGrip(-lean,dip,1,1-v)
     return x-(.5-u)*pull*10*(1-v),y
    end
   end
-  C.drawTallerHumanArt(f,bodyArt,e.x-s.camera,e.y,e.drawHeight,mode,profile,e.dir>0,nil,w.visualTime,pose,3)
-  if w.form==2 then
+  C.drawTallerHumanArt(f,bodyArt,e.x-s.camera,e.y,height,mode,profile,e.dir>0,nil,w.visualTime,pose,3)
+  if bow then
+   -- The water bow is drawn in the sheet pose; the rectangle bow is kept for the foul form only.
+  elseif w.form==2 then
    rect(e.x-34,e.y-82,68,2,'#6b4b99')
    rect(e.x+e.dir*35-11,e.y-57,22,5,'#d9bdff')
    rect(e.x-e.dir*26-10,e.y-51,20,4,'#a889e7')

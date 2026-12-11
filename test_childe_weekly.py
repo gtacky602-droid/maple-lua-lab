@@ -84,7 +84,7 @@ views={}
 for number,key in enumerate(('water','delusion','legacy-form'),1):
     form(s,w,spec,number)
     frame=core.frame(s,'sprite','legacy')
-    pose='foul' if number==3 else 'human'
+    pose=('bow-ready','human','foul')[number-1]
     draws=list(frame.draws.values())
     index=next(i for i,d in enumerate(draws) if d.kind=='boss_sprite' and d.source==core.childeWeeklyArt[pose].source)
     body=draws[index]

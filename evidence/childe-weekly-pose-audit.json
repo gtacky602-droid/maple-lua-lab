@@ -1,0 +1,178 @@
+{
+ "sheet": "childe-sheet.png",
+ "sheetSha256": "a65744ddf851b498bd43939e4caf42c12ece4d3f64bc739aa47c755cd1de7acc",
+ "source": "childe-weekly-poses-source-v1.png",
+ "sourceSha256": "0a07d7899b40285d2ccdc56e43ae967b2d593faa8638ccf6deaf1800e6fd34ab",
+ "key": {
+  "backgroundMagenta": 48,
+  "spillLimit": 12,
+  "edgeWidth": 2,
+  "background": 1221009,
+  "despilledEdgePixels": 13644,
+  "edgePixelsAboveSpill": 0,
+  "opaquePixelsAboveBackground": 52,
+  "droppedSpecks": 1,
+  "mode": "connected"
+ },
+ "idle": {
+  "source": "childe-idle-source-v1.png",
+  "box": [
+   271,
+   2,
+   683,
+   1306
+  ],
+  "bodyTop": 2,
+  "bodyBottom": 1308,
+  "bodySourcePx": 1306,
+  "displayPerSourcePx": 0.07656967840735068,
+  "bodyDisplayPx": 99.99999999999999,
+  "legacyHeight": 100,
+  "anchorX": 0.3411420204978038
+ },
+ "floors": {
+  "0": 487,
+  "1": 999
+ },
+ "referencePoses": [
+  "bow-ready"
+ ],
+ "referenceMetric": "height",
+ "sheetBodyPx": 470.0,
+ "fit": null,
+ "displayPerSheetPx": 0.21276595744680848,
+ "poses": {
+  "bow-ready": {
+   "crop": [
+    0,
+    0,
+    512,
+    512
+   ],
+   "pivot": [
+    257,
+    487
+   ],
+   "height": 100,
+   "sheetBox": [
+    102,
+    17,
+    310,
+    470
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.0
+  },
+  "bow-raise": {
+   "crop": [
+    512,
+    0,
+    512,
+    512
+   ],
+   "pivot": [
+    260,
+    487
+   ],
+   "height": 100,
+   "sheetBox": [
+    602,
+    19,
+    311,
+    468
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00427
+  },
+  "bow-draw": {
+   "crop": [
+    1024,
+    0,
+    512,
+    512
+   ],
+   "pivot": [
+    265,
+    487
+   ],
+   "height": 100,
+   "sheetBox": [
+    1105,
+    19,
+    325,
+    468
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00427
+  },
+  "bow-loose": {
+   "crop": [
+    0,
+    512,
+    512,
+    512
+   ],
+   "pivot": [
+    264,
+    487
+   ],
+   "height": 100,
+   "sheetBox": [
+    80,
+    530,
+    339,
+    469
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00213
+  },
+  "bow-redraw": {
+   "crop": [
+    512,
+    512,
+    512,
+    512
+   ],
+   "pivot": [
+    264,
+    487
+   ],
+   "height": 100,
+   "sheetBox": [
+    593,
+    531,
+    325,
+    468
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00427
+  },
+  "bow-lower": {
+   "crop": [
+    1024,
+    512,
+    512,
+    512
+   ],
+   "pivot": [
+    258,
+    487
+   ],
+   "height": 100,
+   "sheetBox": [
+    1126,
+    529,
+    311,
+    470
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.0
+  }
+ }
+}

@@ -45,7 +45,13 @@
   },
   "childeWeeklyArt": {
     "human": "childe-idle-sprites.json",
-    "foul": "childe-foul-idle-sprites.json"
+    "foul": "childe-foul-idle-sprites.json",
+    "bow-ready": "childe-weekly-bow-ready-sprites-v1.json",
+    "bow-raise": "childe-weekly-bow-raise-sprites-v1.json",
+    "bow-draw": "childe-weekly-bow-draw-sprites-v1.json",
+    "bow-loose": "childe-weekly-bow-loose-sprites-v1.json",
+    "bow-redraw": "childe-weekly-bow-redraw-sprites-v1.json",
+    "bow-lower": "childe-weekly-bow-lower-sprites-v1.json"
   },
   "azhdahaWeeklyArt": {
     "idle": "azhdaha-idle-sprites.json",
