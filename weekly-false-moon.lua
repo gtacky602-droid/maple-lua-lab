@@ -506,11 +506,11 @@ return function(C,M)
   end
   return 0,0,0,0
  end
- -- Key poses from the order-28 sheet (evidence/false-moon-weekly-pose-audit.json). Each sprite's
- -- legacy height is its display height when the idle is drawn at 148 px, and its floor pivot is the
- -- sheet's ground line, so h/148 keeps the scale and the feet of every pose on the idle's floor.
+ -- Key poses from the order-44 sheet (6-head redraw, evidence/false-moon-weekly-pose-audit.json).
+ -- Each sprite's legacy height is its drawn height (the idle's hair top to sole is 116 px, the
+ -- Childe/Signora height) and its floor pivot is the sheet's ground line. Every cell faces right.
  local function bodyPose(w,c)
-  if not c then return 'low' end
+  if not c then return 'idle' end
   local k,t,m=c.key,c.t,c.move
   if k=='WM16' then return t>=m.exposure[1] and t<m.exposure[2] and 'drop' or 'float' end
   if k=='WM14' then return 'float' end
@@ -527,7 +527,7 @@ return function(C,M)
   end
   if k=='WM01' then return t<72 and 'palm' or 'low' end
   if k=='WM11' then return t<90 and 'palm' or 'low' end
-  if k=='WM13' then return t<120 and 'palm' or 'low' end
+  if k=='WM13' then return t<120 and 'spread' or 'low' end
   if k=='WM05' or k=='WM06' then return 'palm' end
   if k=='WM02' or k=='WM03' or k=='WM07' then return 'point' end
   return 'low'
@@ -572,20 +572,24 @@ return function(C,M)
     end
    end
    -- The drop pose now carries the exposure crouch, so the old 12 px shrink is not stacked on it.
-   local height=148
    v.pose=bodyPose(w,c)
    local body=C.falseMoonWeeklyArt[v.pose]
-   -- The staff is the idle's own detached staff, kept at its idle place beside the feet.
-   C.drawTallerHumanArt(back,C.falseMoonWeeklyArt.staff,e.x-s.camera,e.y-hover,height,mode,profile,e.dir>0,nil,w.clock/60,warp,4)
-   C.drawTallerHumanArt(back,body,e.x-s.camera,e.y-hover,body.profiles.legacy.height*height/148,mode,profile,e.dir>0,nil,w.clock/60,warp,4)
+   -- The staff is the old idle's detached staff (drawn facing left). It keeps its place beside the
+   -- feet, scaled with the body from the old idle's 136.88 px to the new idle's 116 px.
+   C.drawTallerHumanArt(back,C.falseMoonWeeklyArt.staff,e.x-s.camera,e.y-hover,148*116/136.88,mode,profile,
+    e.dir>0,nil,w.clock/60,warp,4)
+   C.drawTallerHumanArt(back,body,e.x-s.camera,e.y-hover,body.profiles.legacy.height,mode,profile,e.dir<0,nil,w.clock/60,warp,4)
   end
   for i,shadow in ipairs(w.shadows) do
    v.shadows[#v.shadows+1]={x=shadow.x,hp=shadow.hp,max=shadow.maxhp,id=shadow.id}
    if shadow.hp>0 then
     rear(shadow.x-18,y-3,36,3,M.ice)
-    C.drawTallerHumanArt(back,art,shadow.x-s.camera,y,spec.rift.shadowArt.height,mode,profile,false,spec.rift.shadowArt.opacity,w.clock/60)
+    -- The order-44 idle faces right; the shadows keep facing left as before.
+    C.drawTallerHumanArt(back,art,shadow.x-s.camera,y,spec.rift.shadowArt.height,mode,profile,true,spec.rift.shadowArt.opacity,w.clock/60)
     local glow=({M.ice,M.violet,M.water})[i]
-    rear(shadow.x-5,y-140,10,9,glow);rear(shadow.x-3,y-144,6,17,glow)
+    -- The glow sits 22 px above the shadow's head (it was 140 over the old 118 px shadow).
+    local head=y-spec.rift.shadowArt.height-22
+    rear(shadow.x-5,head,10,9,glow);rear(shadow.x-3,head-4,6,17,glow)
    end
   end
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws);f.draws=back.draws
