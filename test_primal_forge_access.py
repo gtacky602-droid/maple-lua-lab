@@ -26,7 +26,7 @@ def enter(paced):
 def snapshot(trip,w):
     frame=trip.frame()
     draws=list(frame.draws.values())
-    index=next(i for i,d in enumerate(draws) if d.kind=='boss_sprite' and d.source==trip.core.primalWeeklyArt.idle.source)
+    index=next(i for i,d in enumerate(draws) if d.kind=='boss_sprite' and d.source==trip.core.primalWeeklyArt.ready.source)
     body=draws[index]
     blades=[]
     for d in draws[index+1:]:
