@@ -416,32 +416,65 @@ return function(C)
  end
  local labels={available='構え直し',approach='接近中',warning='予兆',active='攻撃中',recover='後隙',
   transform='凶月の羽化',interrupted='赤宴を中断',exposure='反撃の好機'}
- local ease=C.stygianEase
- local function scythePose(c,double,anchor)
-  if not c then return nil,0 end
-  local id=c.key
-  local t=c.t
-  local wind,swing,settle,index=0,0,0,0
-  local stagger=0
-  if id=='WK17' then
-   stagger=ease(t/34)*(1-ease((t-c.move.recovery)/(c.move.total-c.move.recovery)))
-  elseif id=='WK01' or id=='WK02' or id=='WK05' or id=='WK12'
-   or id=='WK10' or id=='WK14' or id=='WK15' then
-   wind,swing,settle,index=C.stygianBeat(t,c.move.windows,c.move.recovery)
+ -- Double-scythe key poses from the order-38 sheet (evidence/knave-double-weekly-pose-audit.json). Each
+ -- sprite's legacy height is its height when the 136 px idle is drawn at 136 px (one 0.78 factor keeps
+ -- the blade held out in front on screen from x 82..878) and its pivot is the shoe line. All cells face
+ -- right like the idle; the second return value mirrors a pose that swings behind the facing.
+ local function doubleStep(id,t,c)
+  if id=='WK05' then
+   -- Knees bend until the jump (72..138), the spinning landing [138,150), then the re-warned reverse
+   -- wing fan [198,204) swings behind (shapes: forward(-c.dir)), so that sweep is drawn mirrored.
+   if t<72 then return 'dual-ready' elseif t<138 then return 'dual-raise' elseif t<156 then return 'dual-finish' end
+   return 'dual-left',true
+  elseif id=='WK11' then
+   -- From t96 (the double form appears): the crossed scythes open to both sides, then ready.
+   return t<132 and 'dual-cross' or 'dual-ready'
+  elseif id=='WK12' then
+   -- Right [84,90), left [120,126), cross [156,162), right [216,222), left [252,258), both down [300,306).
+   return t<84 and 'dual-ready' or t<120 and 'dual-right' or t<156 and 'dual-left' or t<216 and 'dual-cross'
+    or t<252 and 'dual-right' or t<300 and 'dual-left' or 'dual-finish'
+  elseif id=='WK13' then
+   -- Both rings leave at t90 and t150 (spawn ticks) and fly as the code's blades: empty hands from the
+   -- first throw; the forward step and wing kick from t264 carry no scythe either.
+   local throw=c.move.projectiles[1].spawn_ticks[1]
+   return t<throw and 'dual-ready' or t<264 and 'dual-open' or 'dual-kick'
+  elseif id=='WK14' then
+   -- Wings spread, the feast held with crossed scythes; each band [180,192) [288,300) [396,408) is struck down.
+   if t<72 then return 'dual-ready' end
+   for _,win in ipairs(c.move.windows) do if t>=win[1] and t<win[1]+24 then return 'dual-finish' end end
+   return t>=c.move.windows[#c.move.windows][1] and 'dual-finish' or 'dual-cross'
+  elseif id=='WK15' then
+   -- Both scythes to the chest, then held forward while the band burns [180,300).
+   return t<60 and 'dual-ready' or t<180 and 'dual-cross' or 'dual-right'
+  elseif id=='WK16' then
+   -- One arm out per shot: [90,96) right, [162,168) left, [234,240) right.
+   return t<48 and 'dual-ready' or t<162 and 'dual-right' or t<234 and 'dual-left' or 'dual-right'
+  elseif id=='WK17' then
+   -- The interrupted feast: the scythes' arc breaks and the body drops low until the rise.
+   return t<c.move.recovery and 'dual-finish' or 'dual-ready'
+  elseif id=='WK18' then
+   -- Rising with both scythes held up; the scythes leave the hands for the two strikes [150,156) and
+   -- [222,228) on the floor (no blade is drawn in flight for them); the descent and landing
+   -- [330,342) swing both down, a short guard, then the closing wave [402,414).
+   if t<144 then return 'dual-raise' elseif t<162 then return 'dual-open' elseif t<216 then return 'dual-raise'
+   elseif t<234 then return 'dual-open' elseif t<300 then return 'dual-raise' elseif t<348 then return 'dual-finish'
+   elseif t<396 then return 'dual-cross' end
+   return 'dual-finish'
   end
-  if wind+swing+settle+stagger<.001 then return nil,0 end
-  local lead=double and (index%2==0 and -1 or 1) or -1
-  return function(u,v)
-   local above=math.min(1,(1-v)*1.35)
-   local side=u<anchor and -1 or 1
-   local reaches=ease((math.abs(u-anchor)-.12)/.36)*above
-   local leverage=side==lead and 1 or .32
-   local lean=(-8*wind+14*swing-5*settle+10*stagger)*above
-   local rise=8*wind-6*swing+5*settle+8*stagger
-   return lean+side*(15*wind-33*swing+12*settle-17*stagger)*reaches*leverage,
-    rise*above+(-13*wind+19*swing-7*settle+18*stagger)*reaches*leverage
-  end,stagger
+  return 'dual-ready'
  end
+ local doubleHold={WK05=true,WK12=true,WK13=true,WK14=true,WK15=true,WK16=true,WK18=true}
+ local function doublePose(c)
+  if not c then return 'dual-ready' end
+  local id,t,recovery=c.key,c.t,c.move.recovery
+  -- Hold the last strike pose for 30 ticks of RECOVERY, then stand ready.
+  if doubleHold[id] and t>=recovery then
+   if t-recovery<30 then return doubleStep(id,recovery-1,c) end
+   return 'dual-ready'
+  end
+  return doubleStep(id,t,c)
+ end
+ controller.doublePose=doublePose
  -- Single-scythe key poses from the order-34 sheet (evidence/knave-weekly-pose-audit.json). Each
  -- sprite's legacy height is its height when the 112 px idle grid is drawn at 112 px (one 0.94 factor
  -- keeps the blade held out in front on screen from x 82..878) and its pivot is the shoe line, so
@@ -522,13 +555,14 @@ return function(C)
   v.knave=b
   local back={draws={},rectIndex=f.rectIndex,rectBatches=f.rectBatches}
   local double=w.form==2 or c and c.key=='WK11' and c.t>=96
-  local art,pose,height
+  local art,height
+  local mirror=false
   if double then
-   art=C.knaveWeeklyArt.double
-   local stagger
-   pose,stagger=scythePose(c,true,art.anchorX or .5)
-   height=136-13*stagger
-   b.pose='double'
+   -- The sheet pose carries both scythes, the wings and the stance; no warp or kneel shrink on top.
+   b.pose,mirror=doublePose(c)
+   art=C.knaveWeeklyArt[b.pose]
+   -- The 136 px idle is drawn at 136 px, so each pose's legacy height is its drawn height.
+   height=art.profiles.legacy.height
   else
    -- The sheet pose carries the scythe and the stance; no warp or kneel shrink is added on top.
    b.pose=singlePose(c)
@@ -545,7 +579,7 @@ return function(C)
     end
    end
   end
-  C.drawTallerHumanArt(back,art,e.x-s.camera,e.y,height,mode,profile,e.dir<0,nil,w.clock/60,pose,pose and 5 or nil)
+  C.drawTallerHumanArt(back,art,e.x-s.camera,e.y,height,mode,profile,(e.dir<0)~=(mirror or false),nil,w.clock/60)
   table.move(f.draws,1,#f.draws,#back.draws+1,back.draws);f.draws=back.draws
   local hazardLayer={}
   local function fillHazard(x,y,width,height)

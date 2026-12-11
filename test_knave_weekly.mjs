@@ -255,7 +255,7 @@ async function play(){
   const transformCue=await page.locator('#weeklyKnaveHint').textContent();
   assert.ok(transformed.weeklyBoss.knave.transformTicks>0);
   assert.match(transformCue,/凶月の羽化.*戦闘再開まで[\d.]+秒/);
-  const second=await compare('double','knave-weekly-double-source-v1.png',transformed);
+  const second=await compare('double','knave-double-weekly-poses-source-v1.png',transformed);
   await page.setViewportSize({width:390,height:844});
   assert.ok(await page.locator('#weeklyKnave').evaluate(el=>el.scrollWidth<=el.clientWidth&&el.getBoundingClientRect().right<=390));
   await page.setViewportSize({width:1240,height:940});
