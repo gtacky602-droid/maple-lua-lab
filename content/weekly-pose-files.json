@@ -79,12 +79,15 @@
   "raidenWeeklyArt": {
     "armored": "raiden-boss-idle-sprites.json",
     "normal": "raiden-weekly-normal-sprites-v1.json",
+    "glaive-idle": "raiden-weekly-glaive-idle-sprites-v1.json",
     "glaive-ready": "raiden-weekly-glaive-ready-sprites-v1.json",
     "glaive-sweep": "raiden-weekly-glaive-sweep-sprites-v1.json",
     "glaive-turn": "raiden-weekly-glaive-turn-sprites-v1.json",
     "glaive-spin": "raiden-weekly-glaive-spin-sprites-v1.json",
     "glaive-final": "raiden-weekly-glaive-final-sprites-v1.json",
-    "glaive-lower": "raiden-weekly-glaive-lower-sprites-v1.json"
+    "glaive-lower": "raiden-weekly-glaive-lower-sprites-v1.json",
+    "glaive-break": "raiden-weekly-glaive-break-sprites-v1.json",
+    "glaive-rise": "raiden-weekly-glaive-rise-sprites-v1.json"
   },
   "shoukiWeeklyArt": {
     "full": "shouki-idle-sprites.json",
