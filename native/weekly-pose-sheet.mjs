@@ -121,3 +121,34 @@ export function installPoseReference(source, anchor, table, poses) {
   const added=poses.map(p=>`["${p}"]=assert(ctx.${table}.${p})`).join(',');
   return replaceOnce(source,anchor,anchor.slice(0,-2)+','+added+'}\n');
 }
+
+// ---- Stage-save room (R543 on) ----
+
+// Remove whole profile records from one MapleArt script. Each id must be defined there once.
+export function dropProfiles(source, ids) {
+  let s=source;
+  for (const id of ids) {
+    const re=new RegExp(`\\nprofiles\\[${id}\\]=\\{[^\\n]*\\}(?=\\n)`,'g');
+    const found=s.match(re);
+    assert(found && found.length===1,'profile '+id);
+    s=s.replace(re,'');
+  }
+  return s;
+}
+
+// A pose keeps only its h48c32 record: h32c16 points at it, and the h32c16 record is removed.
+export function dropPoseH32(source, table, pose) {
+  const re=new RegExp(`\\n${table}\\.${pose}=makeArt\\((.*)\\{legacy=(-?\\d+),h48c32=(-?\\d+),h32c16=(-?\\d+)\\}\\)`);
+  const m=source.match(re);
+  assert(m && m[2]===m[3] && m[4]!==m[3],table+'.'+pose);
+  const s=source.replace(m[0],`\n${table}.${pose}=makeArt(${m[1]}{legacy=${m[2]},h48c32=${m[2]},h32c16=${m[2]}})`);
+  return dropProfiles(s,[m[4]]);
+}
+
+// MapleInit: art[index] becomes a pose-table entry (the new first frame), for every view that
+// reads it later (gallery pages, arena views); ctx.sourceArt, filled by MapleArt023, is
+// re-pointed as well. The old record's profiles are dropped by the caller.
+export function replaceArtSlot(index, expr) {
+  return `do local old,new=art[${index}],assert(${expr});art[${index}]=new\n`
+    +` for k,v in pairs(ctx.sourceArt or {}) do if v==old then ctx.sourceArt[k]=new end end end\n`;
+}
