@@ -15,14 +15,14 @@ export const RAIDEN_OLD_NORMAL={art:775,profiles:[2311,2312,2313]};
 export function raidenRedrawChunks(lab) {
   const files=Object.fromEntries(RAIDEN_POSES.map(p=>[camel(p),`raiden-weekly-${p}-sprites-v1.json`]));
   files.normal='raiden-weekly-normal-sprites-v1.json';
-  return poseChunks(lab,'raidenRedrawArt',files,-45101,{h32:false});
+  return poseChunks(lab,'raidenRedrawPoseArt',files,-45101,{h32:false});
 }
 
 // MapleInit005: art[775] becomes the new idle, and the boss table gains the nine cells.
 export function installRaidenRedrawReference(source) {
   const anchor='refs[513]={["armored"]=art[774],["normal"]=art[775]}\n';
-  const cells=RAIDEN_POSES.map(p=>`["${p}"]=assert(ctx.raidenRedrawArt.${camel(p)})`).join(',');
-  return replaceOnce(source,anchor,replaceArtSlot(775,'ctx.raidenRedrawArt.normal')
+  const cells=RAIDEN_POSES.map(p=>`["${p}"]=assert(ctx.raidenRedrawPoseArt.${camel(p)})`).join(',');
+  return replaceOnce(source,anchor,replaceArtSlot(775,'ctx.raidenRedrawPoseArt.normal')
     +'refs[513]={["armored"]=art[774],["normal"]=art[775],'+cells+'}\n');
 }
 
