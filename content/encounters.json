@@ -1874,16 +1874,16 @@
       "weeklyEntrance": "扉の対局・再現盤（Lv112）",
       "art_components": [
         {
-          "source": "assets/gate-weekly-king-source-v1.png",
-          "encoding": "assets/gate-weekly-king-sprites-v1.json",
-          "audit": "assets/gate-weekly-generation-v1.json",
-          "status": "Active royal king sprite"
+          "source": "assets/gate-king-weekly-poses-source-v2.png",
+          "encoding": "assets/gate-king-weekly-ready-sprites-v2.json",
+          "audit": "evidence/gate-king-weekly-pose-audit.json",
+          "status": "Active royal king idle (order-55 redraw)"
         },
         {
-          "source": "assets/gate-weekly-queen-source-v1.png",
-          "encoding": "assets/gate-weekly-queen-sprites-v1.json",
-          "audit": "assets/gate-weekly-generation-v1.json",
-          "status": "Active royal queen sprite"
+          "source": "assets/gate-queen-weekly-poses-source-v2.png",
+          "encoding": "assets/gate-queen-weekly-ready-sprites-v2.json",
+          "audit": "evidence/gate-queen-weekly-pose-audit.json",
+          "status": "Active royal queen idle (order-56 redraw)"
         }
       ],
       "art_variants": [

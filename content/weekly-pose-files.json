@@ -172,8 +172,24 @@
     "rise": "primal-weekly-rise-sprites-v1.json"
   },
   "gateWeeklyArt": {
-    "king": "gate-weekly-king-sprites-v1.json",
-    "queen": "gate-weekly-queen-sprites-v1.json"
+    "king-ready": "gate-king-weekly-ready-sprites-v2.json",
+    "king-shoulder": "gate-king-weekly-shoulder-sprites-v2.json",
+    "king-slam": "gate-king-weekly-slam-sprites-v2.json",
+    "king-tackle": "gate-king-weekly-tackle-sprites-v2.json",
+    "king-spin": "gate-king-weekly-spin-sprites-v2.json",
+    "king-leap": "gate-king-weekly-leap-sprites-v2.json",
+    "king-kneel": "gate-king-weekly-kneel-sprites-v2.json",
+    "king-raise": "gate-king-weekly-raise-sprites-v2.json",
+    "king-recover": "gate-king-weekly-recover-sprites-v2.json",
+    "queen-ready": "gate-queen-weekly-ready-sprites-v2.json",
+    "queen-raise": "gate-queen-weekly-raise-sprites-v2.json",
+    "queen-throw": "gate-queen-weekly-throw-sprites-v2.json",
+    "queen-thrust": "gate-queen-weekly-thrust-sprites-v2.json",
+    "queen-ground": "gate-queen-weekly-ground-sprites-v2.json",
+    "queen-spread": "gate-queen-weekly-spread-sprites-v2.json",
+    "queen-collapse": "gate-queen-weekly-collapse-sprites-v2.json",
+    "queen-recover": "gate-queen-weekly-recover-sprites-v2.json",
+    "queen-low": "gate-queen-weekly-low-sprites-v2.json"
   },
   "falseMoonWeeklyArt": {
     "idle": "false-moon-weekly-idle-sprites-v1.json",

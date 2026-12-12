@@ -182,8 +182,8 @@ async function play(){
  await page.keyboard.press('KeyP');
  await wait(()=>window.lab.frame.paused);
  const royal=await frame();
- assert.ok(royal.draws.some(d=>d.source==='gate-weekly-king-source-v1.png'));
- assert.ok(royal.draws.some(d=>d.source==='gate-weekly-queen-source-v1.png'));
+ assert.ok(royal.draws.some(d=>d.source==='gate-king-weekly-poses-source-v2.png'));
+ assert.ok(royal.draws.some(d=>d.source==='gate-queen-weekly-poses-source-v2.png'));
  const png=await capture('png');
  await page.locator('#renderMode').selectOption('rect');
  await page.locator('#packRectArt').uncheck();

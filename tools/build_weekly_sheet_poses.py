@@ -220,6 +220,55 @@ BOSSES = {
         # The second form draws legacy height directly (weekly-knave.lua).
         reachFit=dict(minX=82, maxX=878, margin=2, drawPerLegacy=1, measureOnly=True),
     ),
+    'gate-king': dict(
+        # Order-55 sheet (6-head redraw, 2026-12-12), the royal king of WT09..WT19 (the board pieces keep
+        # their rectangles).  The first cell is the new idle (sword planted) and replaces the old 150 px idle
+        # (gate-weekly-king-*) everywhere.  Every cell faces right; weekly-gate.lua mirrors him facing left.
+        idle=None,
+        version=2,
+        grid=(3, 3),
+        poses=['ready', 'shoulder', 'slam', 'tackle', 'spin', 'leap', 'kneel', 'raise', 'recover'],
+        reference=['ready'],
+        # Crown tip to sole of the new idle is drawn at 120 px, the height of the other redrawn humanoids
+        # (Raiden, False Moon, Heretic, Knave 116; Capitano, Ronova 120; Childe 112; Signora 120).
+        # weekly-gate.lua draws each pose at its legacy height, so legacy px = display px.
+        metric='target',
+        target=dict(drawPx=120, drawPerLegacy=1),
+        ownFloor=True,
+        # The reverse-grip leap is drawn off the ground; it keeps its height above the row's floor.
+        airborne=['leap'],
+        accents=[],
+        # The sheet draws a thin dark floor stroke under every grounded pose: cleared before measuring.
+        groundLine=True,
+        # The crimson cape and its red lining must survive the key.
+        key='connected',
+        # The shouldered and raised blades cross the even row lines.
+        fitCells=True,
+        # The king walks the board within x 53..907 (board edge 13 px in).  measureOnly: the reach past the
+        # screen edge from there is recorded and nothing is shrunk.
+        reachFit=dict(minX=53, maxX=907, margin=2, drawPerLegacy=1, measureOnly=True),
+    ),
+    'gate-queen': dict(
+        # Order-56 sheet (6-head redraw, 2026-12-12), the royal queen.  The first cell is the new idle (staff
+        # planted) and replaces the old 158 px idle (gate-weekly-queen-*).  Every cell faces left; weekly-
+        # gate.lua mirrors her facing right.  throw has the forward hand empty (the spears are in flight).
+        idle=None,
+        version=2,
+        grid=(3, 3),
+        poses=['ready', 'raise', 'throw', 'thrust', 'ground', 'spread', 'collapse', 'recover', 'low'],
+        reference=['ready'],
+        # Crown tip to sole of the new idle: 116 px.
+        metric='target',
+        target=dict(drawPx=116, drawPerLegacy=1),
+        ownFloor=True,
+        airborne=[],
+        accents=[],
+        groundLine=True,
+        key='connected',
+        fitCells=True,
+        # The queen stands at x 568 (WT19 split) to 638 (royal stage, 6.55 board units).
+        reachFit=dict(minX=568, maxX=638, margin=2, drawPerLegacy=1, measureOnly=True),
+    ),
 }
 
 
@@ -323,9 +372,68 @@ def spread_cells(keyed, mask, grid, gap):
     return Image.fromarray(out, 'RGBA'), out_mask
 
 
+def erase_ground_lines(keyed, mask, speck):
+    """Clear the thin dark floor strokes drawn under the feet (wider than the stance, 3-4 px tall).
+
+    A stroke row is a horizontal run of dark opaque pixels at least LINE_RUN px long that
+    - has background under at least 30 percent of it (heel tips may hang below the stroke),
+    - is at most LINE_THICK px of dark tall (30th percentile: a dark shoe may stand on it),
+    - has nothing opaque from LINE_CLEAR px below it down to LINE_DEPTH px (nothing stands under a floor),
+    - sticks out past the figure at one end at least (no opaque pixel two rows above its first or last
+      LINE_END px).
+    The stroke's rows, the antialiased row on top and the two rows under it are cleared over the run; then
+    the pieces cut loose are dropped."""
+    rgba = np.asarray(keyed).copy()
+    rgb = rgba[..., :3].astype(int)
+    dark = mask & (rgb.max(-1) < LINE_DARK)
+    height, width = mask.shape
+    up = np.zeros(mask.shape, int)
+    for y in range(height):
+        up[y] = np.where(dark[y], (up[y - 1] if y else 0) + 1, 0)
+    line = np.zeros(mask.shape, bool)
+    strokes = []
+    for y in range(height - 1):
+        xs = np.flatnonzero(np.diff(np.concatenate([[0], dark[y].astype(int), [0]])))
+        for x0, x1 in zip(xs[::2], xs[1::2]):
+            if x1 - x0 < LINE_RUN or (~mask[y + 1, x0:x1]).mean() < .3:
+                continue
+            thick = int(np.percentile(up[y, x0:x1], 30))
+            if thick > LINE_THICK or mask[y + LINE_CLEAR:y + LINE_DEPTH, x0:x1].any():
+                continue
+            top = y - thick + 1
+            probe = mask[max(0, top - 2)]
+            if probe[x0:x0 + LINE_END].any() and probe[x1 - LINE_END:x1].any():
+                continue
+            strokes.append([int(x0), int(top), int(x1), int(y + 1)])
+            line[max(0, top - 1):y + 3, x0:x1] = True
+    line &= mask
+    erased = int(line.sum())
+    mask = mask & ~line
+    labels, count = ndimage.label(mask, structure=np.ones((3, 3)))
+    sizes = ndimage.sum(mask, labels, range(1, count + 1))
+    # Stroke ends cut loose from the run are a few dozen px; no part of the figures stands apart that small.
+    small = np.isin(labels, [i + 1 for i, s in enumerate(sizes) if s < max(speck, LINE_SPECK)])
+    mask = mask & ~small
+    rgba[~mask, 3] = 0
+    return Image.fromarray(rgba, 'RGBA'), mask, dict(strokes=strokes, pixels=erased, specks=int(small.sum()))
+
+
+# Floor strokes: darker than this in every channel, at least this long, at most this tall, with nothing
+# opaque between LINE_CLEAR and LINE_DEPTH px under them, and sticking out LINE_END px past the figure.
+LINE_DARK = 90
+LINE_RUN = 25
+LINE_THICK = 6
+LINE_CLEAR = 8
+LINE_DEPTH = 40
+LINE_END = 3
+LINE_SPECK = 80
+
+
 def measure(boss, sheet):
     cfg = BOSSES[boss]
     keyed, mask, stats = key_sheet(sheet, cfg.get('key', 'global'), cfg.get('speck'), cfg.get('core', CORE))
+    if cfg.get('groundLine'):
+        keyed, mask, stats['groundLine'] = erase_ground_lines(keyed, mask, cfg.get('speck') or 16)
     if cfg.get('cellGap'):
         keyed, mask = spread_cells(keyed, mask, cfg['grid'], cfg['cellGap'])
         stats['cellGap'] = cfg['cellGap']
@@ -451,7 +559,7 @@ def measure(boss, sheet):
                 tops[p] = int(by0 + rows_[0])
             else:
                 tops[p] = cells[p]['top']
-        reference = [floors[cells[p]['row']] - tops[p] for p in cfg['reference']]
+        reference = [floor_of(p) - tops[p] for p in cfg['reference']]
         sheet_body = sum(reference) / len(reference)
         scale = target['drawPx'] / target['drawPerLegacy'] / sheet_body
         idle = dict(target=target, headTop=tops, headSheetPx=reference)
