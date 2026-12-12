@@ -72,6 +72,7 @@ return function(C,configs,controllers)
   return C.switchWeeklyStoryScene(s,id,spawn)
  end
  local function spawn(s,spec,slot)
+  if C.applyWeeklyTablePhase then C.applyWeeklyTablePhase(spec,slot.mode) end
   local hp=slot.mode and slot.mode.draftHp or spec.hp
   slot.primary={id=spec.entity,weeklyBoss=spec.id,boss=true,custom=true,x=spec.center,y=spec.floorY,
    hp=hp,maxhp=hp,level=spec.level,rewardMora=spec.mora,expRole=spec.expRole,

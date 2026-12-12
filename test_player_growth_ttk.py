@@ -1,0 +1,159 @@
+"""TTK regression for the option-B player curves against the enemy balance table (2026-11-20).
+
+1. Model: tools/player_growth_model.py (standard progression) stays within +-30% of the table's
+   target party DPS for Lv30-200, except the three bands the design doc names (Lv80, 150, 190).
+2. Lua (runtime(table_balance=True)): the curves the model assumes are the ones the game uses
+   (weapon ATK, artifact stats, ordinary HP/ATK/DEF, weekly/stygian HP and phase HP).
+3. Lua TTK: automatic combat (basic attacks, crit off) against one table enemy per band, with the
+   standard-progression ATK. Measured DPS per ATK must match the model's auto coefficients (+-5%).
+"""
+import json
+import math
+import sys
+from pathlib import Path
+
+from experience import LEVELS
+from runtime import ROOT, runtime
+
+sys.path.insert(0, str(ROOT / 'tools'))
+import player_growth_model as model  # noqa: E402
+import table_balance as tb  # noqa: E402
+
+KNOWN_OUTSIDE = {80, 150, 190}
+LUA_BANDS = (20, 40, 60, 80, 100, 120, 140, 160, 180, 200)
+
+
+def check_model():
+    standard = model.rows('standard')
+    outside = {row['level'] for row in standard['bands'] if row['level'] >= 30 and not 0.7 <= row['dpsRatio'] <= 1.3}
+    assert outside == KNOWN_OUTSIDE, outside
+    weekly = {row['mode']: row['seconds'] for row in standard['weekly']}
+    assert 180 <= weekly['入門'] <= 380 and 180 <= weekly['上級'] <= 350 and 180 <= weekly['最上級'] <= 350, weekly
+    assert weekly['標準'] <= 400, weekly
+    for row in standard['stygian']:
+        assert 0.6 <= row['seconds'] / row['target'] <= 1.5, row
+    minimal, maximum = model.rows('minimal'), model.rows('max')
+    for low, mid, high in zip(minimal['bands'], standard['bands'], maximum['bands']):
+        assert low['partyDps'] <= mid['partyDps'] <= high['partyDps'], mid['level']
+    # v0.3 anchor: SW07 base 60,000 at +6 with a Lv160 5-star +16 feather.
+    feather = model.artifact_stat(2, 160, 5, 16)
+    assert feather == 59976
+    assert model.weapon_value(60000, 6) == 132360
+    return dict(standard={row['level']: row['dpsRatio'] for row in standard['bands']}, weekly=weekly,
+                stygian=standard['stygian'])
+
+
+def check_lua_curves(lua, core):
+    state = core.new(12)
+    core.action(state, 'story_start')
+    # weapons.lua reads the configured items; check one owned weapon end to end.
+    state.weapons = lua.table_from({'upgrades': {'SW01': 6}, 'equipped': {}}, recursive=True)
+    assert core.weaponAttack(state, 1) == model.weapon_value(model.GROWTH['weapons']['SW01']['atk'], 6)
+    for slot, lv, rarity, enhance in ((1, 160, 5, 16), (2, 160, 5, 16), (2, 87, 4, 8), (3, 120, 5, 20)):
+        item = lua.table_from(dict(slot=slot, itemLv=lv, rarity=rarity, enhance=enhance, imprintStars=0))
+        assert core.artifactStats(item) == model.artifact_stat(slot, lv, rarity, enhance), (slot, lv)
+    core.grantExp(state, LEVELS[199]['maple_reference_total_exp_to_reach'], 'quest')
+    fields = {}
+    for node in ('liyue-field', 'natlan-east-valley-rocks', 'aurora-ice-cut'):
+        core.enterStoryNode(state, node)
+        for enemy in state.enemies.values():
+            if not enemy.tableBalance:
+                continue
+            base = tb.BASE[enemy.level]
+            hp_mult, atk_mult = (8, 1.5) if (enemy.dailyElite or enemy.expRole == 'elite') else (1, 1.0)
+            assert enemy.maxhp == round(base['通常敵HP'] * hp_mult), (node, enemy.spawnId)
+            assert enemy.defense == base['敵DEF']
+            assert enemy.contactDamage == max(1, math.floor(base['通常敵ATK'] * atk_mult * .9 * 100 / 150))
+            fields.setdefault(node, set()).add((enemy.level, enemy.maxhp, enemy.contactDamage))
+    assert core.formatBig(123456) == '12万' and core.formatBig(123456789) == '1.23億'
+    assert core.formatBig(6026400000) == '60.2億' and core.formatBig(9999) == '9999'
+    return {node: sorted(values) for node, values in fields.items()}
+
+
+def check_boss_specs():
+    weekly = json.loads((ROOT / 'content/weekly-boss-spawns.json').read_text(encoding='utf8'))['weeklyBosses']
+    from experience import resolve_weekly_rewards, resolve_stygian_exp
+    specs = resolve_weekly_rewards(weekly)
+    report = tb.apply_weekly(specs, 18)
+    for row in report:
+        assert row['hp'] == round(tb.BASE[row['level']]['通常敵HP'] * 200)
+        for path, value in row['phase'].items():
+            if isinstance(value, list):
+                assert abs(sum(value) - row['hp']) <= 1, row
+    childe = next(r for r in report if r['id'] == 'boss-29030101' and r['mode'] == 'standard')
+    assert childe['phase']['phaseHp'] == [6500000, 8125000, 11375000], childe  # table 段階別HP
+    for spec in specs:
+        for mode in spec.get('modes', ()):
+            assert mode['attackFactor'] == 1
+    matches = resolve_stygian_exp(json.loads((ROOT / 'content/stygian-matches.json').read_text(encoding='utf8'))['matches'])
+    styg = tb.apply_stygian(matches, 18)
+    rerir = matches['rerir']['modes'][0]
+    assert rerir['hp'] + rerir['secondHp'] == round(tb.BASE[rerir['level']]['通常敵HP'] * 135)
+    return dict(weekly=report, stygian=styg)
+
+
+def measure_auto(lua, core, level, atk_traveler, atk_companion, hp, defense, limit=600):
+    state = core.new(1)
+    state.enemies = lua.table()
+    x = state.actors[1].x + 90
+    enemy = lua.table_from(dict(id=1, x=x, home=x, y=480, hp=hp, maxhp=hp, respawn=1e9, cd=999, warning=0, kind=1,
+                                defense=defense, level=level, expRole='normal'))
+    state.enemies[1] = enemy
+    state.auto = True
+    empty = lua.table()
+    frames = 0
+    while enemy.hp > 0 and frames < limit * 60:
+        for i, atk in ((1, atk_traveler), (2, atk_companion)):
+            actor = state.actors[i]
+            actor.atk, actor.critRate, actor.hp = atk, 0, actor.maxhp
+        enemy.cd = 999
+        core.step(state, 1 / 60, empty)
+        frames += 1
+    return frames / 60, state.hits
+
+
+def check_auto_coefficients(lua, core):
+    measured = {}
+    for key, atk in (('traveler', (10000, 0)), ('companion', (0, 10000))):
+        state = core.new(1)
+        state.enemies = lua.table()
+        x = state.actors[1].x + 90
+        enemy = lua.table_from(dict(id=1, x=x, home=x, y=480, hp=10 ** 13, maxhp=10 ** 13, respawn=1e9, cd=999,
+                                    warning=0, kind=1, defense=5, level=1, expRole='normal'))
+        state.enemies[1] = enemy
+        state.auto = True
+        empty = lua.table()
+        for _ in range(3600):
+            for i, value in ((1, atk[0]), (2, atk[1])):
+                state.actors[i].atk, state.actors[i].critRate, state.actors[i].hp = value, 0, state.actors[i].maxhp
+            enemy.cd, enemy.hp = 999, 10 ** 13
+            core.step(state, 1 / 60, empty)
+        measured[key] = state.damage / 60 / 10000 * 105 / 100
+    model_values = model.GROWTH['dpsModel']
+    assert abs(measured['traveler'] / model_values['travelerAutoPerAtk'] - 1) < .05, measured
+    assert abs(measured['companion'] / model_values['companionAutoPerAtk'] - 1) < .05, measured
+    return {k: round(v, 3) for k, v in measured.items()}
+
+
+if __name__ == '__main__':
+    result = dict(model=check_model())
+    lua, core = runtime(table_balance=True)
+    result['luaFields'] = check_lua_curves(lua, core)
+    result['bosses'] = check_boss_specs()
+    result['autoCoefficients'] = check_auto_coefficients(lua, core)
+    rows = []
+    for level in LUA_BANDS:
+        base = tb.BASE[level]
+        gear = model.gear(level, 'standard')
+        seconds, hits = measure_auto(lua, core, level, gear['atk'], gear['companionAtk'], base['通常敵HP'], base['敵DEF'])
+        rows.append(dict(level=level, atk=gear['atk'], hp=base['通常敵HP'], autoSeconds=round(seconds, 3), hits=hits,
+                         modelStandardSeconds=model.rows('standard')['bands'][model.BANDS.index(level)]['ttk']['ordinary']))
+        assert seconds < 30, rows[-1]
+    result['luaOrdinaryTtk'] = rows
+    out = ROOT / 'work/player-growth-ttk.json'
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(json.dumps(result, ensure_ascii=False, indent=1) + '\n', encoding='utf8')
+    print(json.dumps(dict(model=result['model']['standard'], auto=result['autoCoefficients'],
+                          ordinary=[(r['level'], r['autoSeconds'], r['hits'], r['modelStandardSeconds']) for r in rows]),
+                     ensure_ascii=False))
+    print('Player growth TTK: model bands, Lua curves, boss HP and automatic-combat TTK pass.')

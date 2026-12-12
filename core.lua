@@ -21,9 +21,21 @@ local function event(s,kind,a,e,n,skill)
  s.events[#s.events+1]={seq=s.seq,t=s.t,kind=kind,actor=a or 0,target=e or 0,value=n or 0,skill=skill}
  if #s.events>240 then table.remove(s.events,1) end
 end
+-- 1万 and above read as 万/億 (e.g. 12.3万, 4567万, 1.25億, 60億).
+function C.formatBig(n)
+ if type(n)~='number' then return tostring(n) end
+ local sign=n<0 and '-' or '';n=abs(n)
+ local function trim(text) return (text:gsub('%.?0+$','')) end
+ if n<10000 then return sign..tostring(floor(n)) end
+ if n<100000 then return sign..trim(string.format('%.1f',floor(n/1000)/10))..'万' end
+ if n<100000000 then return sign..floor(n/10000)..'万' end
+ if n<1000000000 then return sign..trim(string.format('%.2f',floor(n/1000000)/100))..'億' end
+ if n<10000000000 then return sign..trim(string.format('%.1f',floor(n/10000000)/10))..'億' end
+ return sign..floor(n/100000000)..'億'
+end
 local function number(s,e,n,color)
  if #s.numbers>=80 then table.remove(s.numbers,1) end
- s.numbers[#s.numbers+1]={x=e.x+(s.hits%5)*8,y=e.y-45-(s.hits%4)*15,text=tostring(n),life=.8,color=color}
+ s.numbers[#s.numbers+1]={x=e.x+(s.hits%5)*8,y=e.y-45-(s.hits%4)*15,text=C.formatBig(n),life=.8,color=color}
 end
 function C.damageActor(s,a,amount,source,blockable,telegraphed,skill)
  if s.paused or a.hp<=0 or a.inv>0 or amount<=0 then return 0 end
@@ -134,7 +146,7 @@ local function hit(s,a,e,mult,color,element)
  n=min(n,max(0,e.hp-(e.minhp or 0)))
  if n<=0 then return false end
  local remaining=max(e.minhp or 0,e.hp-n);s.hits=s.hits+1;s.damage=s.damage+n
- if not e.underground then number(s,e,critical and (tostring(n)..'!') or n,color) end
+ if not e.underground then number(s,e,critical and (C.formatBig(n)..'!') or n,color) end
  event(s,'hit',a.id,e.id,n,a.key);s.events[#s.events].element=element;s.events[#s.events].critical=not not critical;s.events[#s.events].reaction=a.reaction or false
  local actual=(e.spawnId or e.growthEvidence) and not e.noRewards
  if actual and (a.growthAI or s.growthAIActor==a.id) and C.noteGrowth then C.noteGrowth(s,'ai-hit') end

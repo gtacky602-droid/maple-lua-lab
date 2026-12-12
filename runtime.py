@@ -74,7 +74,11 @@ def field_art(lua, prefix, poses, *, idle=None, idle_anchor=None, variants=None,
     return loader(read, asset_entries, prepare_grid)
 
 
-def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=False, hunt_pace_trial=None):
+def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=False, hunt_pace_trial=None,
+            table_balance=False):
+    """table_balance applies the enemy balance table and the option-B player curves (table_balance.py)."""
+    if table_balance and draft_balance:
+        raise ValueError('table_balance replaces the provisional draft balance')
     draft_balance = draft_balance or draft_field_moves
     lua = LuaRuntime(unpack_returned_tuples=True)
     core = lua.execute((ROOT / 'core.lua').read_text(encoding='utf-8'))
@@ -132,6 +136,9 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
         balance = json.loads((ROOT/'content/field-balance-draft.json').read_text(encoding='utf8'))
         for weapon in weapons['items']:
             weapon['atk'] = balance['weaponAttack'].get(weapon['id'], weapon['atk'])
+    if table_balance:
+        import table_balance as tb
+        tb.apply_weapons(weapons)
     quests = {quest['id']: quest for quest in story_data['quests']}
     for quest in quests.values():
         if quest['hub'] in suspended_nodes or quest.get('target') in suspended_nodes:
@@ -192,6 +199,9 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
                 spec['moves'].append(spec.pop('coolingMove'))
             for move in spec['moves']:
                 move.update(overrides.get(move['id'], {}))
+    if table_balance:
+        tb_reference = tb._reference_hit(field_specs)
+        tb.apply_field(field_specs)
     weekly_specs=resolve_weekly_rewards(json.loads((ROOT/'content/weekly-boss-spawns.json').read_text(encoding='utf8'))['weeklyBosses'])
     if draft_balance:
         for spec in weekly_specs:
@@ -199,6 +209,8 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
             for mode in spec.get('modes', ()):
                 if mode['id'] in hp_by_mode:
                     mode['draftHp'] = hp_by_mode[mode['id']]
+    if table_balance:
+        tb.apply_weekly(weekly_specs, tb_reference)
     story_data['bossNodes']={
         target:spec['node'] for spec in field_specs+weekly_specs
         for target in (spec['id'],spec.get('storyChallenge')) if target}
@@ -209,6 +221,8 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
                 if mode['id'] in hp_by_mode:
                     mode['hp'] = hp_by_mode[mode['id']]
                     mode['draftHp'] = True
+    if table_balance:
+        tb.apply_stygian(stygian, tb_reference)
     stygian_timing=json.loads((ROOT/'docs/stygian-motion-v1/MANIFEST.json').read_text(encoding='utf8'))
     for scripted_match in ('farka','rerir','ronova'):
         stygian[scripted_match]['cards']={
@@ -568,6 +582,10 @@ def runtime(*, draft_balance=False, draft_field_boss_hp=True, draft_field_moves=
     lua.execute((ROOT/'weapons.lua').read_text(encoding='utf8'))(core,lua.table_from(weapons,recursive=True))
     if draft_balance:
         lua.execute((ROOT/'field-balance.lua').read_text(encoding='utf8'))(core,lua.table_from(balance,recursive=True))
+    if table_balance:
+        settings = tb.config()
+        settings['fieldNodes'] = {spec['node']: spec['tableAtkScale'] for spec in field_specs if spec.get('node')}
+        lua.execute((ROOT/'table-balance.lua').read_text(encoding='utf8'))(core,lua.table_from(settings,recursive=True))
     if hunt_pace_trial is not None:
         if hunt_pace_trial not in HUNT_PACE_TRIALS:
             raise ValueError('Invalid hunt pace trial')

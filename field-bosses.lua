@@ -605,7 +605,7 @@ return function(C,configs,controllers)
     local slot={generation=saved.generation}
     local hp,previousMax=saved.hp,saved.maxHp or spec.baseHp or spec.hp
     if hp>0 and previousMax~=spec.hp then
-     hp=hp==previousMax and spec.hp or math.max(1,math.min(spec.hp-1,math.floor(hp*spec.hp/previousMax+.5)))
+     hp=hp==previousMax and spec.hp or math.max(1,math.min(spec.hp-1,math.floor(hp/previousMax*spec.hp+.5)))
     end
     spawn(slot,spec,hp)
     if saved.elapsedTicks then slot.entryAt=s.t-saved.elapsedTicks/60 end

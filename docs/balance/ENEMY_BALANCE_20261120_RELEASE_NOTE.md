@@ -41,3 +41,6 @@ The user explicitly approved GitHub/Sites publication. The entire local attachme
 件数: enemy_variants 1,126 / attack_components 4,091 / level_baselines 200 / progression 12、敵ID 1,063種類。
 上の「全件JSON/CSVをGitHubへコミットした状態ではない」は、この追記の時点で解消した（CSVは同じ内容なのでコミットしていない）。
 状態は変わらず**設計案 / 幻境実機未検証 / 戦闘Lua未変更**。ネイティブGIL（MAPLE_R555時点）とSitesにはまだ反映していない。
+
+## 2026-12-12 追記: B案（プレイヤー成長を表に合わせる）
+[PLAYER_GROWTH_OPTION_B_20261212.md](PLAYER_GROWTH_OPTION_B_20261212.md) にプレイヤー曲線、討伐時間の表、ラボへの反映（`runtime(table_balance=True)`、選んだときだけ有効）を記録した。状態は**ラボ計算のみ / 幻境実機未検証**。
