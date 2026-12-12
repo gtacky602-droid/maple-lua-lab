@@ -52,20 +52,34 @@ return function(C,config)
   return enemyHitDamage(s,a,e,mult,element,resist)
  end
 
- -- Weekly per-phase HP: the spec fields are rewritten for the mode that is being spawned.
+ -- Weekly per-phase HP: the spec fields are rewritten for the mode that is being spawned, and
+ -- put back (lab values) for a story challenge without a ranked mode.
+ local function locate(spec,path)
+  local dot=path:find('.',1,true)
+  if dot then return spec[path:sub(1,dot-1)],path:sub(dot+1) end
+  return spec,path
+ end
+ local function copy(value)
+  if type(value)~='table' then return value end
+  local out={}
+  for i,v in ipairs(value) do out[i]=v end
+  return out
+ end
  function C.applyWeeklyTablePhase(spec,mode)
-  if not mode or not mode.tableHp then return end
-  spec.labHp=spec.labHp or spec.hp
-  spec.hp=mode.draftHp
-  for path,value in pairs(mode.tablePhase or {}) do
-   local node,key=spec,path
-   local dot=path:find('%.')
-   if dot then node,key=spec[path:sub(1,dot-1)],path:sub(dot+1) end
-   if type(value)=='table' then
-    local copy={}
-    for i,v in ipairs(value) do copy[i]=v end
-    node[key]=copy
-   else node[key]=value end
+  local original=spec.tableOriginal
+  if not original then
+   original={hp=spec.hp,fields={}}
+   for _,path in ipairs(config.phase[spec.controller] or {}) do
+    local node,key=locate(spec,path)
+    if node then original.fields[path]=copy(node[key]) end
+   end
+   spec.tableOriginal=original
+  end
+  local active=mode and mode.tableHp
+  spec.hp=active and mode.draftHp or original.hp
+  for path,value in pairs(original.fields) do
+   local node,key=locate(spec,path)
+   if node then node[key]=copy(active and mode.tablePhase[path] or value) end
   end
  end
 

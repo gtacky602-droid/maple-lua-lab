@@ -96,6 +96,7 @@ def config():
         'elite': list(CATEGORY['elite']),
         'contactMult': ORDINARY_CONTACT_MULT,
         'playerDef': PLAYER_DEF,
+        'phase': {key: list(value) for key, value in WEEKLY_PHASE_FIELDS.items()},
     }
 
 
