@@ -638,11 +638,12 @@ return function(C,M)
   end
   return e.x,e.y,0
  end
- -- Royal key poses from the order-55 (king) and order-56 (queen) 6-head redraw sheets
+ -- Royal key poses from the order-57 (king) and order-58 (queen) game-shape redraw sheets: a round king
+ -- with a white belly and a slim queen in a long flared dress
  -- (evidence/gate-king-weekly-pose-audit.json, evidence/gate-queen-weekly-pose-audit.json). The first
  -- cell of each sheet is the idle. Each sprite's legacy height is its height at the idle's display scale
- -- (crown tip to sole: king 120 px, queen 116 px) and its pivot is the sole line, so drawing at that
- -- height keeps one scale and floor. The king's cells face
+ -- (crown tip to sole: king 136 px, queen 180 px, against the 88 px traveler) and its pivot is the sole
+ -- line (the queen's hem), so drawing at that height keeps one scale and floor. The king's cells face
  -- right and the queen's face left, like their idles. GAME_BEFORE_THE_GATE.md WT09..WT19.
  local function side(from,to,fallback)
   return to>from and 1 or to<from and -1 or fallback
