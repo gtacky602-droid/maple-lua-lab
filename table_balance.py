@@ -11,6 +11,8 @@ import json
 from pathlib import Path
 from statistics import mean, median
 
+import enemy_master as em
+
 ROOT = Path(__file__).resolve().parent
 TABLE = json.loads((ROOT / 'content/balance/enemy-balance-20261120.json').read_text(encoding='utf8'))
 GROWTH = json.loads((ROOT / 'content/balance/player-growth-20261212.json').read_text(encoding='utf8'))
@@ -98,6 +100,9 @@ def config():
         'contactMult': ORDINARY_CONTACT_MULT,
         'playerDef': PLAYER_DEF,
         'phase': {key: list(value) for key, value in WEEKLY_PHASE_FIELDS.items()},
+        'ordinary': em.ordinary_classes(json.loads((ROOT / 'content/enemy-spawns.json').read_text(encoding='utf-8-sig'))['nodes']),
+        'classes': em.CLASS_SETTINGS,
+        'mora': em.MORA,
     }
 
 
@@ -113,14 +118,19 @@ def _reference_hit(field_specs):
 
 
 def apply_field(field_specs):
+    """Field bosses and local legends at their table row (enemy_master.field_entry)."""
     reference = _reference_hit(field_specs)
     report = []
     for spec in field_specs:
+        entry = em.field_entry(spec)
         category = 'legend' if spec['id'].startswith('legend-') else 'fieldBoss'
-        hp_mult, atk_mult = CATEGORY[category]
-        lv = level(spec.get('level'))
+        lv = entry['level']
+        spec['labLevel'] = spec['level']
+        spec['level'] = lv
         spec['baseHp'] = spec['hp']
-        spec['hp'] = hp_at(lv, hp_mult)
+        spec['hp'] = entry['hp']
+        spec['mora'] = entry['mora']
+        spec['tableXp'] = entry['xp']
         ratio = spec['hp'] / spec['baseHp']
         scaled = FIELD_PROPORTIONAL.get(spec.get('controller'))
         if scaled and scaled[0] in spec:
@@ -131,52 +141,86 @@ def apply_field(field_specs):
         skill = _table_skill_mean({spec['name']}) or 1.0
         lab = _lab_hits(spec)
         lab_mean = mean(lab) if lab else reference
-        spec['tableAtkScale'] = hit_at(lv, atk_mult, skill) / lab_mean
+        spec['tableAtkScale'] = hit_at(lv, entry['atkMult'], skill) / lab_mean
         spec['tableDefense'] = BASE[lv]['敵DEF']
-        report.append(dict(id=spec['id'], category=category, level=lv, hp=spec['hp'], atkScale=round(spec['tableAtkScale'], 3)))
+        report.append(dict(id=spec['id'], category=category, level=lv, hp=spec['hp'], mora=spec['mora'], xp=spec['tableXp'],
+                           atkScale=round(spec['tableAtkScale'], 3)))
     return report
 
 
+def _phase(spec, fields, total):
+    ratio = total / spec['hp']
+    phase = {}
+    for path in fields:
+        node, key = _get(spec, path)
+        value = node.get(key)
+        if isinstance(value, list):
+            parts = [int(round(v * ratio)) for v in value]
+            parts[-1] += int(round(sum(value) * ratio)) - sum(parts)
+            phase[path] = parts
+        elif isinstance(value, (int, float)):
+            phase[path] = int(round(value * ratio))
+    return phase
+
+
 def apply_weekly(weekly_specs, reference):
+    """Weekly difficulties at Lv40/100/160/180 with the table's EXP; the story fight is a chapter boss."""
     report = []
     for spec in weekly_specs:
+        entry = em.weekly_entry(spec)
         fields = WEEKLY_PHASE_FIELDS.get(spec.get('controller'), ())
         skills = _table_skill_mean({spec['name'], spec['name'].replace('・', '')})
+        lab = _lab_hits(spec)
+        lab_mean = mean(lab) if lab else reference
+        if entry.get('original'):
+            lv = entry['level']
+            spec['storyHp'] = entry['hp']
+            spec['storyPhase'] = _phase(spec, fields, entry['hp'])
+            spec['mora'] = entry['mora']
+            spec['tableXp'] = entry['xp']
+            spec['storyAtkScale'] = hit_at(lv, entry['atkMult'], skills or 1.0) / lab_mean
+            report.append(dict(id=spec['id'], mode='story', level=lv, hp=entry['hp'], atkScale=round(spec['storyAtkScale'], 3)))
+            continue
+        story = entry['story']
+        spec['storyHp'] = story['hp']
+        spec['storyPhase'] = _phase(spec, fields, story['hp'])
+        spec['storyAtkScale'] = hit_at(story['level'], story['atkMult'], skills or 1.0) / lab_mean
+        report.append(dict(id=spec['id'], mode='story', level=story['level'], hp=story['hp'],
+                           atkScale=round(spec['storyAtkScale'], 3)))
         for mode in spec.get('modes', ()):
-            lv = level(mode['level'])
-            total = hp_at(lv, WEEKLY_HP)
+            table = entry['modes'][mode['id']]
+            lv = table['level']
+            mode['level'] = lv
+            for key in ('xp', 'firstXp', 'mora', 'firstMora'):
+                mode[key] = table[key]
+            total = table['hp']
             mode['draftHp'] = total
             mode['tableHp'] = True
             mode['attackFactor'] = 1
-            ratio = total / spec['hp']
-            phase = {}
-            for path in fields:
-                node, key = _get(spec, path)
-                value = node.get(key)
-                if isinstance(value, list):
-                    parts = [int(round(v * ratio)) for v in value]
-                    parts[-1] += int(round(sum(value) * ratio)) - sum(parts)
-                    phase[path] = parts
-                elif isinstance(value, (int, float)):
-                    phase[path] = int(round(value * ratio))
-            mode['tablePhase'] = phase
+            mode['tablePhase'] = _phase(spec, fields, total)
             skill = _table_skill_mean({spec['name']}, WEEKLY_TABLE_MODE.get(mode['id'])) or skills or 1.0
-            lab = _lab_hits(spec)
-            mode['tableAtkScale'] = hit_at(lv, WEEKLY_ATK.get(mode['id'], 2.8), skill) / (mean(lab) if lab else reference)
+            mode['tableAtkScale'] = hit_at(lv, table['atkMult'], skill) / lab_mean
             mode['tableDefense'] = BASE[lv]['敵DEF']
-            report.append(dict(id=spec['id'], mode=mode['id'], level=lv, hp=total, phase=phase,
-                               atkScale=round(mode['tableAtkScale'], 3)))
+            report.append(dict(id=spec['id'], mode=mode['id'], level=lv, hp=total, phase=mode['tablePhase'],
+                               xp=mode['xp'], mora=mode['mora'], atkScale=round(mode['tableAtkScale'], 3)))
     return report
 
 
 def apply_stygian(matches, reference):
+    """Stygian at Lv160/175/190/200 for every match, rewards from the table's EXP and cycle."""
     report = []
     for key, match in matches.items():
-        table_hp = RONOVA_HP if key == 'ronova' else STYGIAN_HP
+        entry = em.stygian_entry(key, match)
         lab = _lab_hits(match)
         for mode in match['modes']:
-            lv = level(mode['level'])
-            total = hp_at(lv, table_hp[mode['id']])
+            table = entry['modes'][mode['id']]
+            lv = table['level']
+            mode['labLevel'] = mode['level']
+            mode['level'] = lv
+            for field in ('xp', 'firstXp', 'mora', 'firstMora', 'itemLevel', 'limit'):
+                if field in table:
+                    mode[field] = table[field]
+            total = table['hp']
             second = mode.get('secondHp')
             if isinstance(second, (int, float)) and second > 0:
                 first = int(round(total * mode['hp'] / (mode['hp'] + second)))
@@ -188,8 +232,9 @@ def apply_stygian(matches, reference):
             mode['tableHp'] = True
             skill = _table_skill_mean({match['name']}, STYGIAN_TABLE_MODE[mode['id']]) or 1.0
             # damageScale already scales the lab's per-mode damage; the coefficient replaces it.
-            mode['tableAtkScale'] = hit_at(lv, STYGIAN_ATK[mode['id']], skill) / (mean(lab) if lab else reference)
+            mode['tableAtkScale'] = hit_at(lv, table['atkMult'], skill) / (mean(lab) if lab else reference)
             mode['damageScale'] = 1 if mode.get('damageScale') is not None else mode.get('damageScale')
             mode['tableDefense'] = BASE[lv]['敵DEF']
-            report.append(dict(match=key, mode=mode['id'], level=lv, hp=total, atkScale=round(mode['tableAtkScale'], 3)))
+            report.append(dict(match=key, mode=mode['id'], level=lv, hp=total, xp=mode['xp'], mora=mode['mora'],
+                               atkScale=round(mode['tableAtkScale'], 3)))
     return report

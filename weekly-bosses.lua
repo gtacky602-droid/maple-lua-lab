@@ -75,7 +75,7 @@ return function(C,configs,controllers)
   if C.applyWeeklyTablePhase then C.applyWeeklyTablePhase(spec,slot.mode) end
   local hp=slot.mode and slot.mode.draftHp or spec.hp
   slot.primary={id=spec.entity,weeklyBoss=spec.id,boss=true,custom=true,x=spec.center,y=spec.floorY,
-   hp=hp,maxhp=hp,level=spec.level,rewardMora=spec.mora,expRole=spec.expRole,
+   hp=hp,maxhp=hp,level=spec.level,rewardMora=spec.mora,fixedKillXp=not slot.mode and spec.original and spec.tableXp or nil,expRole=spec.expRole,
    respawn=math.huge,warning=0}
   slot.phase='available';slot.cast=nil;slot.reward=nil
   controllers[spec.controller].spawn(s,slot,spec)
