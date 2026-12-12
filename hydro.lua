@@ -13,7 +13,7 @@ return function(C)
   a.cd[key]=key=='SK18' and 24 or 22;a.lock=.3
   if key=='SK18' then s.healingField={x=a.x,y=a.y,owner=a.id,elapsed=0,pulses=0,radius=220}
   else
-   local hp=math.max(1,math.floor(a.atk*1.4))
+   local hp=math.max(1,math.floor(math.min(a.atk*1.4,C.shieldCap and C.shieldCap(a) or math.huge)))
    local stats={};for _,k in ipairs({'atk','elementBonus','skillBonus','troupe4','critRate','critDamageBonus'}) do stats[k]=a[k] end
    a.waterShield={hp=hp,maxhp=hp,life=7,counters=0,stats=stats}
   end

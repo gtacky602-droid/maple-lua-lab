@@ -197,7 +197,7 @@ return function(C,imprint,artifactSets)
    local weaponAtk=C.weaponAttack and C.weaponAttack(s,i)
    if not weaponAtk then weaponAtk=i==1 and 4 or 3+(starter and starter.weapon.atk or 0) end
    local old=a.maxhp
-   a.maxhp=math.floor((140+hp)*(1+hpPct/100))
+   a.maxhp=math.floor(((C.playerBaseHp or 140)+hp)*(1+hpPct/100)*(C.playerHpFactor and C.playerHpFactor(s,i) or 1))
    a.hp=math.min(a.maxhp,keepHp and a.hp or math.floor(a.hp/old*a.maxhp))
    a.atk=math.floor((weaponAtk+atk)*(1+pct/100));a.elementBonus=element/100;a.critDamageBonus=crit/100
    a.imprint=stars

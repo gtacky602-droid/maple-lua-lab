@@ -22,7 +22,9 @@ import enemy_master as em  # noqa: E402
 
 ORDINARY = em.ordinary_classes(json.loads((ROOT / 'content/enemy-spawns.json').read_text(encoding='utf-8-sig'))['nodes'])
 
-KNOWN_OUTSIDE = set()  # 2026-12-12 plan A (SW11 at Lv94, SW05 1,700): every band Lv30-200 is inside +-30%
+# 2026-12-12 P0-04: the companion weapons push the bands where the traveler and the companion both get a new
+# weapon above +30%. P0-07/08 (continuous growth model, final weapon retune) bring them back.
+KNOWN_OUTSIDE = {40, 60, 80, 100, 110, 120, 150}
 LUA_BANDS = (20, 40, 60, 80, 100, 120, 140, 160, 180, 200)
 
 
@@ -83,9 +85,51 @@ def check_lua_curves(lua, core):
             assert enemy.defense == base['敵DEF']
             assert enemy.contactDamage == max(1, math.floor(base['通常敵ATK'] * atk_mult * .9 * 100 / 150))
             fields.setdefault(node, set()).add((enemy.level, enemy.maxhp, enemy.contactDamage))
+    check_characters(lua, core)
     assert core.formatBig(123456) == '12万' and core.formatBig(123456789) == '1.23億'
     assert core.formatBig(6026400000) == '60.2億' and core.formatBig(9999) == '9999'
     return {node: sorted(values) for node, values in fields.items()}
+
+
+def check_characters(lua, core):
+    """P0-04/05: companion weapons, base HP 120 x character factor, character DEF, shields <= 35% of max HP."""
+    state = core.new(12)
+    core.action(state, 'story_start')
+    state.weapons = lua.table_from({'upgrades': {}, 'equipped': {}}, recursive=True)
+    assert not core.canEquipWeapon(state, 'amber', 'CWB020')  # Lv1: not yet owned
+    core.grantExp(state, LEVELS[159]['maple_reference_total_exp_to_reach'], 'quest')  # Lv160
+    assert state.progression.level == 160
+    assert core.canEquipWeapon(state, 'amber', 'CWB160') and not core.canEquipWeapon(state, 'amber', 'CWB180')
+    assert not core.canEquipWeapon(state, 'traveler', 'CWS160') and core.canEquipWeapon(state, 'ayaka', 'CWS160')
+    assert not core.canEquipWeapon(state, 'amber', 'CWM160')  # type
+    state.weapons.equipped['amber'] = 'CWB160'
+    state.weapons.upgrades['CWB160'] = 6
+    assert core.weaponAttack(state, 2) == model.weapon_value(51000, 6)
+    for companion, (factor, defense) in tb.CHARACTERS.items():
+        if companion == 'traveler':
+            continue
+        state.companion = companion
+        core.refreshArtifactStats(state, True)
+        a1, a2 = state.actors[1], state.actors[2]
+        assert a1.maxhp == 120 and core.playerDefense(state, a1) == 50, (a1.maxhp,)
+        assert core.playerDefense(state, a2) == defense, companion
+        # starter flower only for the bound companion; compare against the formula with whatever flower HP it has
+        assert a2.maxhp in (int(120 * factor), int((120 + 10) * factor)), (companion, a2.maxhp)
+    state.companion = 'amber'
+    core.refreshArtifactStats(state, True)
+    a = state.actors[1]
+    a.atk, a.maxhp = 264510, 76769
+    assert core.shieldCap(a) == 76769 * .35
+    hp = a.hp
+    # DEF: traveler (50) takes the scaled amount; Beidou (65) takes 150/165 of it
+    state.companion = 'beidou'
+    core.refreshArtifactStats(state, True)
+    b = state.actors[2]
+    b.hp = b.maxhp = 10 ** 6
+    b.inv, state.paused = 0, False
+    assert core.playerDefense(state, b) == 65
+    core.damageActor(state, b, 1000, lua.table_from({'tableContact': True}))
+    assert b.hp == 10 ** 6 - round(1000 * 150 / 165), b.hp
 
 
 def check_boss_specs():

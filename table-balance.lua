@@ -45,6 +45,14 @@ return function(C,config)
   return creditDefeat(s,e,...)
  end
 
+ -- P0-04/05: base HP 120 x character HP factor, character DEF, shields at most 35% of max HP.
+ local characters=config.characters
+ local function character(s,i) return characters[i==1 and 'traveler' or (s.companion or 'amber')] or characters.traveler end
+ C.playerBaseHp=config.baseHp
+ function C.playerHpFactor(s,i) return character(s,i)[1] end
+ function C.playerDefense(s,a) return character(s,a.id)[2] end
+ function C.shieldCap(a) return a.maxhp*config.shieldCap end
+
  local function bossScale(s,source)
   if source and source.tableContact then return 1 end
   local run=s.endgameRun
@@ -62,7 +70,7 @@ return function(C,config)
 
  function C.damageActor(s,a,amount,source,...)
   if amount and amount>0 then
-   local scale=bossScale(s,source)
+   local scale=bossScale(s,source)*(100+config.playerDef)/(100+C.playerDefense(s,a))
    if scale~=1 then amount=math.max(1,math.floor(amount*scale+.5)) end
   end
   return damageActor(s,a,amount,source,...)
