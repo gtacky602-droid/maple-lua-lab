@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT / 'tools'))
 import player_growth_model as model  # noqa: E402
 import table_balance as tb  # noqa: E402
 
-KNOWN_OUTSIDE = {80, 150, 190}
+KNOWN_OUTSIDE = {80}  # 2026-12-12 extra swords fixed Lv150/190; Lv80 needs a sword near Lv95 (design doc 8)
 LUA_BANDS = (20, 40, 60, 80, 100, 120, 140, 160, 180, 200)
 
 
@@ -35,7 +35,7 @@ def check_model():
     minimal, maximum = model.rows('minimal'), model.rows('max')
     for low, mid, high in zip(minimal['bands'], standard['bands'], maximum['bands']):
         assert low['partyDps'] <= mid['partyDps'] <= high['partyDps'], mid['level']
-    # v0.3 anchor: SW07 base 60,000 at +6 with a Lv160 5-star +16 feather.
+    # v0.3 anchor (formula only; SW07 itself is 37,000 since the extra swords): base 60,000 at +6.
     feather = model.artifact_stat(2, 160, 5, 16)
     assert feather == 59976
     assert model.weapon_value(60000, 6) == 132360
@@ -49,6 +49,15 @@ def check_lua_curves(lua, core):
     # weapons.lua reads the configured items; check one owned weapon end to end.
     state.weapons = lua.table_from({'upgrades': {'SW01': 6}, 'equipped': {}}, recursive=True)
     assert core.weaponAttack(state, 1) == model.weapon_value(model.GROWTH['weapons']['SW01']['atk'], 6)
+    # the extra swords: owned after their quests, equippable by the traveler, table ATK
+    for sword, quest in (('SW09', 'nod-bonemos-offerings'), ('SW10', 'windward-flags')):
+        assert not core.canEquipWeapon(state, 'traveler', sword)
+        state.story.quests[quest] = lua.table_from({'status': 'complete', 'count': 0, 'cycles': 1})
+        assert core.canEquipWeapon(state, 'traveler', sword) and not core.canEquipWeapon(state, 'amber', sword)
+        state.weapons.equipped['traveler'] = sword
+        state.weapons.upgrades[sword] = 3
+        assert core.weaponAttack(state, 1) == model.weapon_value(model.GROWTH['weapons'][sword]['atk'], 3), sword
+    state.weapons = lua.table_from({'upgrades': {}, 'equipped': {}}, recursive=True)
     for slot, lv, rarity, enhance in ((1, 160, 5, 16), (2, 160, 5, 16), (2, 87, 4, 8), (3, 120, 5, 20)):
         item = lua.table_from(dict(slot=slot, itemLv=lv, rarity=rarity, enhance=enhance, imprintStars=0))
         assert core.artifactStats(item) == model.artifact_stat(slot, lv, rarity, enhance), (slot, lv)

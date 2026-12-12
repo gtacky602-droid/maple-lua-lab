@@ -11,8 +11,10 @@
     "SW04": {"atk": 340, "acquireLevel": 60, "upgradeMora": 680, "basis": "fit to table target DPS Lv60-70, raised from 320 to beat SW03 +10"},
     "SW05": {"atk": 1900, "acquireLevel": 80, "upgradeMora": 1800, "basis": "fit to table target DPS Lv80-100"},
     "SW06": {"atk": 11000, "acquireLevel": 110, "upgradeMora": 6000, "basis": "fit to table target DPS Lv110-140"},
-    "SW07": {"atk": 60000, "acquireLevel": 148, "upgradeMora": 18000, "basis": "v0.3 example: one-handed sword VII base ATK 60,000 (table fit alone would give 43,000)"},
-    "SW08": {"atk": 220000, "acquireLevel": 195, "upgradeMora": 80000, "basis": "table fit gives 190,000; raised to 220,000 so +0 beats SW07 +10 (213,000)"}
+    "SW09": {"atk": 15000, "acquireLevel": 125, "upgradeMora": 10000, "basis": "2026-12-12 extra sword (Nod-Krai, quest nod-bonemos-offerings Lv125): fit to table target DPS Lv130-140; +0 is weaker than SW06 +10 (39,050), +3 passes it"},
+    "SW07": {"atk": 37000, "acquireLevel": 148, "upgradeMora": 18000, "basis": "2026-12-12: lowered from the v0.3 example 60,000; with 60,000 Lv150 stays at 1.89x the table whatever the new swords are (table fit alone gave 43,000)"},
+    "SW10": {"atk": 93000, "acquireLevel": 168, "upgradeMora": 40000, "basis": "2026-12-12 extra sword (Dornman Port, quest windward-flags Lv168): fit to table target DPS Lv170-190"},
+    "SW08": {"atk": 220000, "acquireLevel": 195, "upgradeMora": 80000, "basis": "table fit gives 190,000; raised to 220,000 so +0 beat the old SW07 +10 (213,000). Since 2026-12-12 SW10 +10 (330,150) is stronger than SW08 +0; SW08 +4 passes it"}
   },
   "companionWeapons": {
     "START-AMBER": 3, "START-BEIDOU": 3, "START-AYAKA": 4, "START-WANDERER": 4,
