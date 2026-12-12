@@ -18,6 +18,9 @@ from runtime import ROOT, runtime
 sys.path.insert(0, str(ROOT / 'tools'))
 import player_growth_model as model  # noqa: E402
 import table_balance as tb  # noqa: E402
+import enemy_master as em  # noqa: E402
+
+ORDINARY = em.ordinary_classes(json.loads((ROOT / 'content/enemy-spawns.json').read_text(encoding='utf-8-sig'))['nodes'])
 
 KNOWN_OUTSIDE = set()  # 2026-12-12 plan A (SW11 at Lv94, SW05 1,700): every band Lv30-200 is inside +-30%
 LUA_BANDS = (20, 40, 60, 80, 100, 120, 140, 160, 180, 200)
@@ -70,6 +73,12 @@ def check_lua_curves(lua, core):
                 continue
             base = tb.BASE[enemy.level]
             hp_mult, atk_mult = (8, 1.5) if (enemy.dailyElite or enemy.expRole == 'elite') else (1, 1.0)
+            cls = ORDINARY.get(enemy.storyName)
+            if cls:  # P0-02: table class of the placement name
+                hp_mult, atk_mult = em.CLASS_SETTINGS[cls][:2]
+                assert enemy.expRole == em.CLASS_SETTINGS[cls][3], (node, enemy.spawnId)
+            mora = em.MORA[enemy.level - 1] * (em.CLASS_SETTINGS[cls][2] if cls else 7 if enemy.dailyElite else 1)
+            assert core.tableMora(enemy) == mora, (node, enemy.spawnId)
             assert enemy.maxhp == round(base['通常敵HP'] * hp_mult), (node, enemy.spawnId)
             assert enemy.defense == base['敵DEF']
             assert enemy.contactDamage == max(1, math.floor(base['通常敵ATK'] * atk_mult * .9 * 100 / 150))
@@ -84,11 +93,18 @@ def check_boss_specs():
     from experience import resolve_weekly_rewards, resolve_stygian_exp
     specs = resolve_weekly_rewards(weekly)
     report = tb.apply_weekly(specs, 18)
+    levels = {}
     for row in report:
+        if row['mode'] == 'story':
+            continue
+        levels.setdefault(row['mode'], set()).add(row['level'])
         assert row['hp'] == round(tb.BASE[row['level']]['通常敵HP'] * 200)
         for path, value in row['phase'].items():
             if isinstance(value, list):
                 assert abs(sum(value) - row['hp']) <= 1, row
+    assert levels == {'entry': {40}, 'standard': {100}, 'advanced': {160}, 'expert': {180}}, levels  # P0-06
+    story = {r['id']: r for r in report if r['mode'] == 'story'}
+    assert story['boss-29010101']['hp'] == 37500 and story['original-tide-surveyor']['hp'] == 360000, story
     childe = next(r for r in report if r['id'] == 'boss-29030101' and r['mode'] == 'standard')
     assert childe['phase']['phaseHp'] == [6500000, 8125000, 11375000], childe  # table 段階別HP
     for spec in specs:
@@ -98,6 +114,8 @@ def check_boss_specs():
     styg = tb.apply_stygian(matches, 18)
     rerir = matches['rerir']['modes'][0]
     assert rerir['hp'] + rerir['secondHp'] == round(tb.BASE[rerir['level']]['通常敵HP'] * 135)
+    assert {(r['mode'], r['level']) for r in styg} == {('normal', 160), ('hard', 175), ('master', 190), ('extreme', 200)}
+    assert matches['farka']['modes'][0]['xp'] == 10647693 and matches['ronova']['modes'][3]['hp'] == 6026400000
     return dict(weekly=report, stygian=styg)
 
 

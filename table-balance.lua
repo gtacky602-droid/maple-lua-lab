@@ -19,6 +19,13 @@ return function(C,config)
   local isElite=enemy.dailyElite or enemy.expRole=='elite'
   local hpMult,atkMult=1,1
   if isElite then hpMult,atkMult=elite[1],elite[2] end
+  -- P0-02: the table class of the placement's name (elite, large/named elite, chapter boss).
+  local class=config.classes[config.ordinary[enemy.storyName or ''] or '']
+  if class then
+   hpMult,atkMult=class[1],class[2]
+   enemy.expRole=class[4]
+  end
+  enemy.rewardMora=C.tableMora(enemy)
   enemy.maxhp=math.floor(b[1]*hpMult+.5);enemy.hp=enemy.maxhp
   enemy.defense=b[3]
   enemy.contactDamage=math.max(1,math.floor(b[2]*atkMult*config.contactMult*100/(100+config.playerDef)))
@@ -26,13 +33,27 @@ return function(C,config)
   enemy.tableBalance=true
  end
 
+ -- P0-03: ordinary Mora round(10 x L^1.3), elite x7, large/named elite x14 (expRole decides).
+ local roleMora={elite=7,large_elite=14,chapter_boss=70}
+ function C.tableMora(e)
+  local lv=math.max(1,math.min(200,math.floor(e.level or 1)))
+  return config.mora[lv]*(roleMora[e.expRole or ''] or (e.dailyElite and 7) or 1)
+ end
+ local creditDefeat=C.creditDefeat
+ function C.creditDefeat(s,e,...)
+  if e.rewardMora==nil then e.rewardMora=C.tableMora(e) end
+  return creditDefeat(s,e,...)
+ end
+
  local function bossScale(s,source)
   if source and source.tableContact then return 1 end
   local run=s.endgameRun
   if run and run.kind=='stygian' and run.rules and run.rules.tableAtkScale then return run.rules.tableAtkScale end
   if C.currentWeeklyBoss then
-   local slot=C.currentWeeklyBoss(s)
+   local slot,spec=C.currentWeeklyBoss(s)
    if slot and slot.mode and slot.mode.tableAtkScale then return slot.mode.tableAtkScale end
+   -- Story fight: chapter boss (x100 / x2.4); the two original weekly bosses at x200.
+   if slot and not slot.mode and spec and spec.storyAtkScale then return spec.storyAtkScale end
   end
   local node=s.story and s.story.node
   return node and fieldScale[node] or 1
@@ -76,10 +97,11 @@ return function(C,config)
    spec.tableOriginal=original
   end
   local active=mode and mode.tableHp
-  spec.hp=active and mode.draftHp or original.hp
+  local story=not active and spec.storyHp
+  spec.hp=active and mode.draftHp or story or original.hp
   for path,value in pairs(original.fields) do
    local node,key=locate(spec,path)
-   if node then node[key]=copy(active and mode.tablePhase[path] or value) end
+   if node then node[key]=copy(active and mode.tablePhase[path] or story and spec.storyPhase[path] or value) end
   end
  end
 
