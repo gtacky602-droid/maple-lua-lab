@@ -10,6 +10,7 @@ return function(C,config)
 
  local function owned(s,item)
   if not item then return false end
+  if item.unlockLevel then return (s.progression and s.progression.level or 1)>=item.unlockLevel end
   if not item.quest then return true end
   local quest=s.story and s.story.quests[item.quest]
   return quest and (quest.status=='complete' or (quest.cycles or 0)>0)
@@ -26,6 +27,7 @@ return function(C,config)
 
  local function compatible(owner,item)
   return item and config.types[owner]==item.type and (not item.bound or item.bound==owner)
+   and not (item.companionOnly and owner=='traveler')
  end
 
  local function tier(s,id)

@@ -24,7 +24,7 @@ return function(C)
   if key=='SK03' then a.haste=6
   elseif key=='SK04' then s.updraft={x=a.x,y=a.y,life=5};a.lock=.2
   elseif key=='SK06' then
-   local hp=math.max(1,math.floor(a.atk*1.6))
+   local hp=math.max(1,math.floor(math.min(a.atk*1.6,C.shieldCap and C.shieldCap(a) or math.huge)))
    s.rockWall={x=math.max(20,math.min((s.worldwidth or 2880)-20,a.x+a.dir*40)),y=a.y,hp=hp,maxhp=hp,life=7};a.lock=.3
   else
    local kind=key=='SK16' and 'vine' or 'stone'

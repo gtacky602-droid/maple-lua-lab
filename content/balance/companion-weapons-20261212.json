@@ -1,0 +1,458 @@
+{
+ "version": "2026-12-12-companion-weapons",
+ "status": "design-unvalidated-in-game",
+ "source": "ChatGPT design audit 2026-12-12 §4.1 (P0-04): shared tiered companion weapons by type, base ATK at the middle of each proposed range; Lv160 base 51,000 (v0.4 comparison gear 42,000-60,000 at +6).",
+ "rule": "Owned once the party reaches unlockLevel (no quest); only companions can equip them; upgrade like the traveler swords (upgradeMora*(n+1)).",
+ "items": [
+  {
+   "id": "CWB020",
+   "name": "璃月鍛えの弓",
+   "type": "弓",
+   "atk": 17,
+   "upgradeMora": 80,
+   "unlockLevel": 20,
+   "companionOnly": true
+  },
+  {
+   "id": "CWB040",
+   "name": "稲妻鍛えの弓",
+   "type": "弓",
+   "atk": 68,
+   "upgradeMora": 250,
+   "unlockLevel": 40,
+   "companionOnly": true
+  },
+  {
+   "id": "CWB060",
+   "name": "スメール鍛えの弓",
+   "type": "弓",
+   "atk": 250,
+   "upgradeMora": 680,
+   "unlockLevel": 60,
+   "companionOnly": true
+  },
+  {
+   "id": "CWB080",
+   "name": "フォンテーヌ鍛えの弓",
+   "type": "弓",
+   "atk": 1100,
+   "upgradeMora": 1800,
+   "unlockLevel": 80,
+   "companionOnly": true
+  },
+  {
+   "id": "CWB100",
+   "name": "ナタ鍛えの弓",
+   "type": "弓",
+   "atk": 3400,
+   "upgradeMora": 3500,
+   "unlockLevel": 100,
+   "companionOnly": true
+  },
+  {
+   "id": "CWB120",
+   "name": "ナド・クライ鍛えの弓",
+   "type": "弓",
+   "atk": 10000,
+   "upgradeMora": 10000,
+   "unlockLevel": 120,
+   "companionOnly": true
+  },
+  {
+   "id": "CWB140",
+   "name": "スネージナヤ鍛えの弓",
+   "type": "弓",
+   "atk": 23000,
+   "upgradeMora": 18000,
+   "unlockLevel": 140,
+   "companionOnly": true
+  },
+  {
+   "id": "CWB160",
+   "name": "星落ち鍛えの弓",
+   "type": "弓",
+   "atk": 51000,
+   "upgradeMora": 30000,
+   "unlockLevel": 160,
+   "companionOnly": true
+  },
+  {
+   "id": "CWB180",
+   "name": "深境鍛えの弓",
+   "type": "弓",
+   "atk": 100000,
+   "upgradeMora": 50000,
+   "unlockLevel": 180,
+   "companionOnly": true
+  },
+  {
+   "id": "CWB200",
+   "name": "天穹鍛えの弓",
+   "type": "弓",
+   "atk": 185000,
+   "upgradeMora": 80000,
+   "unlockLevel": 200,
+   "companionOnly": true
+  },
+  {
+   "id": "CWC020",
+   "name": "璃月鍛えの大剣",
+   "type": "両手剣",
+   "atk": 17,
+   "upgradeMora": 80,
+   "unlockLevel": 20,
+   "companionOnly": true
+  },
+  {
+   "id": "CWC040",
+   "name": "稲妻鍛えの大剣",
+   "type": "両手剣",
+   "atk": 68,
+   "upgradeMora": 250,
+   "unlockLevel": 40,
+   "companionOnly": true
+  },
+  {
+   "id": "CWC060",
+   "name": "スメール鍛えの大剣",
+   "type": "両手剣",
+   "atk": 250,
+   "upgradeMora": 680,
+   "unlockLevel": 60,
+   "companionOnly": true
+  },
+  {
+   "id": "CWC080",
+   "name": "フォンテーヌ鍛えの大剣",
+   "type": "両手剣",
+   "atk": 1100,
+   "upgradeMora": 1800,
+   "unlockLevel": 80,
+   "companionOnly": true
+  },
+  {
+   "id": "CWC100",
+   "name": "ナタ鍛えの大剣",
+   "type": "両手剣",
+   "atk": 3400,
+   "upgradeMora": 3500,
+   "unlockLevel": 100,
+   "companionOnly": true
+  },
+  {
+   "id": "CWC120",
+   "name": "ナド・クライ鍛えの大剣",
+   "type": "両手剣",
+   "atk": 10000,
+   "upgradeMora": 10000,
+   "unlockLevel": 120,
+   "companionOnly": true
+  },
+  {
+   "id": "CWC140",
+   "name": "スネージナヤ鍛えの大剣",
+   "type": "両手剣",
+   "atk": 23000,
+   "upgradeMora": 18000,
+   "unlockLevel": 140,
+   "companionOnly": true
+  },
+  {
+   "id": "CWC160",
+   "name": "星落ち鍛えの大剣",
+   "type": "両手剣",
+   "atk": 51000,
+   "upgradeMora": 30000,
+   "unlockLevel": 160,
+   "companionOnly": true
+  },
+  {
+   "id": "CWC180",
+   "name": "深境鍛えの大剣",
+   "type": "両手剣",
+   "atk": 100000,
+   "upgradeMora": 50000,
+   "unlockLevel": 180,
+   "companionOnly": true
+  },
+  {
+   "id": "CWC200",
+   "name": "天穹鍛えの大剣",
+   "type": "両手剣",
+   "atk": 185000,
+   "upgradeMora": 80000,
+   "unlockLevel": 200,
+   "companionOnly": true
+  },
+  {
+   "id": "CWS020",
+   "name": "璃月鍛えの刀",
+   "type": "片手剣",
+   "atk": 17,
+   "upgradeMora": 80,
+   "unlockLevel": 20,
+   "companionOnly": true
+  },
+  {
+   "id": "CWS040",
+   "name": "稲妻鍛えの刀",
+   "type": "片手剣",
+   "atk": 68,
+   "upgradeMora": 250,
+   "unlockLevel": 40,
+   "companionOnly": true
+  },
+  {
+   "id": "CWS060",
+   "name": "スメール鍛えの刀",
+   "type": "片手剣",
+   "atk": 250,
+   "upgradeMora": 680,
+   "unlockLevel": 60,
+   "companionOnly": true
+  },
+  {
+   "id": "CWS080",
+   "name": "フォンテーヌ鍛えの刀",
+   "type": "片手剣",
+   "atk": 1100,
+   "upgradeMora": 1800,
+   "unlockLevel": 80,
+   "companionOnly": true
+  },
+  {
+   "id": "CWS100",
+   "name": "ナタ鍛えの刀",
+   "type": "片手剣",
+   "atk": 3400,
+   "upgradeMora": 3500,
+   "unlockLevel": 100,
+   "companionOnly": true
+  },
+  {
+   "id": "CWS120",
+   "name": "ナド・クライ鍛えの刀",
+   "type": "片手剣",
+   "atk": 10000,
+   "upgradeMora": 10000,
+   "unlockLevel": 120,
+   "companionOnly": true
+  },
+  {
+   "id": "CWS140",
+   "name": "スネージナヤ鍛えの刀",
+   "type": "片手剣",
+   "atk": 23000,
+   "upgradeMora": 18000,
+   "unlockLevel": 140,
+   "companionOnly": true
+  },
+  {
+   "id": "CWS160",
+   "name": "星落ち鍛えの刀",
+   "type": "片手剣",
+   "atk": 51000,
+   "upgradeMora": 30000,
+   "unlockLevel": 160,
+   "companionOnly": true
+  },
+  {
+   "id": "CWS180",
+   "name": "深境鍛えの刀",
+   "type": "片手剣",
+   "atk": 100000,
+   "upgradeMora": 50000,
+   "unlockLevel": 180,
+   "companionOnly": true
+  },
+  {
+   "id": "CWS200",
+   "name": "天穹鍛えの刀",
+   "type": "片手剣",
+   "atk": 185000,
+   "upgradeMora": 80000,
+   "unlockLevel": 200,
+   "companionOnly": true
+  },
+  {
+   "id": "CWP020",
+   "name": "璃月鍛えの槍",
+   "type": "長柄武器",
+   "atk": 17,
+   "upgradeMora": 80,
+   "unlockLevel": 20,
+   "companionOnly": true
+  },
+  {
+   "id": "CWP040",
+   "name": "稲妻鍛えの槍",
+   "type": "長柄武器",
+   "atk": 68,
+   "upgradeMora": 250,
+   "unlockLevel": 40,
+   "companionOnly": true
+  },
+  {
+   "id": "CWP060",
+   "name": "スメール鍛えの槍",
+   "type": "長柄武器",
+   "atk": 250,
+   "upgradeMora": 680,
+   "unlockLevel": 60,
+   "companionOnly": true
+  },
+  {
+   "id": "CWP080",
+   "name": "フォンテーヌ鍛えの槍",
+   "type": "長柄武器",
+   "atk": 1100,
+   "upgradeMora": 1800,
+   "unlockLevel": 80,
+   "companionOnly": true
+  },
+  {
+   "id": "CWP100",
+   "name": "ナタ鍛えの槍",
+   "type": "長柄武器",
+   "atk": 3400,
+   "upgradeMora": 3500,
+   "unlockLevel": 100,
+   "companionOnly": true
+  },
+  {
+   "id": "CWP120",
+   "name": "ナド・クライ鍛えの槍",
+   "type": "長柄武器",
+   "atk": 10000,
+   "upgradeMora": 10000,
+   "unlockLevel": 120,
+   "companionOnly": true
+  },
+  {
+   "id": "CWP140",
+   "name": "スネージナヤ鍛えの槍",
+   "type": "長柄武器",
+   "atk": 23000,
+   "upgradeMora": 18000,
+   "unlockLevel": 140,
+   "companionOnly": true
+  },
+  {
+   "id": "CWP160",
+   "name": "星落ち鍛えの槍",
+   "type": "長柄武器",
+   "atk": 51000,
+   "upgradeMora": 30000,
+   "unlockLevel": 160,
+   "companionOnly": true
+  },
+  {
+   "id": "CWP180",
+   "name": "深境鍛えの槍",
+   "type": "長柄武器",
+   "atk": 100000,
+   "upgradeMora": 50000,
+   "unlockLevel": 180,
+   "companionOnly": true
+  },
+  {
+   "id": "CWP200",
+   "name": "天穹鍛えの槍",
+   "type": "長柄武器",
+   "atk": 185000,
+   "upgradeMora": 80000,
+   "unlockLevel": 200,
+   "companionOnly": true
+  },
+  {
+   "id": "CWM020",
+   "name": "璃月鍛えの法器",
+   "type": "法器",
+   "atk": 17,
+   "upgradeMora": 80,
+   "unlockLevel": 20,
+   "companionOnly": true
+  },
+  {
+   "id": "CWM040",
+   "name": "稲妻鍛えの法器",
+   "type": "法器",
+   "atk": 68,
+   "upgradeMora": 250,
+   "unlockLevel": 40,
+   "companionOnly": true
+  },
+  {
+   "id": "CWM060",
+   "name": "スメール鍛えの法器",
+   "type": "法器",
+   "atk": 250,
+   "upgradeMora": 680,
+   "unlockLevel": 60,
+   "companionOnly": true
+  },
+  {
+   "id": "CWM080",
+   "name": "フォンテーヌ鍛えの法器",
+   "type": "法器",
+   "atk": 1100,
+   "upgradeMora": 1800,
+   "unlockLevel": 80,
+   "companionOnly": true
+  },
+  {
+   "id": "CWM100",
+   "name": "ナタ鍛えの法器",
+   "type": "法器",
+   "atk": 3400,
+   "upgradeMora": 3500,
+   "unlockLevel": 100,
+   "companionOnly": true
+  },
+  {
+   "id": "CWM120",
+   "name": "ナド・クライ鍛えの法器",
+   "type": "法器",
+   "atk": 10000,
+   "upgradeMora": 10000,
+   "unlockLevel": 120,
+   "companionOnly": true
+  },
+  {
+   "id": "CWM140",
+   "name": "スネージナヤ鍛えの法器",
+   "type": "法器",
+   "atk": 23000,
+   "upgradeMora": 18000,
+   "unlockLevel": 140,
+   "companionOnly": true
+  },
+  {
+   "id": "CWM160",
+   "name": "星落ち鍛えの法器",
+   "type": "法器",
+   "atk": 51000,
+   "upgradeMora": 30000,
+   "unlockLevel": 160,
+   "companionOnly": true
+  },
+  {
+   "id": "CWM180",
+   "name": "深境鍛えの法器",
+   "type": "法器",
+   "atk": 100000,
+   "upgradeMora": 50000,
+   "unlockLevel": 180,
+   "companionOnly": true
+  },
+  {
+   "id": "CWM200",
+   "name": "天穹鍛えの法器",
+   "type": "法器",
+   "atk": 185000,
+   "upgradeMora": 80000,
+   "unlockLevel": 200,
+   "companionOnly": true
+  }
+ ]
+}

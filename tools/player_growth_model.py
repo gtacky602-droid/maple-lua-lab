@@ -18,6 +18,9 @@ TABLE = json.loads((ROOT / 'content/balance/enemy-balance-20261120.json').read_t
 IMPRINT = json.loads((ROOT / 'content/imprint-settings.json').read_text(encoding='utf8'))
 SKILLS = json.loads((ROOT / 'content/skill-catalog.json').read_text(encoding='utf8'))['skills']
 BASE = {row['Lv']: row for row in TABLE['level_baselines']}
+COMPANION_WEAPONS = json.loads((ROOT / 'content/balance/companion-weapons-20261212.json').read_text(encoding='utf8'))['items']
+# P0-04: the companion's tiered weapon (+6 in the standard case, as the v0.4 Lv160 comparison gear).
+COMPANION_UPGRADE = {'minimal': 0, 'standard': 6, 'max': 10}
 
 BANDS = (1, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120, 130, 140, 150, 160, 170, 180, 190, 200)
 CATEGORIES = (('ordinary', '通常敵', 1, 1.3333), ('elite', '精鋭', 8, 10.6667),
@@ -104,6 +107,13 @@ def atk_of(weapon_atk, n, feather, pct):
     return math.floor((weapon_value(weapon_atk, n) + feather) * (1 + pct / 100))
 
 
+def companion_weapon(level, case):
+    owned = [w for w in COMPANION_WEAPONS if w['unlockLevel'] <= level and w['type'] == '弓']
+    if not owned:
+        return 4  # starter weapon
+    return weapon_value(max(owned, key=lambda w: w['unlockLevel'])['atk'], COMPANION_UPGRADE[case])
+
+
 def owned_weapons(level):
     return [key for key, w in GROWTH['weapons'].items() if w['acquireLevel'] <= level]
 
@@ -124,7 +134,7 @@ def gear_with(level, case, weapon_id):
     weapon = GROWTH['weapons'][weapon_id]
     if case == 'minimal':
         return dict(weapon=weapon_id, upgrade=0, rarity=None, itemLv=None, enhance=0, stars=0,
-                    atk=weapon_value(weapon['atk'], 0), companionAtk=4, cost=0, budget=0)
+                    atk=weapon_value(weapon['atk'], 0), companionAtk=companion_weapon(level, case), cost=0, budget=0)
     if case == 'max':
         item_lv, rarity, enhance, stars, n = min(220, level + 26), 5, 20, IMPRINT['caps']['5'], 10
         budget = None
@@ -136,7 +146,8 @@ def gear_with(level, case, weapon_id):
             budget = mora_at(level) * GROWTH['standardProgression']['moraBudget']
             n = max(k for k in range(11) if weapon_cost(weapon, k) <= budget)
             return dict(weapon=weapon_id, upgrade=n, rarity=None, itemLv=None, enhance=0, stars=0,
-                        atk=weapon_value(weapon['atk'], n), companionAtk=4, cost=weapon_cost(weapon, n), budget=round(budget))
+                        atk=weapon_value(weapon['atk'], n), companionAtk=companion_weapon(level, case), cost=weapon_cost(weapon, n),
+                        budget=round(budget))
         budget = mora_at(level) * GROWTH['standardProgression']['moraBudget']
     pct_fixed = 4 * ART['substatAtkPct'] + ART['setAtkPct']
 
@@ -161,7 +172,7 @@ def gear_with(level, case, weapon_id):
         atk, cost = evaluate(n, enhance), None
     companion_feather = artifact_stat(2, item_lv, rarity, 0 if case == 'standard' else enhance, stars)
     companion_pct = pct_fixed + artifact_stat(3, item_lv, rarity, 0 if case == 'standard' else enhance, stars)
-    companion = math.floor((4 + companion_feather) * (1 + companion_pct / 100))
+    companion = math.floor((companion_weapon(level, case) + companion_feather) * (1 + companion_pct / 100))
     return dict(weapon=weapon_id, upgrade=n, rarity=rarity, itemLv=item_lv, enhance=enhance, stars=stars,
                 atk=atk, companionAtk=companion, cost=cost, budget=None if budget is None else round(budget))
 

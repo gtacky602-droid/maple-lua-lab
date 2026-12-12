@@ -1,0 +1,46 @@
+{
+ "version": "2026-12-12-player-defense",
+ "source": "ChatGPT design audit 2026-12-12 §5.2 (P0-04/05)",
+ "rule": "max HP = floor((baseHp + flower HP) x (1 + HP%) x hpFactor); damage taken x (100 + tableDef) / (100 + character DEF); shield HP <= shieldCap x max HP.",
+ "baseHp": 120,
+ "tableDef": 50,
+ "shieldCap": 0.35,
+ "characters": {
+  "traveler": [
+   1.0,
+   50
+  ],
+  "amber": [
+   0.95,
+   45
+  ],
+  "beidou": [
+   1.25,
+   65
+  ],
+  "ayaka": [
+   1.0,
+   50
+  ],
+  "wanderer": [
+   0.9,
+   40
+  ],
+  "emilie": [
+   1.0,
+   50
+  ],
+  "kachina": [
+   1.15,
+   60
+  ],
+  "columbina": [
+   1.05,
+   45
+  ],
+  "mitya": [
+   1.0,
+   50
+  ]
+ }
+}

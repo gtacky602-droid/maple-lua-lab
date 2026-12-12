@@ -33,6 +33,15 @@ STYGIAN_ATK = {'normal': 2.8, 'hard': 3.024, 'master': 3.248, 'extreme': 3.472}
 STYGIAN_TABLE_MODE = {'normal': '通常', 'hard': 'ハード', 'master': 'マスター', 'extreme': '極限'}
 ORDINARY_CONTACT_MULT = 0.9  # table 体当たり (D-slime_small-1 etc.)
 
+# P0-04/05 (ChatGPT audit 2026-12-12 §5.2): max HP = floor((120 + flower HP) x (1 + HP%) x Hc), base DEF per
+# character (damage taken x 150 / (100 + DEF): the table's hits assume DEF 50), shields <= 35% of max HP.
+DEFENSE = json.loads((ROOT / 'content/balance/player-defense-20261212.json').read_text(encoding='utf8'))
+PLAYER_BASE_HP = DEFENSE['baseHp']
+CHARACTERS = {k: tuple(v) for k, v in DEFENSE['characters'].items()}
+SHIELD_CAP = DEFENSE['shieldCap']
+assert DEFENSE['tableDef'] == PLAYER_DEF
+COMPANION_WEAPONS = json.loads((ROOT / 'content/balance/companion-weapons-20261212.json').read_text(encoding='utf8'))
+
 # Weekly per-phase HP fields. The table's 段階別HP keeps the lab's own phase shares, so the fields
 # are scaled by total. Fields that are counts (loom shuttleHP, apep defense.wallHp, heretic WH13
 # anchor_count_hp) are deliberately left out.
@@ -103,6 +112,9 @@ def config():
         'ordinary': em.ordinary_classes(json.loads((ROOT / 'content/enemy-spawns.json').read_text(encoding='utf-8-sig'))['nodes']),
         'classes': em.CLASS_SETTINGS,
         'mora': em.MORA,
+        'baseHp': PLAYER_BASE_HP,
+        'characters': {k: list(v) for k, v in CHARACTERS.items()},
+        'shieldCap': SHIELD_CAP,
     }
 
 
@@ -110,6 +122,8 @@ def apply_weapons(weapons):
     for weapon in weapons['items']:
         if weapon['id'] in GROWTH['weapons']:
             weapon['atk'] = GROWTH['weapons'][weapon['id']]['atk']
+    # P0-04: tiered companion weapons shared by type (owned from their unlock level).
+    weapons['items'].extend(dict(item) for item in COMPANION_WEAPONS['items'])
 
 
 def _reference_hit(field_specs):
@@ -234,6 +248,8 @@ def apply_stygian(matches, reference):
             # damageScale already scales the lab's per-mode damage; the coefficient replaces it.
             mode['tableAtkScale'] = hit_at(lv, table['atkMult'], skill) / (mean(lab) if lab else reference)
             mode['damageScale'] = 1 if mode.get('damageScale') is not None else mode.get('damageScale')
+            if mode.get('attackScale') is not None:  # P0-05: no second multiplier on top of the table ATK
+                mode['attackScale'] = 1
             mode['tableDefense'] = BASE[lv]['敵DEF']
             report.append(dict(match=key, mode=mode['id'], level=lv, hp=total, xp=mode['xp'], mora=mode['mora'],
                                atkScale=round(mode['tableAtkScale'], 3)))
