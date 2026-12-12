@@ -860,13 +860,13 @@
       "art_components": [
         {
           "item": "gate-weekly-king",
-          "audit": "assets/gate-weekly-generation-v1.json",
-          "status": "Active royal king sprite"
+          "audit": "evidence/gate-king-weekly-pose-audit.json",
+          "status": "Active royal king idle (order-55 redraw)"
         },
         {
           "item": "gate-weekly-queen",
-          "audit": "assets/gate-weekly-generation-v1.json",
-          "status": "Active royal queen sprite"
+          "audit": "evidence/gate-queen-weekly-pose-audit.json",
+          "status": "Active royal queen idle (order-56 redraw)"
         }
       ],
       "art_variants": [
