@@ -2385,6 +2385,7 @@ $ward-flags
 &field-ravine
  zapabay-tenochtzitoc-shallows
 !one
+ SW11
 ]==]
 local words,wordIndex={},{}
 do

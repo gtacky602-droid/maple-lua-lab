@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT / 'tools'))
 import player_growth_model as model  # noqa: E402
 import table_balance as tb  # noqa: E402
 
-KNOWN_OUTSIDE = {80}  # 2026-12-12 extra swords fixed Lv150/190; Lv80 needs a sword near Lv95 (design doc 8)
+KNOWN_OUTSIDE = set()  # 2026-12-12 plan A (SW11 at Lv94, SW05 1,700): every band Lv30-200 is inside +-30%
 LUA_BANDS = (20, 40, 60, 80, 100, 120, 140, 160, 180, 200)
 
 
@@ -50,7 +50,7 @@ def check_lua_curves(lua, core):
     state.weapons = lua.table_from({'upgrades': {'SW01': 6}, 'equipped': {}}, recursive=True)
     assert core.weaponAttack(state, 1) == model.weapon_value(model.GROWTH['weapons']['SW01']['atk'], 6)
     # the extra swords: owned after their quests, equippable by the traveler, table ATK
-    for sword, quest in (('SW09', 'nod-bonemos-offerings'), ('SW10', 'windward-flags')):
+    for sword, quest in (('SW11', 'fon-hidden-lab-access'), ('SW09', 'nod-bonemos-offerings'), ('SW10', 'windward-flags')):
         assert not core.canEquipWeapon(state, 'traveler', sword)
         state.story.quests[quest] = lua.table_from({'status': 'complete', 'count': 0, 'cycles': 1})
         assert core.canEquipWeapon(state, 'traveler', sword) and not core.canEquipWeapon(state, 'amber', sword)
