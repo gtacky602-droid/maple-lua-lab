@@ -38,7 +38,7 @@ def round_trip(label, checkpoint):
 
 session = core.new(8)
 core.action(session, 'story_start')
-assert core.setContentLevelCap(session, 80)
+assert core.setContentLevelCap(session, 200)  # native level cap since R557 (was 80)
 round_trip('new adventure', core.checkpoint(session))
 assert test_client(codec, text, client, core.checkpoint(session))
 

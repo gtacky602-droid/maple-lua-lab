@@ -14,9 +14,13 @@ import path from 'node:path';
 //    Rerir split into its two halves; damageScale is replaced by the coefficient below.
 //  - Boss attacks: one coefficient per boss x difficulty (table mean hit / lab mean hit),
 //    applied to damage the party takes during that fight. Timings, hitboxes and patterns stay.
-//  - Weapons: base ATK SW01-SW08 from content/balance/player-growth-20261212.json.
+//  - Weapons: base ATK SW01-SW08 from content/balance/player-growth-20261212.json; stats are
+//    refreshed after story_start so a new story starts at SW01's ATK 6 (the actor default is 4).
 //  - Damage numbers and HP text read 万/億.
 //  - MapleLogic009 field-boss save rescale divides before it multiplies (int64 overflow).
+//  - Level cap 80 -> 200 for a new story and for a restored save (user decision 2026-12-12). A save
+//    that sat at the old cap keeps the EXP it earned there in overflowXp; on restore that EXP is
+//    paid into levels as the lab's uncapped Lv200 route would have (C.releaseCappedExp).
 // Fields that hold counts (loom shuttleHP, apep wallHp, heretic anchors, narwhal eye/core hits,
 // primal fire objects, config-device summons) are not touched.
 // Test-only switch: a global MAPLE_TABLE_OFF=true before the scripts load leaves R556 behaviour.
@@ -161,6 +165,12 @@ function C.tableInstall()
   end
   return damageActor(s,a,amount,source,...)
  end
+ local action=C.action
+ function C.action(s,name,...)
+  local result=action(s,name,...)
+  if name=='story_start' then C.refreshArtifactStats(s,true) end
+  return result
+ end
  function C.enemyHitDamage(s,a,e,...)
   if e.defense==nil and e.level then e.defense=row(e.level)[3] end
   return enemyHitDamage(s,a,e,...)
@@ -170,6 +180,20 @@ end
 end
 `;
 }
+
+const RELEASE = `-- R557: EXP banked at the old Lv80 cap goes back into levels once the cap is 200.
+function C.releaseCappedExp(s)
+ local p=s.progression
+ if not p or (p.overflowXp or 0)<=0 then return 0 end
+ local cap=p.contentCap or 200
+ if p.level>=cap then return 0 end
+ local before=p.level
+ p.xp=p.xp+p.overflowXp;p.overflowXp=0
+ while p.level<cap and p.xp>=C.expNeeded(p.level) do p.xp=p.xp-C.expNeeded(p.level);p.level=p.level+1 end
+ if p.level==cap then p.overflowXp=p.xp;p.xp=0 end
+ return p.level-before
+end
+`;
 
 const FORMAT = `-- 1万 and above read as 万/億 (12.3万, 4567万, 1.23億, 60.2億); "123456!" crit strings too.
 function C.formatBig(n)
@@ -212,7 +236,7 @@ export function installEnemyBalance(src, settings) {
     [`local function al(s,e,n,color)
 if #s.numbers>=80 then table.remove(s.numbers,1)end
 s.numbers[#s.numbers+1]={x=e.x+(s.hits%5)*8,y=e.y-45-(s.hits%4)*15,text=tostring(n),life=.8,color=color}`,
-     `${FORMAT}local function al(s,e,n,color)
+     `${FORMAT}${RELEASE}local function al(s,e,n,color)
 if #s.numbers>=80 then table.remove(s.numbers,1)end
 s.numbers[#s.numbers+1]={x=e.x+(s.hits%5)*8,y=e.y-45-(s.hits%4)*15,text=C.formatBig(n),life=.8,color=color}`],
   ]);
@@ -244,8 +268,12 @@ refs[603]=(refs[598])(refs[1],refs[599],refs[600],refs[601],refs[602])`],
 refs[617]=(refs[615])(refs[1],refs[616])`],
     [`ctx.C=refs[1]\nend`, `refs[1].tableInstall()\nctx.C=refs[1]\nend`],
   ]);
-  // HUD text.
+  // HUD text and the level cap.
   edit('MapleView', [
+    [`s=C.new(8);C.action(s,'story_start');C.setContentLevelCap(s,80)`, `s=C.new(8);C.action(s,'story_start');C.setContentLevelCap(s,200)`],
+    [`not C.setContentLevelCap(restored,80) then return false end`, `not C.setContentLevelCap(restored,200) then return false end
+ C.releaseCappedExp(restored)
+ if C.refreshArtifactStats then C.refreshArtifactStats(restored,true) end`],
     [`write('PlayerHUD','HPText',string.format('HP   %d / %d',math.ceil(a.hp),a.maxhp))`,
      `write('PlayerHUD','HPText','HP   '..C.formatBig(math.ceil(a.hp))..' / '..C.formatBig(a.maxhp))`],
     [`say('Info',canopy.name..'　HP '..math.max(0,math.ceil(canopy.hp))..' / '..canopy.maxhp)`,

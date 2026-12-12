@@ -83,6 +83,14 @@ return function(C,config)
   end
  end
 
+ -- A new story starts on SW01 (ATK 6); the actor default is 4 until the first stat refresh.
+ local action=C.action
+ function C.action(s,name,...)
+  local result=action(s,name,...)
+  if name=='story_start' then C.refreshArtifactStats(s,true) end
+  return result
+ end
+
  function C.frame(s,mode,profile)
   local f=frame(s,mode,profile)
   f.tableBalance=true
