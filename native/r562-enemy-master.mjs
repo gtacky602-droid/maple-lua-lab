@@ -217,7 +217,21 @@ export function installEnemyMaster(src, lab, oldLab = lab) {
     }
     out.set(name, text);
   };
-  edit('MapleLogic000', [[tableModule(old), masterModule(old, master)]]);
+  // The R557 module as R561 carries it (its weapon list is overridden later by R559/R561 and is kept).
+  {
+    const text = src.get('MapleLogic000');
+    const start = text.indexOf('modules["table-balance"]=function()');
+    assert(start >= 0 && text.indexOf('modules["table-balance"]=function()', start + 1) < 0);
+    const install = text.indexOf('function C.tableInstall()', start);
+    const tail = '\nend\nend\nend\n';
+    const end = text.indexOf(tail, install) + tail.length;
+    assert(install > start && end > install);
+    const segment = text.slice(start, end);
+    const weapons = segment.match(/\["weapons"\]=\{([^}]*)\}/)[1];
+    const kept = Object.fromEntries([...weapons.matchAll(/\["(SW\d+)"\]=(\d+)/g)].map(m => [m[1], Number(m[2])]));
+    assert.equal(segment.split('\n').length, tableModule({...old, weapons: kept}).split('\n').length);
+    out.set('MapleLogic000', text.slice(0, start) + masterModule({...old, weapons: kept}, master) + text.slice(end));
+  }
   // Field boss kill EXP from the table row.
   edit('MapleLogic009', [[`rewardMora=c.mora,expRole=c.expRole or'field_boss'`,
     `rewardMora=c.mora,fixedKillXp=c.tableXp,expRole=c.expRole or'field_boss'`]]);
