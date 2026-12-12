@@ -73,8 +73,9 @@ def _table_skill_mean(names, mode=None):
 
 def _lab_hits(spec):
     hits = []
-    for move in spec.get('moves') or ():
-        if isinstance(move, dict) and isinstance(move.get('damage'), (int, float)):
+    moves = spec.get('moves') or ()
+    for move in (moves.values() if isinstance(moves, dict) else moves):
+        if isinstance(move, dict) and isinstance(move.get('damage'), (int, float)) and move['damage'] > 0:
             hits.append(move['damage'])
     damage = spec.get('damage')
     if isinstance(damage, dict):
