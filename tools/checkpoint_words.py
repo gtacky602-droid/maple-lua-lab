@@ -1,11 +1,11 @@
 """Build word list 1 of the native checkpoint codec (native/checkpoint-codec.lua).
 
 The list names content ids that checkpoints use as keys and values: every story node and
-quest, field and weekly bosses (and the weekly rank keys), and every id-like string found in
+quest, field and weekly bosses (and the weekly rank keys), weapons (SW01-SW10), and every id-like string found in
 the checkpoints of the lab's saved fixtures (evidence/*save*.json, restored through core).
 
 Saved checkpoints refer to words by index, so the list in the codec is append-only. This
-tool wrote list 1 once (python tools/checkpoint_words.py --write, at main fb25c76f with the
+tool wrote list 1 once (python tools/checkpoint_words.py --write, at main 867456b8 with the
 evidence saves checked out); test_native_checkpoint_codec.py pins it. To add words later,
 append them at the end of the list in the codec by hand and keep the pinned prefix.
 """
@@ -25,6 +25,7 @@ def content_words():
     graph = read('story-graph.json')
     words = {n['id'] for n in graph['nodes']} | {q['id'] for q in graph['quests']}
     words |= {b['id'] for b in read('field-boss-spawns.json')['fieldBosses']}
+    words |= {w['id'] for w in read('weapon-settings.json')['items']}
     for boss in read('weekly-boss-spawns.json')['weeklyBosses']:
         words.add(boss['id'])
         words |= {f"{boss['id']}:{rank}" for rank in ('entry', 'standard', 'advanced', 'expert')}

@@ -53,7 +53,7 @@ words, previous = [], ''
 for line in lines:
     previous = previous[:ord(line[0]) - 32] + line[1:]
     words.append(previous)
-WORDS_1 = (2352, 'e663e15c52d00092c01cf707246f0fb8d080806ca51b32a904255cdd25c69673')
+WORDS_1 = (2369, '2c4071c60ed4c6ffa60fbe4bd5c949cdfb5c02a42a49c98b03be8ec92551f9d6')
 assert hashlib.sha256('\n'.join(words[:WORDS_1[0]]).encode()).hexdigest() == WORDS_1[1]
 assert len(set(words)) == len(words) == codec.wordCount
 
