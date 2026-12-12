@@ -72,7 +72,7 @@ return function(C)
   local n,critical=C.enemyHitDamage(s,cast,e,mult,element,resist)
   if e.role=='breeder' and e.shell>0 then n=math.max(1,math.floor(n*.33)) end
   n=math.min(n,e.hp)
-  C.combatNumber(s,e,critical and (n..'!') or n,color)
+  C.combatNumber(s,e,critical and (C.formatBig(n)..'!') or n,color)
   s.hits=s.hits+1;s.damage=s.damage+n
   contribution(s,w,cast.id)
   if n==e.hp then gone(s,w,spec,e,'hit',cast.id)

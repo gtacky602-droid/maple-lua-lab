@@ -19,7 +19,7 @@ return function(C,G,M)
   local ability=cast.key or 'normal'
   personal.skills[ability]=(personal.skills[ability] or 0)+amount
   s.damage=s.damage+amount;s.hits=s.hits+1
-  C.combatNumber(s,b,critical and amount..'!' or amount,color)
+  C.combatNumber(s,b,critical and (C.formatBig(amount)..'!') or amount,color)
   C.combatEvent(s,'hit',cast.id,b.id,amount,cast.key)
   local e=s.events[#s.events]
   e.element=element;e.critical=not not critical;e.reaction=cast.reaction or false
