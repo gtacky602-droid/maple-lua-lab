@@ -104,9 +104,23 @@ def atk_of(weapon_atk, n, feather, pct):
     return math.floor((weapon_value(weapon_atk, n) + feather) * (1 + pct / 100))
 
 
+def owned_weapons(level):
+    return [key for key, w in GROWTH['weapons'].items() if w['acquireLevel'] <= level]
+
+
 def gear(level, case):
-    """Return the traveler and companion loadout for one case at one level."""
-    weapon_id = best_weapon(level)
+    """Return the traveler and companion loadout for one case at one level.
+
+    Since the 2026-12-12 extra swords the standard and max cases take the strongest owned sword
+    for the budget (a new sword +0 can be weaker than the previous one +10; the player keeps the
+    stronger one), not simply the newest. Minimal stays on the newest sword +0."""
+    if case != 'minimal':
+        rows = [gear_with(level, case, key) for key in owned_weapons(level)]
+        return max(rows, key=lambda row: (row['atk'], GROWTH['weapons'][row['weapon']]['acquireLevel']))
+    return gear_with(level, case, best_weapon(level))
+
+
+def gear_with(level, case, weapon_id):
     weapon = GROWTH['weapons'][weapon_id]
     if case == 'minimal':
         return dict(weapon=weapon_id, upgrade=0, rarity=None, itemLv=None, enhance=0, stars=0,
