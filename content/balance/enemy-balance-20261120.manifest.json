@@ -1,0 +1,18 @@
+{
+  "status": "design-proposal-not-live",
+  "source": "Maple_Enemy_Balance_20261120.json",
+  "sha256": "1b905a69de1549e61e326dc377eeb0103739261d5140c05a08278c6fd4cbc6a8",
+  "enemy_id_count": 1063,
+  "counts": {
+    "enemy_variants": 1126,
+    "attack_components": 4091,
+    "level_baselines": 200
+  },
+  "constraints": [
+    "Lv cap 200",
+    "shared party EXP",
+    "no boss HP scaling by player count",
+    "unverified Miliastra runtime",
+    "do not overwrite existing spawn or skill behavior"
+  ]
+}

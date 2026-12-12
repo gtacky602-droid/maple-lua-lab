@@ -32,3 +32,12 @@ JSON/CSVへの展開物は同日の会話添付 `Maple_Enemy_Balance_20261120.js
 The user explicitly approved GitHub/Sites publication. The entire local attachment was revalidated: 1,126 enemy variant rows, 4,091 attack component rows, 200 level baseline rows, 1,063 unique enemy IDs. SHA-256 of the complete JSON attachment: `1b905a69de1549e61e326dc377eeb0103739261d5140c05a08278c6fd4cbc6a8`.
 
 `tools/import_enemy_balance_20261120.py` is committed and validates these counts before writing to `content/balance/`. **Important: this repository does not yet contain the full JSON/CSV payload, and the live Sites publishing step remains outstanding.** The importer is a staging utility, not evidence that publication is complete.
+
+## 2026-12-12 追記: 全件データをコミット
+`tools/import_enemy_balance_20261120.py` で全件JSONを取り込み、次の2ファイルをコミットした。
+- `content/balance/enemy-balance-20261120.json`（全件。SHA-256 `1b905a69de1549e61e326dc377eeb0103739261d5140c05a08278c6fd4cbc6a8`、元の添付と同一バイト）
+- `content/balance/enemy-balance-20261120.manifest.json`（件数とSHA-256の記録）
+
+件数: enemy_variants 1,126 / attack_components 4,091 / level_baselines 200 / progression 12、敵ID 1,063種類。
+上の「全件JSON/CSVをGitHubへコミットした状態ではない」は、この追記の時点で解消した（CSVは同じ内容なのでコミットしていない）。
+状態は変わらず**設計案 / 幻境実機未検証 / 戦闘Lua未変更**。ネイティブGIL（MAPLE_R555時点）とSitesにはまだ反映していない。
