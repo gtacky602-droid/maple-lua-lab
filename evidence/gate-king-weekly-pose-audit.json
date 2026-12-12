@@ -1,143 +1,147 @@
 {
- "sheet": "対局のキング 新頭身 待機＋8ポーズ（順55）.png",
- "sheetSha256": "dff7307214f9ee8aaa8ad750bd5bf8bad49db18493742d403c833bd81e6b2fa6",
- "source": "gate-king-weekly-poses-source-v2.png",
- "sourceSha256": "c2ac46ea50307d9f56ca96f789d11c6ce0367cd7ad25decbb30f5ebac0a181da",
+ "sheet": "対局のキング 本作体型 待機＋8ポーズ（順57）.png",
+ "sheetSha256": "8fedad468424f62cf45f3b80858988acd7e643b14b30d604f1bfb6354d4cd988",
+ "source": "gate-king-weekly-poses-source-v3.png",
+ "sourceSha256": "a6e29cc6072c2116f2bbbde52eca1926089e0078b90facd7451810b9d5491bb1",
  "key": {
   "backgroundMagenta": 48,
   "spillLimit": 12,
   "edgeWidth": 2,
-  "background": 1144372,
-  "despilledEdgePixels": 14249,
+  "background": 985531,
+  "despilledEdgePixels": 11171,
   "edgePixelsAboveSpill": 0,
-  "opaquePixelsAboveBackground": 29,
-  "droppedSpecks": 0,
+  "opaquePixelsAboveBackground": 54,
+  "droppedSpecks": 2,
   "mode": "connected",
   "groundLine": {
    "strokes": [
     [
-     100,
-     358,
-     211,
-     361
+     116,
+     355,
+     185,
+     359
     ],
     [
-     216,
-     357,
-     290,
-     361
+     259,
+     355,
+     337,
+     359
     ],
     [
-     534,
-     358,
-     602,
-     361
+     522,
+     355,
+     576,
+     359
     ],
     [
-     624,
-     357,
-     707,
-     361
+     660,
+     355,
+     739,
+     359
     ],
     [
-     866,
-     358,
-     936,
-     361
+     877,
+     355,
+     953,
+     359
     ],
     [
-     1036,
-     357,
-     1122,
-     361
+     1045,
+     355,
+     1159,
+     359
     ],
     [
-     1140,
-     358,
-     1224,
-     361
+     1163,
+     355,
+     1238,
+     359
     ],
     [
-     57,
-     750,
-     122,
+     56,
+     749,
+     115,
      752
     ],
     [
-     452,
-     750,
-     527,
+     201,
+     749,
+     251,
      752
     ],
     [
-     631,
-     750,
-     719,
+     433,
+     748,
+     507,
      752
     ],
     [
-     224,
-     1177,
-     255,
-     1180
-    ],
-    [
-     93,
-     1181,
-     170,
-     1183
-    ],
-    [
-     480,
-     1181,
-     546,
-     1183
-    ],
-    [
-     635,
-     1179,
+     630,
+     748,
      715,
-     1183
+     752
     ],
     [
-     880,
-     1181,
-     949,
-     1183
+     479,
+     1169,
+     556,
+     1173
     ],
     [
-     1044,
-     1180,
-     1138,
-     1183
+     643,
+     1169,
+     730,
+     1173
+    ],
+    [
+     872,
+     1169,
+     951,
+     1173
+    ],
+    [
+     1065,
+     1169,
+     1151,
+     1173
     ]
    ],
-   "pixels": 4302,
-   "specks": 36
+   "pixels": 5217,
+   "specks": 18
+  }
+ },
+ "soles": {
+  "slam": {
+   "sole": 358,
+   "shoes": [
+    875,
+    997
+   ],
+   "trimmedPixels": 0
   }
  },
  "idle": {
   "target": {
-   "drawPx": 120,
+   "drawPx": 136,
    "drawPerLegacy": 1
   },
   "headTop": {
-   "ready": 14
+   "ready": 63
   },
   "headSheetPx": [
-   343
+   291
   ]
  },
  "floors": {
-  "0": 357,
-  "1": 749,
-  "2": 1183
+  "0": 359,
+  "1": 748,
+  "2": 1186
  },
  "referencePoses": [
   "ready"
  ],
  "referenceMetric": "target",
- "sheetBodyPx": 343.0,
+ "sheetBodyPx": 291.0,
  "fit": null,
  "reachFit": {
   "minX": 53,
@@ -145,40 +149,40 @@
   "margin": 2,
   "drawPerLegacy": 1,
   "measureOnly": true,
-  "farthestSheetPx": 259.5,
-  "matchedScale": 0.3498542274052478,
+  "farthestSheetPx": 295.0,
+  "matchedScale": 0.46735395189003437,
   "factor": 1,
   "overflowDisplayPx": {
-   "ready": 0.0,
-   "shoulder": 0.0,
-   "slam": 19.8,
-   "tackle": 37.8,
-   "spin": 30.8,
-   "leap": 36.7,
-   "kneel": 15.7,
-   "raise": 9.3,
-   "recover": 18.7
+   "ready": 28.1,
+   "shoulder": 32.5,
+   "slam": 84.9,
+   "tackle": 50.8,
+   "spin": 67.8,
+   "leap": 30.0,
+   "kneel": 54.3,
+   "raise": 34.4,
+   "recover": 53.1
   }
  },
- "displayPerSheetPx": 0.3498542274052478,
+ "displayPerSheetPx": 0.46735395189003437,
  "poses": {
   "ready": {
    "crop": [
-    77,
-    12,
-    218,
-    347
+    39,
+    61,
+    339,
+    295
    ],
    "pivot": [
-    118,
-    345
+    164,
+    293
    ],
-   "height": 120,
+   "height": 136,
    "sheetBox": [
-    79,
-    14,
-    214,
-    343
+    41,
+    63,
+    335,
+    291
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
@@ -186,179 +190,179 @@
   },
   "shoulder": {
    "crop": [
-    472,
-    4,
-    238,
-    355
+    431,
+    21,
+    351,
+    340
    ],
    "pivot": [
-    151,
-    353
+    185,
+    338
    ],
-   "height": 123,
+   "height": 157,
    "sheetBox": [
-    474,
-    6,
-    234,
-    351
+    433,
+    23,
+    347,
+    336
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": 0.00164
+   "scaleError": -0.0002
   },
   "slam": {
    "crop": [
-    836,
-    89,
-    382,
-    270
+    834,
+    96,
+    399,
+    264
    ],
    "pivot": [
-    210,
-    268
+    102,
+    262
    ],
-   "height": 93,
+   "height": 122,
    "sheetBox": [
-    838,
-    91,
-    378,
-    266
+    836,
+    98,
+    395,
+    260
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": -0.00066
+   "scaleError": 0.00402
   },
   "tackle": {
    "crop": [
-    38,
-    471,
-    311,
-    280
+    16,
+    477,
+    362,
+    273
    ],
    "pivot": [
-    50,
-    278
-   ],
-   "height": 97,
-   "sheetBox": [
-    40,
-    473,
-    307,
-    276
-   ],
-   "liftSheetPx": 0,
-   "liftDisplayPx": 0.0,
-   "scaleError": 0.00456
-  },
-  "spin": {
-   "crop": [
-    441,
-    451,
-    387,
-    300
-   ],
-   "pivot": [
-    146,
-    298
-   ],
-   "height": 104,
-   "sheetBox": [
-    443,
-    453,
-    383,
-    296
-   ],
-   "liftSheetPx": 0,
-   "liftDisplayPx": 0.0,
-   "scaleError": 0.00428
-  },
-  "leap": {
-   "crop": [
-    865,
-    412,
-    326,
-    337
-   ],
-   "pivot": [
-    68,
-    337
-   ],
-   "height": 117,
-   "sheetBox": [
-    867,
-    414,
-    322,
-    335
-   ],
-   "liftSheetPx": 12,
-   "liftDisplayPx": 4.198,
-   "scaleError": -0.00172
-  },
-  "kneel": {
-   "crop": [
-    21,
-    937,
-    390,
-    248
-   ],
-   "pivot": [
-    192,
-    246
-   ],
-   "height": 85,
-   "sheetBox": [
-    23,
-    939,
-    386,
-    244
-   ],
-   "liftSheetPx": 0,
-   "liftDisplayPx": 0.0,
-   "scaleError": -0.00427
-  },
-  "raise": {
-   "crop": [
-    448,
-    818,
-    332,
-    364
-   ],
-   "pivot": [
-    152,
-    362
+    138,
+    271
    ],
    "height": 126,
    "sheetBox": [
-    450,
-    820,
-    328,
-    360
+    18,
+    479,
+    358,
+    269
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": 0.00042
+   "scaleError": 0.00224
+  },
+  "spin": {
+   "crop": [
+    417,
+    471,
+    418,
+    278
+   ],
+   "pivot": [
+    158,
+    276
+   ],
+   "height": 128,
+   "sheetBox": [
+    419,
+    473,
+    414,
+    274
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": -0.00043
+  },
+  "leap": {
+   "crop": [
+    851,
+    403,
+    359,
+    345
+   ],
+   "pivot": [
+    180,
+    345
+   ],
+   "height": 160,
+   "sheetBox": [
+    853,
+    405,
+    355,
+    343
+   ],
+   "liftSheetPx": 48,
+   "liftDisplayPx": 22.433,
+   "scaleError": -0.00189
+  },
+  "kneel": {
+   "crop": [
+    12,
+    939,
+    404,
+    249
+   ],
+   "pivot": [
+    172,
+    247
+   ],
+   "height": 115,
+   "sheetBox": [
+    14,
+    941,
+    400,
+    245
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00435
+  },
+  "raise": {
+   "crop": [
+    416,
+    818,
+    359,
+    352
+   ],
+   "pivot": [
+    189,
+    350
+   ],
+   "height": 163,
+   "sheetBox": [
+    418,
+    820,
+    355,
+    348
+   ],
+   "liftSheetPx": 0,
+   "liftDisplayPx": 0.0,
+   "scaleError": 0.00222
   },
   "recover": {
    "crop": [
-    855,
-    878,
-    362,
-    304
+    825,
+    875,
+    416,
+    295
    ],
    "pivot": [
-    155,
-    302
+    187,
+    293
    ],
-   "height": 105,
+   "height": 136,
    "sheetBox": [
-    857,
-    880,
-    358,
-    300
+    827,
+    877,
+    412,
+    291
    ],
    "liftSheetPx": 0,
    "liftDisplayPx": 0.0,
-   "scaleError": 0.00042
+   "scaleError": 0.0
   }
  }
 }

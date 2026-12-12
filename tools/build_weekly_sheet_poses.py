@@ -28,6 +28,10 @@ EDGE = 2
 CORE = 90
 BALANCE = 60
 
+# Idle heights (crown tip to sole, display px) of the order-57/58 royal pair.
+KING_PX = 136
+QUEEN_PX = 180
+
 BOSSES = {
     'false-moon': dict(
         grid=(3, 3),
@@ -221,47 +225,58 @@ BOSSES = {
         reachFit=dict(minX=82, maxX=878, margin=2, drawPerLegacy=1, measureOnly=True),
     ),
     'gate-king': dict(
-        # Order-55 sheet (6-head redraw, 2026-12-12), the royal king of WT09..WT19 (the board pieces keep
-        # their rectangles).  The first cell is the new idle (sword planted) and replaces the old 150 px idle
-        # (gate-weekly-king-*) everywhere.  Every cell faces right; weekly-gate.lua mirrors him facing left.
+        # Order-57 sheet (game-shape redraw, 2026-12-12), the royal king of WT09..WT19 (the board pieces keep
+        # their rectangles).  He is drawn as in the game: round, with a white belly and a crimson cape, about
+        # as wide as he is tall.  It replaces the order-55 six-head knight (v2, kept for R549).  The first
+        # cell is the idle (sword on the shoulder); every cell faces right and weekly-gate.lua mirrors him
+        # facing left.  The cells keep the v2 pose keys: shoulder is the wind-up, kneel the sit-down.
         idle=None,
-        version=2,
+        version=3,
         grid=(3, 3),
         poses=['ready', 'shoulder', 'slam', 'tackle', 'spin', 'leap', 'kneel', 'raise', 'recover'],
         reference=['ready'],
-        # Crown tip to sole of the new idle is drawn at 120 px, the height of the other redrawn humanoids
-        # (Raiden, False Moon, Heretic, Knave 116; Capitano, Ronova 120; Childe 112; Signora 120).
+        # Crown tip to sole of the idle: KING_PX.  The traveler stands 88 px, so the king reads clearly
+        # bigger and much wider than the player, as in the game.
         # weekly-gate.lua draws each pose at its legacy height, so legacy px = display px.
         metric='target',
-        target=dict(drawPx=120, drawPerLegacy=1),
+        target=dict(drawPx=KING_PX, drawPerLegacy=1),
         ownFloor=True,
-        # The reverse-grip leap is drawn off the ground; it keeps its height above the row's floor.
+        # The leaping slam is drawn off the ground; it keeps its height above the row's floor.
         airborne=['leap'],
+        # Only the trailing boot is lowest in the leap: keep the figure's middle (between the boots) over the anchor.
+        airborneAnchor='bbox',
+        # The slam's blade tip rests on the floor right of the boots: the boots' span is the support.
+        soles={'slam': [358, 875, 997]},
         accents=[],
         # The sheet draws a thin dark floor stroke under every grounded pose: cleared before measuring.
         groundLine=True,
         # The crimson cape and its red lining must survive the key.
         key='connected',
-        # The shouldered and raised blades cross the even row lines.
+        # The raised and swung blades cross the even row lines.
         fitCells=True,
         # The king walks the board within x 53..907 (board edge 13 px in).  measureOnly: the reach past the
         # screen edge from there is recorded and nothing is shrunk.
         reachFit=dict(minX=53, maxX=907, margin=2, drawPerLegacy=1, measureOnly=True),
     ),
     'gate-queen': dict(
-        # Order-56 sheet (6-head redraw, 2026-12-12), the royal queen.  The first cell is the new idle (staff
-        # planted) and replaces the old 158 px idle (gate-weekly-queen-*).  Every cell faces left; weekly-
-        # gate.lua mirrors her facing right.  throw has the forward hand empty (the spears are in flight).
+        # Order-58 sheet (game-shape redraw, 2026-12-12), the royal queen: slim, in a long flared dress with
+        # curled hems, a tall crown and a staff, replacing the order-56 queen (v2).  The first cell is the
+        # idle (staff planted).  Every cell faces left; weekly-gate.lua mirrors her facing right.  throw has
+        # the forward hand empty (the spears are in flight).
         idle=None,
-        version=2,
+        version=3,
         grid=(3, 3),
         poses=['ready', 'raise', 'throw', 'thrust', 'ground', 'spread', 'collapse', 'recover', 'low'],
         reference=['ready'],
-        # Crown tip to sole of the new idle: 116 px.
+        # Crown tip to sole of the idle: QUEEN_PX, about one of the king's heads taller than him, as the
+        # two stand side by side in the game.
         metric='target',
-        target=dict(drawPx=116, drawPerLegacy=1),
+        target=dict(drawPx=QUEEN_PX, drawPerLegacy=1),
         ownFloor=True,
         airborne=[],
+        # Her feet are under the dress: the hem's span is the support.  In ground and low the staff tip
+        # touches the floor left of the hem and is left out of it.
+        soles={'ground': [777, 537, 774], 'low': [1189, 930, 1194]},
         accents=[],
         groundLine=True,
         key='connected',
