@@ -56,6 +56,8 @@ for line in lines:
 WORDS_1 = (2369, '2c4071c60ed4c6ffa60fbe4bd5c949cdfb5c02a42a49c98b03be8ec92551f9d6')
 assert hashlib.sha256('\n'.join(words[:WORDS_1[0]]).encode()).hexdigest() == WORDS_1[1]
 assert len(set(words)) == len(words) == codec.wordCount
+# Words appended after list 1 (never reorder): the Lv94 sword.
+assert words[WORDS_1[0]:] == ['SW11'], words[WORDS_1[0]:]
 
 # Tags 10 and 11 exist only in format 2, and a set step must move forward.
 probe = lua.eval("""function(codec)

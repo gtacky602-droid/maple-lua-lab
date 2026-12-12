@@ -8,6 +8,7 @@ Saved checkpoints refer to words by index, so the list in the codec is append-on
 tool wrote list 1 once (python tools/checkpoint_words.py --write, at main 867456b8 with the
 evidence saves checked out); test_native_checkpoint_codec.py pins it. To add words later,
 append them at the end of the list in the codec by hand and keep the pinned prefix.
+Appended by hand since: SW11 (2026-12-12, the Lv94 sword).
 """
 import json
 import re
