@@ -16,6 +16,7 @@ s = ctx.state()[0]
 child = lambda obj, k: obj.GetChild(obj, k)
 lua.execute("function __node(C,s,node,level) s.progression.level=level;C.enterStoryNode(s,node) end")
 lua.globals().__node(C, s, 'mond-town', 1)
+lua.eval("function(s) s.story.visited['mond-wp-8']=true;s.story.visited['mond-wp-12']=true end")(s)
 update()
 a = ctx.hud.Atlas
 child(ctx.hud.Mini, 'Map').click(); update()
