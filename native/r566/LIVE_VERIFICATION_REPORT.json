@@ -1,0 +1,44 @@
+{
+  "stage": "MAPLE_R566_POLISHED",
+  "gil_path": "c:/Users/tacky/Documents/genshin/outputs/maple-native-r566-polished/MAPLE_R566_POLISHED.gil",
+  "beyond_local_export_copy": "C:/Users/tacky/AppData/LocalLow/miHoYo/Genshin Impact/BeyondLocal/Beyond_Local_Export/MAPLE_R566_POLISHED.gil",
+  "sha256": "dd6a8b1a7eb8b96070f0548ebda27565d5b7f43d51b177ce21fd2fbd5ca1b806",
+  "bytes": 20063419,
+  "verified_at_jst": "2026-12-16T00:53:13+09:00",
+  "offline_checks": {
+    "lazy_boot_decoded_pages": 0,
+    "world_open_decoded_pages": 1,
+    "nation_open_decoded_pages": 2,
+    "atlas_maps_opened": 83,
+    "warp_rows": 905,
+    "tag_overlaps": 0,
+    "working_titles_remaining": 0,
+    "starfell_lv_range": "1-16",
+    "avidya_lv_range": "60-79",
+    "save_premature_ack_guard": "PASS",
+    "weekly_regressions": "16/16 PASS",
+    "field_regressions": "50/50 PASS"
+  },
+  "live_checks": {
+    "isolated_import": {
+      "passed": true,
+      "screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261216_004819_618_r566-imported-card.png",
+      "sha256": "c07270dfa424b03fc60f53adcb2ec877306f1476daf79a1b5ad2b4f3c3494ccd"
+    },
+    "world_atlas_lazy": {
+      "passed": true,
+      "screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261216_005201_428_r566-live-world2.png",
+      "sha256": "bb2837aa232b1108209f7910d826c651e174ee70c993570f2ab18f78f4106ab1"
+    },
+    "mondstadt_starfell_lv1_16": {
+      "passed": true,
+      "screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261216_005313_735_r566-live-mond-areas.png",
+      "sha256": "3a94337eddb007a62b8143833801db8ded2005974197701332a4ea68c605f31b"
+    },
+    "brightcrown_area_clean": {
+      "passed": true,
+      "screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261216_005238_540_r566-live-mondstadt2.png",
+      "sha256": "a88f750f3cf57f33841a44b73136c87ab8eaf7d0c9ed763b8534fc9dab1e9f73"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "stage": "MAPLE_R565_FROST_LAZY",
+  "gil_path": "c:/Users/tacky/Documents/genshin/outputs/maple-native-r565-frost-lazy/MAPLE_R565_FROST_LAZY.gil",
+  "beyond_local_export_copy": "C:/Users/tacky/AppData/LocalLow/miHoYo/Genshin Impact/BeyondLocal/Beyond_Local_Export/MAPLE_R565_FROST_LAZY.gil",
+  "sha256": "9dc3bb1094a078cde4d122ce0678b7690cfc1df09f29bc6f5c6b7eb524239bfa",
+  "verified_at_jst": "2026-12-15T23:27:35+09:00",
+  "editor_metrics": {
+    "save_data_mb": "18.13MB/20MB",
+    "server_save_data_mb": "0.02MB/3MB",
+    "compute_load": "正常",
+    "memory_load": "正常",
+    "screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261215_231053_503_r565-after-148-18.png",
+    "screenshot_sha256": "3f26d229eb67e3baef5b35abf2ff380a6a7fc5d8ad80816ebe71a2e62c06360a"
+  },
+  "live_checks": {
+    "isolated_import_no_overwrite": {
+      "passed": true,
+      "screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261215_230904_192_r565-after-import.png",
+      "sha256": "5a4e7997a959daca59e8de04919054e795c9d838da146510a3f231005a9c6f09"
+    },
+    "lazy_boot_and_world_atlas": {
+      "passed": true,
+      "screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261215_231522_785_r565-atlas-world.png",
+      "sha256": "bb2837aa232b1108209f7910d826c651e174ee70c993570f2ab18f78f4106ab1"
+    },
+    "nod_krai_nation_map": {
+      "passed": true,
+      "screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261215_231553_869_r565-atlas-nodkrai.png",
+      "sha256": "11688c7d48f60caed521a5d9e122bcafb12a7f5f91ca1100505580b03d5cb23d"
+    },
+    "frostmoon_area_zero_overlap": {
+      "passed": true,
+      "screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261215_231627_573_r565-atlas-frostmoon.png",
+      "sha256": "a2d0b0594c95dcf8316f3802b2d0e244441b62511646e33dabccff9793ab1759"
+    },
+    "frostmoon_child_page_12_places_no_travel": {
+      "passed": true,
+      "open_screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261215_231703_066_r565-atlas-frost-child.png",
+      "open_sha256": "ea5e971dc18bfd30bea3609f3e0ec8a1f9b1ba36d332aa372e680d8624553133",
+      "pick1_screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261215_231743_229_r565-atlas-frost-child-pick1.png",
+      "pick1_sha256": "20ea751b06a74e06246a842fbba6c2eb9eda05eaf2affb003b5f5aba92d80c60",
+      "return_screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261215_231823_405_r565-atlas-back-frostmoon.png",
+      "return_sha256": "a2d0b0594c95dcf8316f3802b2d0e244441b62511646e33dabccff9793ab1759"
+    },
+    "durable_save_and_reentry": {
+      "passed": true,
+      "durableSaveVerified": true,
+      "before_exit_state": "依頼 0 / 4 (配達は、スライム待ち！)",
+      "before_exit_screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261215_231935_060_r565-quest-accepted.png",
+      "before_exit_sha256": "9016b3c74570fe9e93b489af7b12e0ba5e4b905db24623b568be4c5c9307062f",
+      "server_temp_data_screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261215_232533_563_r565-save-data-list.png",
+      "server_temp_data_sha256": "e77914c783fe3e5ab585b050dc3d78a3e81f92c1932d4a1d59cb7eed2815440b",
+      "after_reentry_state": "依頼 0 / 4 (配達は、スライム待ち！)",
+      "after_reentry_screenshot": "C:/Users/tacky/Documents/genshin/milimiliastra/mcp_editor_lab/screens/20261215_232735_157_r565-reenter-live.png",
+      "after_reentry_sha256": "2ea2a7b2585d88b242a07a148c1e840f0c0a9334bff483164c295cd48215e3d8"
+    }
+  }
+}
