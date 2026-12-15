@@ -24,6 +24,9 @@ return function(graph)
  add('mond-wp-8',{to='anemo-approach',x=760,arrivalX=60,arrivalY=480,rideLabel='岩棚の奥から無相の風へ'})
  drop('sumeru-field','tunigi-camp')
  drop('tunigi-camp','sumeru-field')
+ drop('nod-field','nod-special-camp')
+ drop('nod-special-camp','nod-field')
+ drop('nod-quiet-rim','nod-town')
  for _,q in ipairs(graph.quests) do
   if q.id=='dvalin-weekly-commission' then
    local old='南の街道から風龍の空域へ。'

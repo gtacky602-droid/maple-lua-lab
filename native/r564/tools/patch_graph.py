@@ -51,6 +51,12 @@ def patch(graph):
     drop('sumeru-field', 'tunigi-camp')
     drop('tunigi-camp', 'sumeru-field')
 
+    # The provisional Nod-Krai special area is closed: no door in, no door out. Its places and its
+    # requests stay in the tables (other scripts name them) but can no longer be reached or offered.
+    drop('nod-field', 'nod-special-camp')
+    drop('nod-special-camp', 'nod-field')
+    drop('nod-quiet-rim', 'nod-town')
+
     quests = {q['id']: q for q in graph['quests']}
     q = quests['dvalin-weekly-commission']
     old = '南の街道から風龍の空域へ。'
