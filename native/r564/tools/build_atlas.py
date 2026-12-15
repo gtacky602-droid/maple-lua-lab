@@ -57,13 +57,13 @@ LEVELS = {1: (1, 20), 2: (20, 40), 3: (40, 60), 4: (60, 80), 5: (80, 100), 6: (1
           14: (155, 170), 15: (165, 180), 16: (175, 190), 17: (190, 200), 18: (25, 35), 19: (65, 75),
           20: (85, 95), 21: (35, 50), 22: (115, 130), 23: (165, 180), 24: (175, 190)}
 SIDE_NAMES = {9: 'ドラゴンスパイン', 10: '沈玉の谷', 11: '淵下宮', 12: 'トゥニギの黒淵', 13: '往日の海',
-              14: '北モンド・ドーンマンポート', 15: 'オシカ・ナタ', 16: 'ナド・クライ特別地域', 17: 'ノヴォキッチェヴ',
+              14: '風止みの山', 15: 'オシカ・ナタ', 16: 'ナド・クライ特別地域', 17: 'ノヴォキッチェヴ',
               18: '金リンゴ群島', 19: 'ヴェルーリヤ・ミラージュ', 20: 'シムランカ', 21: '層岩巨淵・地下鉱区',
               22: '古の聖山', 23: '空の神殿', 24: '霜月'}
 # Side areas on the Teyvat sheet, redrawn from the official tiles: index -> least width of the view.
 REDRAW = {9: 1150, 10: 1500, 12: 700, 14: 1150, 15: 1150, 17: 1500}
 NEIGHBOURS = {1: [2], 2: [1, 3, 4], 3: [2, 4], 4: [2, 5, 6], 5: [4, 6], 6: [5, 7, 4], 7: [6, 8], 8: [7]}
-ALIAS = {'ハドラマヴェス砂漠': 'ハドラマヴェス', 'スメールの森林': '森林', 'フォンテーヌ湖': '湖', 'フォンテーヌ北部': '北部',
+ALIAS = {'ハドラマヴェス砂漠': 'ハドラマヴェス', 'スメールの森林': '森林', 'フォンテーヌ運動エネルギー工学科学研究院地区': '研究院地区', 'エリニュス山林地区': 'エリニュス', 'フォンテーヌ廷地区': 'フォンテーヌ廷', 'テスカテペトン山脈': 'テスカテペトン', 'フォンテーヌ湖': '湖', 'フォンテーヌ北部': '北部',
          'フォンテーヌ東部': '東部', 'フォンテーヌ南部': '南部', '万火のほとぎ周辺': '万火のほとぎ', 'クァワカン断崖周辺': 'クァワカン',
          'アトクパンの大地': 'アトクパン', 'トヤック源泉地': 'トヤック', 'テケメカンの谷': 'テケメカン', 'のびのびリゾート': 'リゾート',
          '北東の円環島': '円環島', '東部の雪原と工業区': '東部工業区', '雪の町と白虹峠': '雪の町', 'パハ島周辺': 'パハ島'}
@@ -213,6 +213,25 @@ def trunk_roads(members, where, link):
     return kept
 
 
+# Official area names and frames (HoYoLAB interactive map, map_anchor/list, map 2, ja-jp).
+ANCHORS = [a for a in json.load(open(sys.argv[4], encoding='utf-8'))['data']['list']]
+# Chenyu Vale's three official frames share the one side map.
+MERGE = {'沈玉の谷・南峰': '沈玉の谷', '沈玉の谷・上谷': '沈玉の谷', '来歆山': '沈玉の谷'}
+SIDE_OF = {(1, 'ドラゴンスパイン'): 9, (1, '風止みの山'): 14, (2, '沈玉の谷'): 10, (6, 'オシカ・ナタ'): 15,
+           (8, 'ノヴォキッチェヴ'): 17}
+ANCHOR_ORDER = {MERGE.get(a['name'], a['name']): int(a['id']) for a in ANCHORS}
+extra_side = {}
+
+
+def official_area(x, y):
+    inside = [(abs((a['r_x'] - a['l_x']) * (a['r_y'] - a['l_y'])), a['name']) for a in ANCHORS
+              if a['l_x'] <= x <= a['r_x'] and a['l_y'] <= y <= a['r_y']]
+    if not inside:
+        inside = [(max(a['l_x'] - x, x - a['r_x'], 0) + max(a['l_y'] - y, y - a['r_y'], 0), a['name']) for a in ANCHORS]
+    name = min(inside)[1]
+    return MERGE.get(name, name)
+
+
 geo = {k: v for k, v in base.items() if int(k) >= 9}
 checks = {}
 world_points = {}
@@ -239,19 +258,12 @@ for k in range(1, 9):
             dx, dy = MOVED_OFFSET[node_id]
             coords[node_id] = (coords[anchor][0] + dx, coords[anchor][1] + dy)
 
-    # ---- area of every pin ----
+    # ---- area of every pin: the official area whose frame holds its map point ----
     area = {}
     for p in old['pins']:
-        node = nodes[p[3]]
-        prefix = p[2].split('・')[0]
-        if prefix in area_names:
-            area[p[3]] = prefix
-        elif k in PLACE_AREA and node.get('mapPoint') in design_names:
-            name = design_names[node['mapPoint']]
-            for candidate, words in PLACE_AREA[k].items():
-                if any(w in name for w in words):
-                    area[p[3]] = candidate
-                    break
+        a = catalog.get(nodes[p[3]].get('mapPoint'))
+        if a and a['map_id'] == 2:
+            area[p[3]] = official_area(a['x'], a['y'])
     assert area, k
     ids = [p[3] for p in old['pins']]
     link = {i: set() for i in ids}
@@ -275,6 +287,15 @@ for k in range(1, 9):
             area[i] = min((np.hypot(coords[i][0] - coords[j][0], coords[i][1] - coords[j][1]), a)
                           for j, a in area.items())[1]
 
+    invented = set(area_names)
+
+    def shown(i, name):
+        head, _, rest = name.partition('・')
+        return area[i] + '・' + rest if rest and head in invented else name
+    for a in set(area.values()):
+        if (k, a) in SIDE_OF:
+            extra_side.setdefault(SIDE_OF[(k, a)], []).extend(p for p in old['pins'] if area[p[3]] == a)
+    used = sorted({a for a in area.values() if (k, a) not in SIDE_OF}, key=lambda a: ANCHOR_ORDER[a])
     # ---- nation map ----
     box = fit([coords[i] for i in ids], 2600, 0.14)
     nation_boxes[k] = box
@@ -289,10 +310,9 @@ for k in range(1, 9):
         if nodes[p[3]].get('hub'):
             A.draw_house(out, c[1] - 1, c[0], big=True)
     rows, palette = A.encode(out)
-    pins = [[round(c[0], 2), round(c[1], 2), p[2], p[3], roads(p[3]), p[5], p[6], kind(nodes[p[3]])]
+    pins = [[round(c[0], 2), round(c[1], 2), shown(p[3], p[2]), p[3], roads(p[3]), p[5], p[6], kind(nodes[p[3]])]
             for p, c in zip(old['pins'], cells)]
     areas = []
-    used = [a for a in area_names if any(area[i] == a for i in ids)]
     for a in used:
         members = [i for i in ids if area[i] == a]
         sub_box = fit([coords[i] for i in members], 1150, 0.30)
@@ -312,7 +332,7 @@ for k in range(1, 9):
         # Warp points first (hub, statue, waypoint), each group from north to south.
         order = sorted(members, key=lambda i: ('hsw'.find(kind(nodes[i])) % 4 if kind(nodes[i]) else 9,
                                                where[i][1], where[i][0]))
-        sub_pins = [[round(where[i][0], 2), round(where[i][1], 2), by_id[i][2], i, roads(i), by_id[i][5],
+        sub_pins = [[round(where[i][0], 2), round(where[i][1], 2), shown(i, by_id[i][2]), i, roads(i), by_id[i][5],
                      enemies(by_id[i], i), kind(nodes[i])] for i in order]
         tag_places(sub_pins)
         levels = [by_id[i][5] for i in members]
@@ -363,6 +383,13 @@ for side, parent in SIDE_PARENT.items():
     for p in entry['pins']:
         del p[8:]
         p[6] = enemies(p, p[3])
+    have = {p[3] for p in entry['pins']}
+    for p in extra_side.get(side, []):          # the nation's own points inside this official area
+        if p[3] not in have:
+            have.add(p[3])
+            head, _, rest = p[2].partition('・')
+            entry['pins'].append([p[0], p[1], SIDE_NAMES[side] + '・' + rest if rest else p[2], p[3], roads(p[3]), p[5],
+                                  enemies(p, p[3]), kind(nodes[p[3]])])
     known = {p[3]: (catalog[nodes[p[3]]['mapPoint']]['x'], catalog[nodes[p[3]]['mapPoint']]['y']) for p in entry['pins']
              if catalog.get(nodes[p[3]].get('mapPoint'), {}).get('map_id') == 2}
     if side in REDRAW and len(known) >= 3:

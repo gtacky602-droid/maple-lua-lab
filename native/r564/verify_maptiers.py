@@ -231,7 +231,7 @@ for k in range(1, 9):
     assert ctx.hud.region == 0
     nations[geo[str(k)]['name']] = entry
 atlas['nations'] = nations
-assert maps_seen == 68, maps_seen
+assert maps_seen == len(geo) - 1, maps_seen
 
 # Gate button, sibling areas, picking a warp point and travelling to it.
 child(a, 'Realm1').click(); update()
@@ -239,7 +239,7 @@ child(a, 'Gate1').click(); update()
 assert ctx.hud.region == 2
 child(a, 'Home').click(); update()
 child(a, 'Realm1').click(); update()
-child(a, 'Realm1').click(); update()            # 星落ちの谷
+child(a, 'Realm' + str([x[0] for x in geo['1']['areas']].index('星落ちの谷') + 1)).click(); update()
 first = ctx.hud.region
 seen = []
 for _ in range(len(geo['1']['areas'])):
