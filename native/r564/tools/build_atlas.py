@@ -60,6 +60,8 @@ SIDE_NAMES = {9: 'ドラゴンスパイン', 10: '沈玉の谷', 11: '淵下宮'
               14: '北モンド・ドーンマンポート', 15: 'オシカ・ナタ', 16: 'ナド・クライ特別地域', 17: 'ノヴォキッチェヴ',
               18: '金リンゴ群島', 19: 'ヴェルーリヤ・ミラージュ', 20: 'シムランカ', 21: '層岩巨淵・地下鉱区',
               22: '古の聖山', 23: '空の神殿', 24: '霜月'}
+# Side areas on the Teyvat sheet, redrawn from the official tiles: index -> least width of the view.
+REDRAW = {9: 1150, 10: 1500, 12: 700, 14: 1150, 15: 1150, 17: 1500}
 NEIGHBOURS = {1: [2], 2: [1, 3, 4], 3: [2, 4], 4: [2, 5, 6], 5: [4, 6], 6: [5, 7, 4], 7: [6, 8], 8: [7]}
 ALIAS = {'ハドラマヴェス砂漠': 'ハドラマヴェス', 'スメールの森林': '森林', 'フォンテーヌ湖': '湖', 'フォンテーヌ北部': '北部',
          'フォンテーヌ東部': '東部', 'フォンテーヌ南部': '南部', '万火のほとぎ周辺': '万火のほとぎ', 'クァワカン断崖周辺': 'クァワカン',
@@ -146,6 +148,71 @@ def spread(points, gap=2.4, rounds=60):
     return pts.tolist()
 
 
+all_link = {i: set() for i in nodes}
+for i, n in nodes.items():
+    for e in n.get('exits', []):
+        if e['to'] in nodes:
+            all_link[i].add(e['to'])
+            all_link[e['to']].add(i)
+enemy_of = {p[3]: p[6] for k, v in base.items() if int(k) >= 1 for p in v['pins'] if p[6]}
+
+
+def nearby_enemies(node_id):
+    """Enemies of the fields one or two exits away, for a warp point that has none of its own."""
+    seen, ring, found = {node_id}, [node_id], []
+    for _ in range(2):
+        ring = [j for i in ring for j in sorted(all_link[i]) if j not in seen and not seen.add(j)]
+        for j in ring:
+            for name in enemy_of.get(j, []):
+                if '近く：' + name not in found:
+                    found.append('近く：' + name)
+        if found:
+            break
+    return found[:6]
+
+
+def enemies(pin, node_id):
+    own = pin[6]
+    if own or not kind(nodes[node_id]):
+        return own
+    return nearby_enemies(node_id) or own
+
+
+def trunk_roads(members, where, link):
+    """Roads between warp points only: direct exits, or a walk through up to three fields, thinned to a tree."""
+    warp = [i for i in members if kind(nodes[i])]
+    inside = set(members)
+    edges = []
+    for a in warp:
+        seen, ring = {a}, [a]
+        for hop in range(4):
+            nxt = []
+            for i in ring:
+                for j in link[i]:
+                    if j in inside and j not in seen:
+                        seen.add(j)
+                        if kind(nodes[j]):
+                            if a < j:
+                                d = np.hypot(where[a][0] - where[j][0], (where[a][1] - where[j][1]) * A.CELL_H / A.CELL_W)
+                                edges.append((d * (1 + 0.25 * hop), a, j))
+                        else:
+                            nxt.append(j)
+            ring = nxt
+    root = {i: i for i in warp}
+
+    def find(i):
+        while root[i] != i:
+            root[i] = root[root[i]]
+            i = root[i]
+        return i
+    kept = []
+    for d, a, b in sorted(edges):
+        if find(a) != find(b):
+            root[find(a)] = find(b)
+            kept.append((a, b))
+    return kept
+
+
 geo = {k: v for k, v in base.items() if int(k) >= 9}
 checks = {}
 world_points = {}
@@ -215,7 +282,8 @@ for k in range(1, 9):
     def cell(point, b):
         return ((point[0] - b[0]) / (b[2] - b[0]) * A.COLS, (point[1] - b[1]) / (b[3] - b[1]) * A.ROWS)
 
-    out, land, cls = A.paint(box, seed=f'nation{k}', detail=0.8)
+    blue = A.VIOLET if k == 3 else A.ICE
+    out, land, cls = A.paint(box, seed=f'nation{k}', detail=0.8, blue=blue)
     cells = spread([cell(coords[i], box) for i in ids], gap=1.6, rounds=20)
     for p, c in zip(old['pins'], cells):
         if nodes[p[3]].get('hub'):
@@ -229,13 +297,11 @@ for k in range(1, 9):
         members = [i for i in ids if area[i] == a]
         sub_box = fit([coords[i] for i in members], 1150, 0.30)
         sub_boxes[f'{k}-{a}'] = sub_box
-        sub_out, sub_land, _ = A.paint(sub_box, seed=f'{k}{a}')
+        sub_out, sub_land, _ = A.paint(sub_box, seed=f'{k}{a}', blue=blue)
         sub_cells = spread([cell(coords[i], sub_box) for i in members])
         where = dict(zip(members, sub_cells))
-        for i in members:
-            for j in link[i]:
-                if j in where and i < j:
-                    A.draw_road(sub_out, sub_land, where[i], where[j], dotted=True)
+        for i, j in trunk_roads(members, where, link):
+            A.draw_road(sub_out, sub_land, where[i], where[j], dotted=True)
         for i in members:
             if nodes[i].get('hub'):
                 A.draw_house(sub_out, where[i][1] - 1, where[i][0], big=True)
@@ -247,7 +313,7 @@ for k in range(1, 9):
         order = sorted(members, key=lambda i: ('hsw'.find(kind(nodes[i])) % 4 if kind(nodes[i]) else 9,
                                                where[i][1], where[i][0]))
         sub_pins = [[round(where[i][0], 2), round(where[i][1], 2), by_id[i][2], i, roads(i), by_id[i][5],
-                     by_id[i][6], kind(nodes[i])] for i in order]
+                     enemies(by_id[i], i), kind(nodes[i])] for i in order]
         tag_places(sub_pins)
         levels = [by_id[i][5] for i in members]
         centre = cell((np.mean([coords[i][0] for i in members]), np.mean([coords[i][1] for i in members])), box)
@@ -296,7 +362,49 @@ for side, parent in SIDE_PARENT.items():
         p[4] = roads(p[3])
     for p in entry['pins']:
         del p[8:]
+        p[6] = enemies(p, p[3])
+    known = {p[3]: (catalog[nodes[p[3]]['mapPoint']]['x'], catalog[nodes[p[3]]['mapPoint']]['y']) for p in entry['pins']
+             if catalog.get(nodes[p[3]].get('mapPoint'), {}).get('map_id') == 2}
+    if side in REDRAW and len(known) >= 3:
+        # These lie on the Teyvat sheet: draw them from the official tiles like the other areas.
+        members = [p[3] for p in entry['pins']]
+        by_id = {p[3]: p for p in entry['pins']}
+        spot = dict(known)
+        centre = (np.mean([v[0] for v in known.values()]), np.mean([v[1] for v in known.values()]))
+        for _ in range(6):                 # fields without a map point sit beside the place they open from
+            for n, i in enumerate(members):
+                if i not in spot:
+                    near = [spot[j] for j in sorted(all_link[i]) if j in spot]
+                    if near:
+                        angle = 2.4 * (n + 1)
+                        spot[i] = (near[0][0] + 38 * np.cos(angle), near[0][1] + 38 * np.sin(angle))
+        for n, i in enumerate(members):
+            spot.setdefault(i, (centre[0] + 60 * np.cos(2.4 * n), centre[1] + 60 * np.sin(2.4 * n)))
+        side_box = fit(list(known.values()), REDRAW[side], 0.30)
+        sub_boxes[f'side-{side}'] = side_box
+        side_out, side_land, _ = A.paint(side_box, seed=f'side{side}')
+
+        def side_cell(point):
+            return ((point[0] - side_box[0]) / (side_box[2] - side_box[0]) * A.COLS,
+                    (point[1] - side_box[1]) / (side_box[3] - side_box[1]) * A.ROWS)
+        where = dict(zip(members, spread([side_cell(spot[i]) for i in members])))
+        for i, j in trunk_roads(members, where, all_link):
+            A.draw_road(side_out, side_land, where[i], where[j], dotted=True)
+        for i in members:
+            if nodes[i].get('hub'):
+                A.draw_house(side_out, where[i][1] - 1, where[i][0], big=True)
+            elif kind(nodes[i]) == 's':
+                A.draw_house(side_out, where[i][1] - 1, where[i][0])
+        entry['rows'], entry['palette'] = A.encode(side_out)
+        order = sorted(members, key=lambda i: ('hsw'.find(kind(nodes[i])) % 4 if kind(nodes[i]) else 9, where[i][1], where[i][0]))
+        entry['pins'] = [[round(where[i][0], 2), round(where[i][1], 2)] + by_id[i][2:8] for i in order]
+        entry['w'], entry['h'] = A.COLS, A.ROWS
+        entry['name'] = SIDE_NAMES[side]
+        checks[f'side / {SIDE_NAMES[side]}'] = {'index': side, 'rectangles': A.rect_count(entry['rows']),
+                                               'colors': len(entry['palette']), 'pins': len(entry['pins'])}
     tag_places(entry['pins'])
+    if side in REDRAW and len(known) >= 3:
+        A.to_image(entry['rows'], entry['palette'], entry['pins']).save(OUT / 'preview' / f'{side:02d}-{SIDE_NAMES[side]}.png')
 
 # ---- world ----
 box = fit([(b[0], b[1]) for b in nation_boxes.values()] + [(b[2], b[3]) for b in nation_boxes.values()], 20000, 0.04)

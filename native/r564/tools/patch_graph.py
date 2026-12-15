@@ -46,6 +46,11 @@ def patch(graph):
     add('mond-wp-8', {'to': 'anemo-approach', 'x': 760, 'arrivalX': 60, 'arrivalY': 480,
                       'rideLabel': '岩棚の奥から無相の風へ'})
 
+    # Tunigi Hollow lies in the north-west desert (official points 2:46513..46530): no door from the
+    # rainforest road. It stays reachable through sum-wp-46517 and the desert road sum-wp-41834 -> 46515.
+    drop('sumeru-field', 'tunigi-camp')
+    drop('tunigi-camp', 'sumeru-field')
+
     quests = {q['id']: q for q in graph['quests']}
     q = quests['dvalin-weekly-commission']
     old = '南の街道から風龍の空域へ。'

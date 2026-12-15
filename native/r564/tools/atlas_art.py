@@ -62,10 +62,10 @@ def mosaic(box, width, height):
     return np.array(crop.resize((width, height), Image.Resampling.BOX))
 
 
-SEA, GRASS, FOREST, SAND, ROCK, SNOW, EMBER, VIOLET = range(8)
+SEA, GRASS, FOREST, SAND, ROCK, SNOW, EMBER, VIOLET, ICE = range(9)
 
 
-def classify(rgb, span=8.0):
+def classify(rgb, span=8.0, blue=ICE):
     f = rgb.astype(float) / 255
     r, g, b = f[..., 0], f[..., 1], f[..., 2]
     mx, mn = f.max(-1), f.min(-1)
@@ -84,11 +84,28 @@ def classify(rgb, span=8.0):
     out[(sat < 0.22) & (mx < 0.72)] = ROCK
     out[(mx > 0.7) & (sat < 0.24)] = SNOW
     out[(mx < 0.42) & (hue >= 60) & (hue < 165)] = FOREST
-    out[(hue >= 196) & (hue < 225) & (sat > 0.3)] = VIOLET
     out[(hue >= 150) & (hue < 206) & (sat < 0.45) & (mx > 0.5)] = SNOW
-    water = (hue >= 166) & (hue < 206) & (sat > 0.5) & (r < 0.245)
+    # Blue-grey ground: glacier ice and shaded snow rock, or (blue=VIOLET) Seirai's thunder-scarred earth.
+    out[(hue >= 180) & (hue < 225) & (sat >= 0.14) & (sat < 0.62) & (r >= 0.245) & (mx > 0.36)] = blue
+    out[(hue >= 180) & (hue < 225) & (sat < 0.3) & (mx > 0.8)] = SNOW
+    water = (hue >= 178) & (hue < 206) & (sat > 0.5) & (r < 0.245)
     void = (mx < 0.14) | ((sat < 0.15) & (mx < 0.36))
     cyan = (r < 0.35) & (g > 0.7) & (b > 0.7)
+    # Dark specks inside the land (pits, shadows, dark rock) are not the unreleased void: the void is
+    # bordered by the cyan line, or runs off the picture, or is large.
+    labels, count = ndi.label(void | cyan)
+    if count:
+        index = range(1, count + 1)
+        has_cyan = ndi.maximum(cyan, labels, index) > 0
+        size = ndi.sum(void, labels, index)
+        rim = np.zeros(count + 1, dtype=bool)
+        for strip in (labels[0], labels[-1], labels[:, 0], labels[:, -1]):
+            rim[np.unique(strip)] = True
+        keep = np.zeros(count + 1, dtype=bool)
+        line = ndi.sum(cyan, labels, index)
+        keep[1:] = (has_cyan & ((size >= 20) | (line > 60))) | (rim[1:] & (size > 40)) | (size > void.size * 0.02)
+        void = void & keep[labels]
+        cyan = cyan & keep[labels]
     # The playable-map boundary (grey band, cyan and tan lines) hugs the void: clear a margin around it.
     reach = max(2, int(round(45 / span)))
     edge = ndi.binary_dilation(void | cyan, iterations=reach)
@@ -97,7 +114,15 @@ def classify(rgb, span=8.0):
     band = (mx > 0.18) & (mx < 0.37) & (sat > 0.1) & (sat < 0.42) & (hue >= 168) & (hue < 218)
     frame = ndi.binary_dilation(edge, mask=band, iterations=max(2, int(round(420 / span))))
     frame = ndi.binary_dilation(frame & ~edge, iterations=max(2, int(round(30 / span))))
-    out[water | edge | frame] = SEA
+    # The thin tan line of the boundary also crosses open sea and land: give it whatever lies beside it.
+    tan = (hue >= 14) & (hue < 36) & (sat > 0.3) & (sat < 0.62) & (mx > 0.8) & (b > 0.3)
+    tan = tan & ~ndi.binary_opening(tan, structure=np.ones((7, 7)))
+    sea = water | edge | frame
+    if tan.any() and not tan.all():
+        near = ndi.distance_transform_edt(tan, return_distances=False, return_indices=True)
+        out = out[near[0], near[1]]
+        sea = sea | (sea[near[0], near[1]] & tan)
+    out[sea] = SEA
     return out
 
 
@@ -123,9 +148,10 @@ INK = {
     SNOW: ('#f4f8fb', '#d5e6f2', '#a9c9e0'),
     EMBER: ('#e99a6a', '#d0734e', '#f6c06c'),
     VIOLET: ('#b9a4e0', '#9a82cc', '#e6c7f2'),
+    ICE: ('#c3d9ec', '#a6c3de', '#e3eff8'),
 }
 CLIFF = {GRASS: '#9a7350', FOREST: '#86664a', SAND: '#c79a5c', ROCK: '#7d6048', SNOW: '#9fb6c8',
-         EMBER: '#9a5640', VIOLET: '#77629e'}
+         EMBER: '#9a5640', VIOLET: '#77629e', ICE: '#7f9cb8'}
 CLIFF_DARK = '#6b4f3a'
 FOAM = '#e8f8fb'
 ROAD, ROAD_EDGE = '#fff2c4', '#b98d5a'
@@ -145,10 +171,10 @@ def rect_count(rows):
     return count
 
 
-def paint(box, seed, detail=1.0, world=False):
+def paint(box, seed, detail=1.0, world=False, blue=ICE):
     """Returns a (ROWS,COLS) array of colour strings."""
     rgb = mosaic(box, COLS * 2, ROWS * 2)
-    cls2 = classify(rgb, (box[2] - box[0]) / (COLS * 2))
+    cls2 = classify(rgb, (box[2] - box[0]) / (COLS * 2), blue)
     land2 = cls2 != SEA
     # Simplify the coast: drop specks, fill pinholes, round the outline.
     land2 = ndi.binary_opening(land2, iterations=1) | ndi.binary_closing(land2, iterations=2) & land2
@@ -247,6 +273,8 @@ def paint(box, seed, detail=1.0, world=False):
                 stamp(r, c, ['aaab'], {'a': INK[SAND][2], 'b': INK[SAND][1]})
             elif room(r, c, 2, 3, [EMBER]):
                 stamp(r, c, ['.a.', 'aab'], {'a': INK[EMBER][2], 'b': INK[EMBER][1]})
+            elif room(r, c, 3, 5, [ICE]):
+                stamp(r, c, ['..a..', '.aab.', 'aabbb'], {'a': INK[ICE][2], 'b': INK[ICE][1]})
             elif room(r, c, 2, 3, [VIOLET]):
                 stamp(r, c, ['.a.', 'aab'], {'a': INK[VIOLET][2], 'b': INK[VIOLET][1]})
             elif room(r, c, 1, 2, [GRASS]) and rng.random() < 0.5:
