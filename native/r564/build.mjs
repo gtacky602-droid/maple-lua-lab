@@ -14,7 +14,7 @@ const [lab, sourceCommit, partList='atlas,routes,levels'] = process.argv.slice(2
 assert.match(sourceCommit, /^[a-f0-9]{40}$/);
 const parts=new Set(partList.split(','));
 const root=import.meta.dirname;
-const stage='MAPLE_R564_MAPTIERS';
+const stage=process.env.STAGE||'MAPLE_R564_MAPTIERS';
 const CEILING=459148;
 const PY='C:/Python314/python.exe';
 const baseline=path.join(root,'..','maple-native-r563-dot-atlas-20261214','MAPLE_R563_ATLAS.gil');

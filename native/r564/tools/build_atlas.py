@@ -151,6 +151,7 @@ checks = {}
 world_points = {}
 coords = {}      # node id -> official (x, y)
 nation_boxes = {}
+sub_boxes = {}
 next_index = 25
 
 for k in range(1, 9):
@@ -227,6 +228,7 @@ for k in range(1, 9):
     for a in used:
         members = [i for i in ids if area[i] == a]
         sub_box = fit([coords[i] for i in members], 1150, 0.30)
+        sub_boxes[f'{k}-{a}'] = sub_box
         sub_out, sub_land, _ = A.paint(sub_box, seed=f'{k}{a}')
         sub_cells = spread([cell(coords[i], sub_box) for i in members])
         where = dict(zip(members, sub_cells))
@@ -316,6 +318,7 @@ assert worst <= 4508, worst
 assert all(len(g['pins']) <= 199 for g in geo.values())
 assert all(len(g['palette']) <= 60 for g in geo.values())
 json.dump(geo, open(OUT / 'geo-tiers.json', 'w', encoding='utf-8'), ensure_ascii=False)
+json.dump({'world': list(box), **{str(k): list(v) for k, v in {**nation_boxes, **sub_boxes}.items()}}, open(OUT / 'boxes.json', 'w'))
 json.dump(checks, open(OUT / 'checks.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('entries', len(geo), 'worst rectangles', worst)
 for name, c in checks.items():

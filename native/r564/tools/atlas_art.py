@@ -86,13 +86,18 @@ def classify(rgb, span=8.0):
     out[(mx < 0.42) & (hue >= 60) & (hue < 165)] = FOREST
     out[(hue >= 196) & (hue < 225) & (sat > 0.3)] = VIOLET
     out[(hue >= 150) & (hue < 206) & (sat < 0.45) & (mx > 0.5)] = SNOW
-    water = (hue >= 166) & (hue < 206) & (sat > 0.6) & (r < 0.245)
+    water = (hue >= 166) & (hue < 206) & (sat > 0.5) & (r < 0.245)
     void = (mx < 0.14) | ((sat < 0.15) & (mx < 0.36))
     cyan = (r < 0.35) & (g > 0.7) & (b > 0.7)
     # The playable-map boundary (grey band, cyan and tan lines) hugs the void: clear a margin around it.
     reach = max(2, int(round(45 / span)))
     edge = ndi.binary_dilation(void | cyan, iterations=reach)
-    out[water | edge] = SEA
+    # The grey band is wider than that margin in places (about 50,61,65: dark, hardly any colour).
+    # Follow it outward from the void, then clear the tan line on its inner side.
+    band = (mx > 0.18) & (mx < 0.37) & (sat > 0.1) & (sat < 0.42) & (hue >= 168) & (hue < 218)
+    frame = ndi.binary_dilation(edge, mask=band, iterations=max(2, int(round(420 / span))))
+    frame = ndi.binary_dilation(frame & ~edge, iterations=max(2, int(round(30 / span))))
+    out[water | edge | frame] = SEA
     return out
 
 
