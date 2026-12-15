@@ -56,6 +56,8 @@ LEVELS = {1: (1, 20), 2: (20, 40), 3: (40, 60), 4: (60, 80), 5: (80, 100), 6: (1
           8: (140, 160), 9: (40, 55), 10: (75, 90), 11: (90, 105), 12: (110, 125), 13: (140, 155),
           14: (155, 170), 15: (165, 180), 16: (175, 190), 17: (190, 200), 18: (25, 35), 19: (65, 75),
           20: (85, 95), 21: (35, 50), 22: (115, 130), 23: (165, 180), 24: (175, 190)}
+SIDE_HEAD = {17: {'東部の雪原と工業区': 'ノヴォキッチェヴ', 'ノヴォキッチェヴ（仮構造）': 'ノヴォキッチェヴ'},
+             12: {'砂漠北西部': '荒石の蒼漠'}}
 SIDE_NAMES = {9: 'ドラゴンスパイン', 10: '沈玉の谷', 11: '淵下宮', 12: 'トゥニギの黒淵', 13: '往日の海',
               14: '風止みの山', 15: 'オシカ・ナタ', 16: 'ナド・クライ特別地域', 17: 'ノヴォキッチェヴ',
               18: '金リンゴ群島', 19: 'ヴェルーリヤ・ミラージュ', 20: 'シムランカ', 21: '層岩巨淵・地下鉱区',
@@ -408,6 +410,10 @@ for side, parent in SIDE_PARENT.items():
             head, _, rest = p[2].partition('・')
             entry['pins'].append([p[0], p[1], SIDE_NAMES[side] + '・' + rest if rest else p[2], p[3], roads(p[3]), p[5],
                                   enemies(p, p[3]), kind(nodes[p[3]])])
+    for p in entry['pins']:                      # working titles give way to the official name
+        head, _, rest = p[2].partition('・')
+        if rest and head in SIDE_HEAD.get(side, {}):
+            p[2] = SIDE_HEAD[side][head] + '・' + rest
     known = {p[3]: (catalog[nodes[p[3]]['mapPoint']]['x'], catalog[nodes[p[3]]['mapPoint']]['y']) for p in entry['pins']
              if catalog.get(nodes[p[3]].get('mapPoint'), {}).get('map_id') == 2}
     if side in REDRAW and len(known) >= 3:
