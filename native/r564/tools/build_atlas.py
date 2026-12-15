@@ -361,9 +361,27 @@ for k in range(1, 9):
                         a[3], b[3] = a[3] - shift, b[3] + shift
                     else:
                         a[3], b[3] = a[3] + shift, b[3] - shift
+    for _ in range(200):               # keep them on the sheet without closing the gaps again
+        moved = False
+        for a in tagged:
+            a[2] = min(max(a[2], 12), A.COLS - 12)
+            a[3] = min(max(a[3], 9), A.ROWS - 3)
+        for i, a in enumerate(tagged):
+            for b in tagged[i + 1:]:
+                if abs(a[2] - b[2]) < 23 and abs(a[3] - b[3]) < 9:
+                    low, high = (a, b) if a[3] <= b[3] else (b, a)
+                    gap = 9.1 - (high[3] - low[3])
+                    if high[3] + gap <= A.ROWS - 3:
+                        high[3] += gap
+                    elif low[3] - gap >= 9:
+                        low[3] -= gap
+                    else:
+                        (high if high[2] >= low[2] else low)[2] += 23.1 - abs(a[2] - b[2])
+                    moved = True
+        if not moved:
+            break
     for a in tagged:
-        a[2] = round(min(max(a[2], 12), A.COLS - 12), 1)
-        a[3] = round(min(max(a[3], 9), A.ROWS - 3), 1)
+        a[2], a[3] = round(a[2], 1), round(a[3], 1)
     lo, hi = LEVELS[k]
     geo[str(k)] = {'name': old['name'], 'w': A.COLS, 'h': A.ROWS, 'rows': rows, 'palette': palette, 'pins': pins,
                    'tier': 1, 'parent': 0, 'lo': lo, 'hi': hi, 'areas': areas, 'gates': NEIGHBOURS[k]}
