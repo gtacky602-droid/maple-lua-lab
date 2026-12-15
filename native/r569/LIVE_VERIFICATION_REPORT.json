@@ -1,0 +1,43 @@
+{
+  "release": "MAPLE_R569_RELEASE_RC1",
+  "verifiedAtUtc": "2026-12-15T18:09:12Z",
+  "gil": {
+    "workspacePath": "outputs/maple-native-r569-release-rc1/MAPLE_R569_RELEASE_RC1.gil",
+    "exportPath": "C:\\Users\\tacky\\AppData\\LocalLow\\miHoYo\\Genshin Impact\\BeyondLocal\\Beyond_Local_Export\\MAPLE_R569_RELEASE_RC1.gil",
+    "bytes": 20096122,
+    "sha256": "a9a4de5961263341b83388f6b8c567a46f6839e037221f4cdc0d9227c6178f83"
+  },
+  "offlineVerification": {
+    "archiveQuarantineByteIdentical": true,
+    "containerDoctorValid": true,
+    "checkClientScriptsErrors": 0,
+    "addClientUiControlsKept": 6123,
+    "verifyR569ReleasePass": true,
+    "fieldRegressionsPassed": "50/50",
+    "lazyBootPages": "0/83",
+    "workingTitlesRemaining": 0,
+    "bgmRegionsMapped": 29,
+    "sfxCategoriesMapped": 21,
+    "uiVfxEmbedded": 18
+  },
+  "liveGenshinVerification": {
+    "windowId": 595378,
+    "stageImportedIsolated": "MAPLE_R569_RELEASE_RC1",
+    "soloPlaytestBootClean": true,
+    "archiveSaveAckObserved": true,
+    "skillActivationObserved": "旋風斬り 発動",
+    "portalTravelObserved": "モンド・城門広場 -> モンド・城西の風見段 (訪問 2/68)",
+    "threeTierMapObserved": "テイワット全体図 -> ナド・クライ Lv.120-140 (霜月 Lv.175-190 訪問 0/39, 仮表記0件)",
+    "reentryBootClean": true
+  },
+  "webLabSync": {
+    "branch": "codex/map-three-tier-rework",
+    "storyGraphUpdated": true,
+    "strippedNodeFields": 25,
+    "strippedQuestFields": 2,
+    "removedExits": [
+      "sumeru-field -> tunigi-camp",
+      "nod-field -> nod-special-camp"
+    ]
+  }
+}
