@@ -1,0 +1,40 @@
+{
+  "release": "MAPLE_R571_FULL_RPG",
+  "verifiedAtUtc": "2026-12-15T19:45:30Z",
+  "gil": {
+    "workspacePath": "outputs/maple-native-r571-full-rpg/MAPLE_R571_FULL_RPG.gil",
+    "exportPath": "C:\\Users\\tacky\\AppData\\LocalLow\\miHoYo\\Genshin Impact\\BeyondLocal\\Beyond_Local_Export\\MAPLE_R571_FULL_RPG_rev4.gil",
+    "bytes": 20106383,
+    "sha256": "08e1a46a13b793952c37b1153680fa6d52f801b6b0f6d3c98bb5852d7eaa42f6"
+  },
+  "offlineVerification": {
+    "archiveQuarantineByteIdentical": true,
+    "containerDoctorValid": true,
+    "checkClientScriptsErrors": 0,
+    "addClientUiControlsKept": 6123,
+    "verifyR571ReleasePass": true,
+    "fieldRegressionsPassed": "50/50",
+    "lazyBootPages": "0/83",
+    "workingTitlesRemaining": 0,
+    "bgmRegionsMapped": 29,
+    "sfxCategoriesMapped": 21,
+    "uiVfxEmbedded": 18,
+    "all10ElementalReactionsVerified": true,
+    "dropAttackBlockRemoved": true,
+    "lightrealmImprintRank0to10Verified": true,
+    "fourPieceArtifactSetsExpanded": true,
+    "weaponPassiveAtk4PctEnabled": true,
+    "earlyFeatherSmoothingEnabled": true,
+    "townShopImplemented": true,
+    "uiPolishFixesApplied": 3
+  },
+  "liveGenshinVerification": {
+    "windowId": 595378,
+    "stageImportedIsolated": "MAPLE_R571_FULL_RPG_rev4",
+    "bootScreenZeroStrayVfxFlash": true,
+    "soloPlaytestBootClean": true,
+    "townShopVerifiedLive": true,
+    "bagTitleOverlapFixedLive": true,
+    "skillActivationObserved": "旋風斬り 発動"
+  }
+}
