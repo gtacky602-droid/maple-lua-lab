@@ -5,6 +5,7 @@ land reads as seen from a low angle; south-facing coasts get a cliff face, and f
 and snow are drawn as small frontal symbols instead of the tile's own texture.
 """
 import colorsys
+import os
 import random
 from collections import defaultdict
 from itertools import groupby
