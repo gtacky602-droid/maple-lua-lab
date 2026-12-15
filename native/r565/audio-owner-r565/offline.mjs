@@ -1,0 +1,27 @@
+import path from 'node:path';
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {pathToFileURL} from 'node:url';
+import {createHash} from 'node:crypto';
+import assert from 'node:assert/strict';
+const dir=process.cwd(),base=path.resolve(process.argv[2]);
+const sha=f=>createHash('sha256').update(readFileSync(f)).digest('hex');
+const mod=async(p,h)=>{const f=path.join(base,'dist/src/compiler',p+'.js');assert.equal(sha(f),h);return import(pathToFileURL(f))};
+const {compileTsToGs}=await mod('ts_to_gs_pipeline','ae3996f2ab8f00e27a38777a8cc5473a8d8dbb4ffdd8cebcad39f14341ee6003');
+const {emitIrJsonForEntries,resolveIrOutputPath}=await mod('gs_to_ir_json_transform/index','7f452260b4a60f43a8704c29a8e0ca4a705dac75092f89bbd6ac26cbdf62c5d6');
+const {writeGiaFromIrJsonFile}=await mod('ir_to_gia_transform/shared','3bbbab7b818d5fa10846db8fa62b2cee7ba4396eee6b6174d910509d9687148e');
+const put=(f,s)=>writeFileSync(f,s,{flag:'wx'});
+put('package.json',JSON.stringify({name:'genshin-ts',type:'module',exports:{'./runtime/core':'./core.js'}}));
+put('core.js','export * from '+JSON.stringify(pathToFileURL(path.join(base,'dist/src/runtime/core.js')).href)+';\n');
+put('tsconfig.json',JSON.stringify({compilerOptions:{target:'esnext',module:'esnext',moduleResolution:'bundler',skipLibCheck:true,paths:{'genshin-ts/*':[base.replaceAll('\\','/')+'/dist/src/*']}},include:['src/*.ts']}));
+const cfg={compileRoot:'.',entries:['./src'],outDir:'./out',extractSignals:false};
+const out=await compileTsToGs({cfgDir:dir,cfg});
+assert.equal(out.entryOutFiles.length,1);
+assert.equal(out.outDir,path.join(dir,'out'));
+await emitIrJsonForEntries(out.entryOutFiles,{cwd:dir,moduleFiles:out.moduleOutFiles,moduleRoot:out.outDir,runtimeOptions:{precompileExpression:true,removeUnusedNodes:true}});
+const ir=resolveIrOutputPath(out.entryOutFiles[0]);
+const docs=JSON.parse(readFileSync(ir));
+const graph=(Array.isArray(docs)?docs[0]:docs).graph;
+assert.equal(graph.id,1073741826);
+const result=writeGiaFromIrJsonFile(ir,undefined,{},msg=>console.log(msg));
+console.log('IR',sha(ir),JSON.stringify(graph).slice(0,230),JSON.stringify(result).slice(0,255));
+

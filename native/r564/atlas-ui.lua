@@ -19,17 +19,20 @@ end
 function atlasUi.list(g)
  if g.list then return g.list end
  local list={}
+ if g.child then
+  local a=g.child;list[#list+1]={name=a[1],geo=a[2],lo=a[5],hi=a[6],tag=a[7]}
+ end
  if (g.tier or 0)<2 then
   for _,a in ipairs(g.areas) do
    list[#list+1]={name=a[1],geo=a[2],x=a[3] or nil,y=a[4] or nil,lo=a[5],hi=a[6],tag=a[7] or a[1]}
   end
  else
   for _,p in ipairs(g.pins) do
-   if p[8] and p[8]~='' then
+   if g.higher or (p[8] and p[8]~='') then
     local n=#list+1
     local name=atlasUi.trim(p[3],g)
-    local at=p[9] or {p[1],p[2]-5.5}
-    list[n]={pin=p,name=name,x=at[1],y=at[2],tag=n..' '..shortText(name,n<10 and 5 or 4)}
+    local at=not g.higher and (p[9] or {p[1],p[2]-5.5}) or nil
+    list[n]={pin=p,name=name,x=at and at[1] or nil,y=at and at[2] or nil,tag=n..' '..shortText(name,n<10 and 5 or 4)}
    end
   end
  end
@@ -39,6 +42,11 @@ end
 function atlasUi.visits(index)
  local seen,total=0,0
  local visited=s.story and s.story.visited or {}
+ local m=ctx.geoMeta and ctx.geoMeta[index]
+ if m then
+  for _,id in ipairs(m.ids) do total=total+1;if visited[id] then seen=seen+1 end end
+  return seen,total
+ end
  for _,p in ipairs(ctx.geo[index].pins) do
   total=total+1
   if visited[p[4]] then seen=seen+1 end
@@ -48,8 +56,14 @@ end
 function atlasUi.here()
  if not atlasUi.where then
   atlasUi.where={}
-  for index,g in pairs(ctx.geo) do
-   if g.tier==2 then for _,p in ipairs(g.pins) do atlasUi.where[p[4]]={g.parent,index} end end
+  if ctx.geoMeta then
+   for index,m in pairs(ctx.geoMeta) do
+    if m.t==2 then for _,id in ipairs(m.ids) do atlasUi.where[id]={m.p,index} end end
+   end
+  else
+   for index,g in pairs(ctx.geo) do
+    if g.tier==2 then for _,p in ipairs(g.pins) do atlasUi.where[p[4]]={g.parent,index} end end
+   end
   end
  end
  return atlasUi.where[s.story and s.story.node or ''] or {}
